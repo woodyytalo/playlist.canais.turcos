@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-11-29 18:00 UTC
+- Executado em: 2026-11-29 18:05 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **215**
 - URLs únicas: **215**
@@ -9,9 +9,9 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| LINK NÃO ENCONTRADO (404) | 115 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 66 |
-| FALHA DE CONEXÃO (URLError) | 19 |
+| LINK NÃO ENCONTRADO (404) | 116 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 67 |
+| FALHA DE CONEXÃO (URLError) | 17 |
 | ACESSO NEGADO — possível restrição regional ou autorização | 7 |
 | ERRO HTTP 500 | 3 |
 | ERRO HTTP 502 | 2 |
@@ -42,7 +42,7 @@
 | 17 - Bloomberg HT 2 | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 18 - CNBC e | \`hnpsechtsc.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 19 - CNN Türk | \`live.duhnet.tv\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 20 - DHA | \`603c568fccdf5.streamlock.net\` | FALHA DE CONEXÃO (URLError) | - |
+| 20 - DHA | \`603c568fccdf5.streamlock.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 21 - Ekotürk | \`cdn.ekoturk.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 22 - Flash Haber TV | \`b01c02nl.mediatriple.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 23 - Haber Global | \`tv.ensonhaber.com\` | ERRO HTTP 500 | 500 |
@@ -81,7 +81,7 @@
 | 56 - Show TV | \`ciner-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 57 - Star TV | \`dogus-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 58 - teve2 | \`demiroren-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 59 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 59 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 60 - TV8 | \`tv8-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 61 - TV4 | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 62 - TRT Genç | \`tv-trtgenc.medya.trt.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -94,7 +94,7 @@
 | 69 - TLC | \`dogus-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 70 - Love Nature | \`mumbai-edge.smartplaytv.in\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 71 - TRT EBA Ortaokul | \`tv-e-okul01.medya.trt.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 72 - Finest TV | \`media.finest.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| 72 - Finest TV | \`media.finest.tv\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 73 - 1Mus | \`hz1.teleport.cc\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 74 - 30A Music | \`30a-tv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 75 - Dream Türk | \`live.duhnet.tv\` | ERRO HTTP 502 | 502 |
