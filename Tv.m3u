@@ -34,7 +34,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1_480p.m3u8
-#EXTINF:0 tvg-chno="6" tvg-country="TR" tvg-logo="https://i.ibb.co/mbvwYMB/trt-cocuk.png" group-title="" tvg-name="6 - TRT Çocuk",6 - TRT Çocuk
+#EXTINF:0 tvg-id="TRTCocuk.tr" tvg-chno="6" tvg-country="TR" tvg-logo="https://i.ibb.co/mbvwYMB/trt-cocuk.png" group-title="" tvg-name="6 - TRT Çocuk",6 - TRT Çocuk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -104,7 +104,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv.ensonhaber.com/benguturk/benguturk_480p.m3u8
-#EXTINF:0 tvg-chno="16" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=223866535.png" group-title="" tvg-name="16 - Bloomberg HT",16 - Bloomberg HT
+#EXTINF:0 tvg-id="BloombergHT.tr" tvg-chno="16" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=223866535.png" group-title="" tvg-name="16 - Bloomberg HT",16 - Bloomberg HT
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -132,7 +132,7 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
-#EXTINF:0 tvg-chno="20" tvg-country="TR" tvg-logo="" group-title="" tvg-name="20 - DHA",20 - DHA
+#EXTINF:0 tvg-id="DHA.tr" tvg-chno="20" tvg-country="TR" tvg-logo="" group-title="" tvg-name="20 - DHA",20 - DHA
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -160,7 +160,7 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c05
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv.ensonhaber.com/tv/tr/haberglobal/index.m3u8
-#EXTINF:0 tvg-chno="24" tvg-country="TR" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="" tvg-name="24 - Haber61 TV",24 - Haber61 TV
+#EXTINF:0 tvg-id="Haber61TV.tr" tvg-chno="24" tvg-country="TR" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="" tvg-name="24 - Haber61 TV",24 - Haber61 TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -202,7 +202,7 @@ https://dogus-live.daioncdn.net/ntv/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tele1-live.ercdn.net/tele1/tele1_480p.m3u8
-#EXTINF:0 tvg-chno="30" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1718429323.png" group-title="" tvg-name="30 - TGRT Haber",30 - TGRT Haber
+#EXTINF:0 tvg-id="TGRTHaber.tr" tvg-chno="30" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1718429323.png" group-title="" tvg-name="30 - TGRT Haber",30 - TGRT Haber
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -216,7 +216,7 @@ https://canli.tgrthaber.com/tgrt_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trthaber.medya.trt.com.tr/master_480.m3u8
-#EXTINF:0 tvg-chno="32" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3203147403.png" group-title="" tvg-name="32 - TRT World",32 - TRT World
+#EXTINF:0 tvg-id="TRTWorld.tr" tvg-chno="32" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3203147403.png" group-title="" tvg-name="32 - TRT World",32 - TRT World
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -286,7 +286,7 @@ https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tytturk-live.ercdn.net/tytturk/tytturk_480p.m3u8
-#EXTINF:0 tvg-chno="42" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3572490349.png" group-title="" tvg-name="42 - Life TV",42 - Life TV
+#EXTINF:0 tvg-id="LifeTV.tr" tvg-chno="42" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3572490349.png" group-title="" tvg-name="42 - Life TV",42 - Life TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -335,7 +335,7 @@ https://trkvz-live.daioncdn.net/atv/atv.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-chno="49" tvg-country="TR" tvg-logo="https://i.ibb.co/1mftzTP/beyaz-tv.png" group-title="" tvg-name="48 - Beyaz TV",49 - Beyaz TV
+#EXTINF:0 tvg-id="BeyazTV.tr" tvg-chno="49" tvg-country="TR" tvg-logo="https://i.ibb.co/1mftzTP/beyaz-tv.png" group-title="" tvg-name="48 - Beyaz TV",49 - Beyaz TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -363,7 +363,7 @@ https://edge.taksimbilisim.com/birtv/bant1/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="53" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=916532487.png" group-title="" tvg-name="52 - Kanal 7 Avrupa",53 - Kanal 7 Avrupa
+#EXTINF:0 tvg-id="Kanal7Avrupa.tr" tvg-chno="53" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=916532487.png" group-title="" tvg-name="52 - Kanal 7 Avrupa",53 - Kanal 7 Avrupa
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -391,14 +391,14 @@ https://amg01602-themahqfrance-vivekanald-samsungspain-uu2zn.amagi.tv/ts-eu-w1-n
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8
-#EXTINF:0 tvg-chno="57" tvg-country="TR" tvg-logo="https://i.ibb.co/Rv0rWhZ/show.png" group-title="" tvg-name="56 - Show TV",57 - Show TV
+#EXTINF:0 tvg-id="ShowTV.tr" tvg-chno="57" tvg-country="TR" tvg-logo="https://i.ibb.co/Rv0rWhZ/show.png" group-title="" tvg-name="56 - Show TV",57 - Show TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://ciner-live.daioncdn.net/showtv/showtv.m3u8
-#EXTINF:0 tvg-chno="58" tvg-country="TR" tvg-logo="https://i.ibb.co/DYyDzGV/star22tv.png" group-title="" tvg-name="57 - Star TV",58 - Star TV
+#EXTINF:0 tvg-id="StarTV.tr" tvg-chno="58" tvg-country="TR" tvg-logo="https://i.ibb.co/DYyDzGV/star22tv.png" group-title="" tvg-name="57 - Star TV",58 - Star TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -412,7 +412,7 @@ https://dogus-live.daioncdn.net/startv/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://demiroren-live.daioncdn.net/teve2/teve2.m3u8
-#EXTINF:0 tvg-chno="60" tvg-country="TR" tvg-logo="https://i.ibb.co/sgsTmb7/trt1.png" group-title="" tvg-name="59 - TRT 1",60 - TRT 1
+#EXTINF:0 tvg-id="TRT1.tr" tvg-chno="60" tvg-country="TR" tvg-logo="https://i.ibb.co/sgsTmb7/trt1.png" group-title="" tvg-name="59 - TRT 1",60 - TRT 1
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -426,7 +426,7 @@ https://tv-trt1.medya.trt.com.tr/master_480.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv8-live.daioncdn.net/tv8/tv8.m3u8
-#EXTINF:0 tvg-chno="62" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=975669992.png" group-title="" tvg-name="61 - TV4",62 - TV4
+#EXTINF:0 tvg-id="TV4.tr" tvg-chno="62" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=975669992.png" group-title="" tvg-name="61 - TV4",62 - TV4
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -622,7 +622,7 @@ http://dygvideo.dygdigital.com/live/hls/kralpop
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="90" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=176662368.png" group-title="" tvg-name="89 - PowerTürk TV",90 - PowerTürk TV
+#EXTINF:0 tvg-id="PowerTurkTV.tr" tvg-chno="90" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=176662368.png" group-title="" tvg-name="89 - PowerTürk TV",90 - PowerTürk TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -699,7 +699,7 @@ https://yayin.santraltr.com/hls/toppop_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="101" tvg-country="TR" tvg-logo="" group-title="" tvg-name="100 - Power TV (480p)",101 - Power TV (480p)
+#EXTINF:0 tvg-id="PowerTV.tr" tvg-chno="101" tvg-country="TR" tvg-logo="" group-title="" tvg-name="100 - Power TV (480p)",101 - Power TV (480p)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -762,7 +762,7 @@ https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-ipt
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://213.91.179.28:8000/play/a04b
-#EXTINF:0 tvg-chno="110" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3124431103.png" group-title="" tvg-name="109 - Çiftçi TV",110 - Çiftçi TV
+#EXTINF:0 tvg-id="CiftciTV.tr" tvg-chno="110" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3124431103.png" group-title="" tvg-name="109 - Çiftçi TV",110 - Çiftçi TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -790,7 +790,7 @@ https://live.euromediacenter.com/tvmor/index_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/ftvturk/bant1/playlist_480p.m3u8#all
-#EXTINF:0 tvg-chno="114" tvg-country="TR" tvg-logo="" group-title="" tvg-name="113 - Al Zahra TV Turkic",114 - Al Zahra TV Turkic
+#EXTINF:0 tvg-id="AlZahraTVTurkic.tr" tvg-chno="114" tvg-country="TR" tvg-logo="" group-title="" tvg-name="113 - Al Zahra TV Turkic",114 - Al Zahra TV Turkic
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -818,7 +818,7 @@ https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://dost.stream.emsal.im/tv/live_480p.m3u8
-#EXTINF:0 tvg-chno="118" tvg-country="TR" tvg-logo="https://i.ibb.co/HXMLHcS/lalegul.jpg" group-title="" tvg-name="117 - Lalegül TV",118 - Lalegül TV
+#EXTINF:0 tvg-id="LalegulTV.tr" tvg-chno="118" tvg-country="TR" tvg-logo="https://i.ibb.co/HXMLHcS/lalegul.jpg" group-title="" tvg-name="117 - Lalegül TV",118 - Lalegül TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -853,7 +853,7 @@ https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="123" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=786317112.png" group-title="" tvg-name="122 - Semerkand TV",123 - Semerkand TV
+#EXTINF:0 tvg-id="SemerkandTV.tr" tvg-chno="123" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=786317112.png" group-title="" tvg-name="122 - Semerkand TV",123 - Semerkand TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -930,7 +930,7 @@ https://starmenajo.com/hls/almahriah/index_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://mn-nl.mncdn.com/elsharq_live/live/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="134" tvg-country="TR" tvg-logo="" group-title="" tvg-name="133 - Kanal Avrupa",134 - Kanal Avrupa
+#EXTINF:0 tvg-id="KanalAvrupa.tr" tvg-chno="134" tvg-country="TR" tvg-logo="" group-title="" tvg-name="133 - Kanal Avrupa",134 - Kanal Avrupa
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -951,7 +951,7 @@ https://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_480p/
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.euromediacenter.com/balkanturktv/index_480p.m3u8
-#EXTINF:0 tvg-chno="137" tvg-country="TR" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="" tvg-name="136 - Thaqalayn TV",137 - Thaqalayn TV
+#EXTINF:0 tvg-id="ThaqalaynTV.tr" tvg-chno="137" tvg-country="TR" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="" tvg-name="136 - Thaqalayn TV",137 - Thaqalayn TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1021,7 +1021,7 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trtarabi.medya.trt.com.tr/master_480.m3u8
-#EXTINF:0 tvg-chno="147" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=691149597.png" group-title="" tvg-name="146 - TRT Avaz",147 - TRT Avaz
+#EXTINF:0 tvg-id="TRTAvaz.tr" tvg-chno="147" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=691149597.png" group-title="" tvg-name="146 - TRT Avaz",147 - TRT Avaz
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1056,7 +1056,7 @@ https://live.artidijitalmedya.com/artidijital_astv/astv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="152" tvg-country="TR" tvg-logo="https://i.imgur.com/a3w9eFe.png" group-title="" tvg-name="151 - Alanya Posta TV",152 - Alanya Posta TV
+#EXTINF:0 tvg-id="AlanyaPostaTV.tr" tvg-chno="152" tvg-country="TR" tvg-logo="https://i.imgur.com/a3w9eFe.png" group-title="" tvg-name="151 - Alanya Posta TV",152 - Alanya Posta TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1070,14 +1070,14 @@ https://api-tv3.yayin.com.tr/postatv/postatv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/altastv/bant1/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="154" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=511738384.png" group-title="" tvg-name="153 - ARAS TV",154 - ARAS TV
+#EXTINF:0 tvg-id="ARASTV.tr" tvg-chno="154" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=511738384.png" group-title="" tvg-name="153 - ARAS TV",154 - ARAS TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://1.rtmp.org/tv217/yayin.stream/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="155" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=930209556.png" group-title="" tvg-name="154 - ATV Alanya",155 - ATV Alanya
+#EXTINF:0 tvg-id="ATVAlanya.tr" tvg-chno="155" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=930209556.png" group-title="" tvg-name="154 - ATV Alanya",155 - ATV Alanya
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1091,21 +1091,21 @@ https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/chunks_480p.m3u8
-#EXTINF:0 tvg-chno="157" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2650916441.png" group-title="" tvg-name="156 - Çay TV",157 - Çay TV
+#EXTINF:0 tvg-id="CayTV.tr" tvg-chno="157" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2650916441.png" group-title="" tvg-name="156 - Çay TV",157 - Çay TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/caytv/bant1/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="158" tvg-country="TR" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="" tvg-name="157 - Deniz Postası TV",158 - Deniz Postası TV
+#EXTINF:0 tvg-id="DenizPostasiTV.tr" tvg-chno="158" tvg-country="TR" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="" tvg-name="157 - Deniz Postası TV",158 - Deniz Postası TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="159" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1072972009.png" group-title="" tvg-name="158 - Dim TV",159 - Dim TV
+#EXTINF:0 tvg-id="DIMTV.tr" tvg-chno="159" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1072972009.png" group-title="" tvg-name="158 - Dim TV",159 - Dim TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1133,7 +1133,7 @@ https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="163" tvg-country="TR" tvg-logo="https://i.imgur.com/HF7N4Li.png" group-title="" tvg-name="162 - Erzurum Web TV",163 - Erzurum Web TV
+#EXTINF:0 tvg-id="ErzurumWebTV.tr" tvg-chno="163" tvg-country="TR" tvg-logo="https://i.imgur.com/HF7N4Li.png" group-title="" tvg-name="162 - Erzurum Web TV",163 - Erzurum Web TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1175,14 +1175,14 @@ https://live.artidijitalmedya.com/artidijital_grt/grt/chunks_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/gtv/bant1/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="169" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1602719314.png" group-title="" tvg-name="168 - Hunat TV",169 - Hunat TV
+#EXTINF:0 tvg-id="HunatTV.tr" tvg-chno="169" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1602719314.png" group-title="" tvg-name="168 - Hunat TV",169 - Hunat TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="170" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2488859400.png" group-title="" tvg-name="169 - İçel TV",170 - İçel TV
+#EXTINF:0 tvg-id="IcelTV.tr" tvg-chno="170" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2488859400.png" group-title="" tvg-name="169 - İçel TV",170 - İçel TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1210,14 +1210,14 @@ https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="174" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2917371409.png" group-title="" tvg-name="173 - Kanal 12",174 - Kanal 12
+#EXTINF:0 tvg-id="Kanal12.tr" tvg-chno="174" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2917371409.png" group-title="" tvg-name="173 - Kanal 12",174 - Kanal 12
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="175" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=532894209.png" group-title="" tvg-name="174 - Kanal 15",175 - Kanal 15
+#EXTINF:0 tvg-id="Kanal15.tr" tvg-chno="175" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=532894209.png" group-title="" tvg-name="174 - Kanal 15",175 - Kanal 15
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1231,7 +1231,7 @@ https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.euromediacenter.com/kanal19/tracks-v1a1/mono_480p.m3u8
-#EXTINF:0 tvg-chno="177" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=370660623.png" group-title="" tvg-name="176 - Kanal 23",177 - Kanal 23
+#EXTINF:0 tvg-id="Kanal23.tr" tvg-chno="177" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=370660623.png" group-title="" tvg-name="176 - Kanal 23",177 - Kanal 23
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1245,28 +1245,28 @@ https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="179" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1558612099.png" group-title="" tvg-name="178 - Kanal 3",179 - Kanal 3
+#EXTINF:0 tvg-id="Kanal3.tr" tvg-chno="179" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1558612099.png" group-title="" tvg-name="178 - Kanal 3",179 - Kanal 3
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="180" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3760926490.png" group-title="" tvg-name="179 - Kanal 32",180 - Kanal 32
+#EXTINF:0 tvg-id="Kanal32.tr" tvg-chno="180" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3760926490.png" group-title="" tvg-name="179 - Kanal 32",180 - Kanal 32
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/kanal32/bant1/chunks_480p.m3u8
-#EXTINF:0 tvg-chno="181" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3712681642.png" group-title="" tvg-name="180 - Kanal 33",181 - Kanal 33
+#EXTINF:0 tvg-id="Kanal33.tr" tvg-chno="181" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3712681642.png" group-title="" tvg-name="180 - Kanal 33",181 - Kanal 33
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/kanal33/bant1/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="182" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1869339322.png" group-title="" tvg-name="181 - Kanal 34",182 - Kanal 34
+#EXTINF:0 tvg-id="Kanal34.tr" tvg-chno="182" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=1869339322.png" group-title="" tvg-name="181 - Kanal 34",182 - Kanal 34
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1287,7 +1287,7 @@ https://kanal53.ozelip.com:3448/hybrid/play_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="185" tvg-country="TR" tvg-logo="" group-title="" tvg-name="184 - Kanal B",185 - Kanal B
+#EXTINF:0 tvg-id="KanalB.tr" tvg-chno="185" tvg-country="TR" tvg-logo="" group-title="" tvg-name="184 - Kanal B",185 - Kanal B
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1301,14 +1301,14 @@ https://tv.kanalb.tr/hls/kanalb/index_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="187" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=221540542.png" group-title="" tvg-name="186 - Kanal V",187 - Kanal V
+#EXTINF:0 tvg-id="KanalV.tr" tvg-chno="187" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=221540542.png" group-title="" tvg-name="186 - Kanal V",187 - Kanal V
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="188" tvg-country="TR" tvg-logo="https://i.imgur.com/MymuDJ1.png" group-title="" tvg-name="187 - Kay TV",188 - Kay TV
+#EXTINF:0 tvg-id="KayTV.tr" tvg-chno="188" tvg-country="TR" tvg-logo="https://i.imgur.com/MymuDJ1.png" group-title="" tvg-name="187 - Kay TV",188 - Kay TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1350,7 +1350,7 @@ https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/chunklist_w16313685_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="194" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3132704137.png" group-title="" tvg-name="193 - Mercan TV",194 - Mercan TV
+#EXTINF:0 tvg-id="MercanTV.tr" tvg-chno="194" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3132704137.png" group-title="" tvg-name="193 - Mercan TV",194 - Mercan TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1378,7 +1378,7 @@ https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="198" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3855597416.png" group-title="" tvg-name="197 - Ton TV",198 - Ton TV
+#EXTINF:0 tvg-id="TonTV.tr" tvg-chno="198" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3855597416.png" group-title="" tvg-name="197 - Ton TV",198 - Ton TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1399,42 +1399,42 @@ https://edge1.socialsmart.tv/tv1/bant1/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="201" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2106403864.png" group-title="" tvg-name="200 - TV 41",201 - TV 41
+#EXTINF:0 tvg-id="TV41.tr" tvg-chno="201" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2106403864.png" group-title="" tvg-name="200 - TV 41",201 - TV 41
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="202" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=4050748781.png" group-title="" tvg-name="201 - TV 52",202 - TV 52
+#EXTINF:0 tvg-id="TV52.tr" tvg-chno="202" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=4050748781.png" group-title="" tvg-name="201 - TV 52",202 - TV 52
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/tv52/bant1/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="203" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3341720640.png" group-title="" tvg-name="202 - TV DEN",203 - TV DEN
+#EXTINF:0 tvg-id="TVDen.tr" tvg-chno="203" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3341720640.png" group-title="" tvg-name="202 - TV DEN",203 - TV DEN
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://canli.tvden.com.tr/hls/live_480p.m3u8
-#EXTINF:0 tvg-chno="204" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=949033122.png" group-title="" tvg-name="203 - Vuslat TV",204 - Vuslat TV
+#EXTINF:0 tvg-id="VuslatTV.tr" tvg-chno="204" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=949033122.png" group-title="" tvg-name="203 - Vuslat TV",204 - Vuslat TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="205" tvg-country="TR" tvg-logo="" group-title="" tvg-name="204 - Natural TV",205 - Natural TV
+#EXTINF:0 tvg-id="NaturalTV.tr" tvg-chno="205" tvg-country="TR" tvg-logo="" group-title="" tvg-name="204 - Natural TV",205 - Natural TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/naturaltv/bant1/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="206" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2354543811.png" group-title="" tvg-name="205 - Sun RTV",206 - Sun RTV
+#EXTINF:0 tvg-id="SunRTV.tr" tvg-chno="206" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2354543811.png" group-title="" tvg-name="205 - Sun RTV",206 - Sun RTV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1469,7 +1469,7 @@ https://live.yoltv.com/hls/stream_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://145.239.58.133:28008/kanalada/kanalada/sec-f5-v1-a1_480p.m3u8?app=supersatforum
-#EXTINF:0 tvg-chno="211" tvg-country="TR" tvg-logo="" group-title="" tvg-name="210 - Kanal Urfa",211 - Kanal Urfa
+#EXTINF:0 tvg-id="KanalUrfa.tr" tvg-chno="211" tvg-country="TR" tvg-logo="" group-title="" tvg-name="210 - Kanal Urfa",211 - Kanal Urfa
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1490,7 +1490,7 @@ https://tv191.radyotelekom.com.tr:3612/stream/play_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="214" tvg-country="TR" tvg-logo="" group-title="" tvg-name="213 - ETV Manisa",214 - ETV Manisa
+#EXTINF:0 tvg-id="ETVManisa.tr" tvg-chno="214" tvg-country="TR" tvg-logo="" group-title="" tvg-name="213 - ETV Manisa",214 - ETV Manisa
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -1504,7 +1504,7 @@ https://edge1.socialsmart.tv/manisaetv/bant1/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="216" tvg-country="TR" tvg-logo="https://i.imgur.com/6GNp7f8.png" group-title="" tvg-name="215 - Line TV",216 - Line TV
+#EXTINF:0 tvg-id="LineTV.tr" tvg-chno="216" tvg-country="TR" tvg-logo="https://i.imgur.com/6GNp7f8.png" group-title="" tvg-name="215 - Line TV",216 - Line TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
