@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-11-26 19:50 UTC
+- Executado em: 2026-11-29 17:46 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **215**
 - URLs únicas: **215**
@@ -9,13 +9,13 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| LINK NÃO ENCONTRADO (404) | 114 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 68 |
+| LINK NÃO ENCONTRADO (404) | 115 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 64 |
 | FALHA DE CONEXÃO (URLError) | 19 |
 | ACESSO NEGADO — possível restrição regional ou autorização | 7 |
-| ERRO HTTP 500 | 4 |
+| ERRO HTTP 502 | 5 |
+| ERRO HTTP 500 | 3 |
 | ERRO HTTP 400 | 1 |
-| ERRO HTTP 502 | 1 |
 | ERRO HTTP 503 | 1 |
 
 ## Detalhamento
@@ -24,18 +24,18 @@
 |---|---|---|---:|
 | 1 - BabyTV | \`138.121.15.230\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 2 - Cartoon Network Türkiye | \`176.65.153.40\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 3 - Minika Çocuk | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 4 - Minika GO | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 3 - Minika Çocuk | \`rnttwmjcin.turknet.ercdn.net\` | ERRO HTTP 502 | 502 |
+| 4 - Minika GO | \`rnttwmjcin.turknet.ercdn.net\` | ERRO HTTP 502 | 502 |
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 10 - BabyFirst TV | \`cdn.fast.jwp.services\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 11 - 24 TV | \`turkmedya-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 12 - Lider Haber | \`nrttn172.kesintisizyayin.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 13 - A Haber | \`trkvz-live.daioncdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 14 - A Para | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 14 - A Para | \`rnttwmjcin.turknet.ercdn.net\` | ERRO HTTP 502 | 502 |
 | 15 - Bengü Türk | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 16 - Bloomberg HT | \`mumbai-edge.smartplaytv.in\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 17 - Bloomberg HT 2 | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -80,7 +80,7 @@
 | 56 - Show TV | \`ciner-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 57 - Star TV | \`dogus-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 58 - teve2 | \`demiroren-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 59 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| 59 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 60 - TV8 | \`tv8-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 61 - TV4 | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 62 - TRT Genç | \`tv-trtgenc.medya.trt.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -96,7 +96,7 @@
 | 72 - Finest TV | \`media.finest.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 73 - 1Mus | \`hz1.teleport.cc\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 74 - 30A Music | \`30a-tv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 75 - Dream Türk | \`live.duhnet.tv\` | ERRO HTTP 500 | 500 |
+| 75 - Dream Türk | \`live.duhnet.tv\` | ERRO HTTP 502 | 502 |
 | 76 - TMB TV | \`str.yodacdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 77 - Med Müzik | \`54.36.110.140\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 78 - Play TV | \`web.onair-radio.eu\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -230,7 +230,7 @@
 | 206 - TBMM TV | \`meclistv-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 207 - Van 65 TV | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 208 - YOL TV | \`live.yoltv.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 209 - Kanal Ada | \`145.239.58.133\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 209 - Kanal Ada | \`145.239.58.133\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 210 - Kanal Urfa | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 211 - Trabzon Buyuksehir Belediyesi TV | \`tv191.radyotelekom.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 212 - Urfanatik TV | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
