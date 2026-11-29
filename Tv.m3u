@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-tr.xml,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml,https://www.open-epg.com/files/turkey1.xml,https://www.open-epg.com/files/turkey2.xml,https://www.open-epg.com/files/turkey3.xml,https://www.open-epg.com/files/turkey4.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz,https://free-epg.de/api/epg/tr.xml,https://raw.githubusercontent.com/GhalebAldoboni/EPG-Guide/master/TurkishEPG.xml,https://raw.githubusercontent.com/hayatiptv/iptv/master/tr-EPG-guide.xml,https://iptv-org.github.io/epg/guides/tr.xml,https://iptv-org.github.io/epg/guides/tr/tvplus.com.tr.epg.xml,https://iptv-org.github.io/epg/guides/tr/digiturk.com.tr.epg.xml,https://iptv-org.github.io/epg/guides/tr/dsmart.com.tr.epg.xml,https://iptv-org.github.io/epg/guides/tr/turksatkablo.com.tr.epg.xml,https://www.bevy.be/bevyfiles/turkeypremium1.xml,https://www.bevy.be/bevyfiles/turkeypremium2.xml,https://www.bevy.be/bevyfiles/turkey.xml,https://epg.tvcdn.net/guide/tr-guide.xml,https://streams.uzunmuhalefet.com/epg/tr.xml,https://my.iptv.community/epg_temp_dl/output-epgs/turkey.xml,https://free-epg.de/api/epg/rytec/tr.xml.gz,https://epg.lat/files/tr.xml.gz,https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/epg/dearbulut-turquia.xml" x-tvg-url="https://iptv-epg.org/files/epg-tr.xml,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml,https://www.open-epg.com/files/turkey1.xml,https://www.open-epg.com/files/turkey2.xml,https://www.open-epg.com/files/turkey3.xml,https://www.open-epg.com/files/turkey4.xml,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR3.xml.gz,https://free-epg.de/api/epg/tr.xml,https://raw.githubusercontent.com/GhalebAldoboni/EPG-Guide/master/TurkishEPG.xml,https://raw.githubusercontent.com/hayatiptv/iptv/master/tr-EPG-guide.xml,https://iptv-org.github.io/epg/guides/tr.xml,https://iptv-org.github.io/epg/guides/tr/tvplus.com.tr.epg.xml,https://iptv-org.github.io/epg/guides/tr/digiturk.com.tr.epg.xml,https://iptv-org.github.io/epg/guides/tr/dsmart.com.tr.epg.xml,https://iptv-org.github.io/epg/guides/tr/turksatkablo.com.tr.epg.xml,https://www.bevy.be/bevyfiles/turkeypremium1.xml,https://www.bevy.be/bevyfiles/turkeypremium2.xml,https://www.bevy.be/bevyfiles/turkey.xml,https://epg.tvcdn.net/guide/tr-guide.xml,https://streams.uzunmuhalefet.com/epg/tr.xml,https://my.iptv.community/epg_temp_dl/output-epgs/turkey.xml,https://free-epg.de/api/epg/rytec/tr.xml.gz,https://epg.lat/files/tr.xml.gz,https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/epg/dearbulut-turquia.xml"
 #FREQUÊNCIA: Satélite: a verificar
-#EXTINF:-1 tvg-id="BABY.TV.tr" tvg-name="BabyTV" tvg-chno="1" group-title="INFANTIS",1 - BabyTV
+#EXTINF:-1 tvg-id="BABY.TV.tr" tvg-logo="https://logo.huhu.to/logo?c=3820420855.png" tvg-name="BabyTV" tvg-chno="1" group-title="INFANTIS",1 - BabyTV
 #EXTVLCOPT:network-caching=2000
 http://138.121.15.230:9002/BABY-TV/index_480p.m3u8
 
@@ -12,13 +12,13 @@ http://176.65.153.40:6002/play/a013/index_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="MinikaCocuk.tr@SD" tvg-name="Minika Çocuk" tvg-chno="3" group-title="INFANTIS" tvg-language="Turkish",3 - Minika Çocuk
+#EXTINF:-1 tvg-id="MinikaCocuk.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1127812993.png" tvg-name="Minika Çocuk" tvg-chno="3" group-title="INFANTIS" tvg-language="Turkish",3 - Minika Çocuk
 #EXTVLCOPT:network-caching=2000
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12207 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="MinikaGo.tr@SD" tvg-name="Minika GO" tvg-chno="4" group-title="INFANTIS" tvg-language="Turkish",4 - Minika GO
+#EXTINF:-1 tvg-id="MinikaGo.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2831274809.png" tvg-name="Minika GO" tvg-chno="4" group-title="INFANTIS" tvg-language="Turkish",4 - Minika GO
 #EXTVLCOPT:network-caching=3000
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_480p.m3u8
 
@@ -30,13 +30,13 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12015 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TRTCocuk.tr@SD" tvg-name="TRT Çocuk" tvg-chno="6" group-title="INFANTIS" tvg-language="Turkish",6 - TRT Çocuk
+#EXTINF:-1 tvg-id="TRTCocuk.tr@SD" tvg-logo="https://i.ibb.co/mbvwYMB/trt-cocuk.png" tvg-name="TRT Çocuk" tvg-chno="6" group-title="INFANTIS" tvg-language="Turkish",6 - TRT Çocuk
 #EXTVLCOPT:network-caching=3000
 https://tv-trtcocuk.medya.trt.com.tr/master_480.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11794 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr@SD" tvg-name="TRT Diyanet Çocuk" tvg-chno="7" group-title="INFANTIS" tvg-language="Turkish",7 - TRT Diyanet Çocuk
+#EXTINF:-1 tvg-id="TRTDiyanetCocuk.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1101849390.png" tvg-name="TRT Diyanet Çocuk" tvg-chno="7" group-title="INFANTIS" tvg-language="Turkish",7 - TRT Diyanet Çocuk
 #EXTVLCOPT:network-caching=2000
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_480.m3u8
 
@@ -60,7 +60,7 @@ https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest/1_480p.m3u
 
 #FREQUÊNCIA: Türksat 4A: 11862 V, SR 16666, FEC 2/3
 
-#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-name="24 TV" tvg-chno="11" group-title="NOTÍCIAS" tvg-language="Turkish",11 - 24 TV
+#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3822901239.png" tvg-name="24 TV" tvg-chno="11" group-title="NOTÍCIAS" tvg-language="Turkish",11 - 24 TV
 #EXTVLCOPT:network-caching=2000
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 
@@ -72,25 +72,25 @@ http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11862 V, SR 16666, FEC 2/3
 
-#EXTINF:-1 tvg-id="AHaber.tr@SD" tvg-name="A Haber" tvg-chno="13" group-title="NOTÍCIAS" tvg-language="Turkish",13 - A Haber
+#EXTINF:-1 tvg-id="AHaber.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1596095882.png" tvg-name="A Haber" tvg-chno="13" group-title="NOTÍCIAS" tvg-language="Turkish",13 - A Haber
 #EXTVLCOPT:network-caching=2000
 https://trkvz-live.daioncdn.net/ahaber/ahaber.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12207 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="8yfvm8ak2t1qoe6" tvg-name="A Para" tvg-chno="14" group-title="NOTÍCIAS" tvg-language="Turkish",14 - A Para
+#EXTINF:-1 tvg-id="8yfvm8ak2t1qoe6" tvg-logo="https://logo.huhu.to/logo?c=3892017014.png" tvg-name="A Para" tvg-chno="14" group-title="NOTÍCIAS" tvg-language="Turkish",14 - A Para
 #EXTVLCOPT:network-caching=3000
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12207 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-name="Bengü Türk" tvg-chno="15" group-title="NOTÍCIAS" tvg-language="Turkish",15 - Bengü Türk
+#EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-logo="https://logo.huhu.to/logo?c=3030241554.png" tvg-name="Bengü Türk" tvg-chno="15" group-title="NOTÍCIAS" tvg-language="Turkish",15 - Bengü Türk
 #EXTVLCOPT:network-caching=2000
 https://tv.ensonhaber.com/benguturk/benguturk_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11996 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="BloombergHT.tr@SD" tvg-name="Bloomberg HT" tvg-chno="16" group-title="NOTÍCIAS" tvg-language="Turkish",16 - Bloomberg HT
+#EXTINF:-1 tvg-id="BloombergHT.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=223866535.png" tvg-name="Bloomberg HT" tvg-chno="16" group-title="NOTÍCIAS" tvg-language="Turkish",16 - Bloomberg HT
 #EXTVLCOPT:network-caching=3000
 https://mumbai-edge.smartplaytv.in/BloombergHT/index_480p.m3u8
 
@@ -102,13 +102,13 @@ https://tv.ensonhaber.com/bloomberght/bloomberght_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="CNBCe.tr@SD" tvg-name="CNBC e" tvg-chno="18" group-title="NOTÍCIAS" tvg-language="Turkish",18 - CNBC e
+#EXTINF:-1 tvg-id="CNBCe.tr@SD" tvg-logo="https://i.ibb.co/5FjLh2Z/cnbc-e.png" tvg-name="CNBC e" tvg-chno="18" group-title="NOTÍCIAS" tvg-language="Turkish",18 - CNBC e
 #EXTVLCOPT:network-caching=3000
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12034 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="CNNTurk.tr@SD" tvg-name="CNN Türk" tvg-chno="19" group-title="NOTÍCIAS" tvg-language="Turkish",19 - CNN Türk
+#EXTINF:-1 tvg-id="CNNTurk.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=413381526.png" tvg-name="CNN Türk" tvg-chno="19" group-title="NOTÍCIAS" tvg-language="Turkish",19 - CNN Türk
 #EXTVLCOPT:network-caching=2000
 https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
 
@@ -120,85 +120,85 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="Ekoturk.tr@SD" tvg-name="Ekotürk" tvg-chno="21" group-title="NOTÍCIAS" tvg-language="Turkish",21 - Ekotürk
+#EXTINF:-1 tvg-id="Ekoturk.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2999246297.png" tvg-name="Ekotürk" tvg-chno="21" group-title="NOTÍCIAS" tvg-language="Turkish",21 - Ekotürk
 #EXTVLCOPT:network-caching=2000
 https://cdn.ekoturk.net/hls/master_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="FlashHaberTV.tr@SD" tvg-name="Flash Haber TV" tvg-chno="22" group-title="NOTÍCIAS" tvg-language="Turkish",22 - Flash Haber TV
+#EXTINF:-1 tvg-id="FlashHaberTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3806979011.png" tvg-name="Flash Haber TV" tvg-chno="22" group-title="NOTÍCIAS" tvg-language="Turkish",22 - Flash Haber TV
 #EXTVLCOPT:network-caching=3000
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="HaberGlobal.tr@SD" tvg-name="Haber Global" tvg-chno="23" group-title="NOTÍCIAS" tvg-language="Turkish",23 - Haber Global
+#EXTINF:-1 tvg-id="HaberGlobal.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=652210082.png" tvg-name="Haber Global" tvg-chno="23" group-title="NOTÍCIAS" tvg-language="Turkish",23 - Haber Global
 #EXTVLCOPT:network-caching=2000
 https://tv.ensonhaber.com/tv/tr/haberglobal/index.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="Haber61TV.tr@SD" tvg-name="Haber61 TV" tvg-chno="24" group-title="NOTÍCIAS" tvg-language="Turkish",24 - Haber61 TV
+#EXTINF:-1 tvg-id="Haber61TV.tr@SD" tvg-logo="https://i.imgur.com/2a2XUKl.png" tvg-name="Haber61 TV" tvg-chno="24" group-title="NOTÍCIAS" tvg-language="Turkish",24 - Haber61 TV
 #EXTVLCOPT:network-caching=3000
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12303 V, SR 27500, FEC 3/4 / Türksat 4A: 11845 V, SR 10833, FEC 2/3
 
-#EXTINF:-1 tvg-id="gil1w2erz9l7imc" tvg-name="Habertürk" tvg-chno="25" group-title="NOTÍCIAS" tvg-language="Turkish",25 - Habertürk
+#EXTINF:-1 tvg-id="gil1w2erz9l7imc" tvg-logo="https://logo.huhu.to/logo?c=2402772380.png" tvg-name="Habertürk" tvg-chno="25" group-title="NOTÍCIAS" tvg-language="Turkish",25 - Habertürk
 #EXTVLCOPT:network-caching=2000
 https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12380 V, SR 27500, FEC 3/4 / Türksat 5B: 11225 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="HalkTV.tr@SD" tvg-name="Halk TV" tvg-chno="26" group-title="NOTÍCIAS" tvg-language="Turkish",26 - Halk TV
+#EXTINF:-1 tvg-id="HalkTV.tr@SD" tvg-logo="https://i.ibb.co/DYhmg6k/halk-tv.png" tvg-name="Halk TV" tvg-chno="26" group-title="NOTÍCIAS" tvg-language="Turkish",26 - Halk TV
 #EXTVLCOPT:network-caching=3000
 https://halktv-live.ercdn.net/halktv/halktv.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12303 V, SR 27500, FEC 3/4 / Türksat 4A: 11845 V, SR 10833, FEC 2/3
 
-#EXTINF:-1 tvg-id="IlkeTV.tr@HD" tvg-name="İlke TV" tvg-chno="27" group-title="NOTÍCIAS" tvg-language="Turkish",27 - İlke TV
+#EXTINF:-1 tvg-id="IlkeTV.tr@HD" tvg-logo="https://logo.huhu.to/logo?c=1743510188.png" tvg-name="İlke TV" tvg-chno="27" group-title="NOTÍCIAS" tvg-language="Turkish",27 - İlke TV
 #EXTVLCOPT:network-caching=2000
 https://stream.ilketv.com.tr/hls/ilkecanli_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="NTV.tr@SD" tvg-name="NTV" tvg-chno="28" group-title="NOTÍCIAS" tvg-language="Turkish",28 - NTV
+#EXTINF:-1 tvg-id="NTV.tr@SD" tvg-logo="https://i.ibb.co/gRR1zpm/ntv.png" tvg-name="NTV" tvg-chno="28" group-title="NOTÍCIAS" tvg-language="Turkish",28 - NTV
 #EXTVLCOPT:network-caching=3000
 https://dogus-live.daioncdn.net/ntv/playlist.m3u8
 
 #FREQUÊNCIA: Türksat 3A: 12729 V, SR 30000, FEC 2/3
 
-#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-name="TELE1" tvg-chno="29" group-title="NOTÍCIAS" tvg-language="Turkish",29 - TELE1
+#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1357624643.png" tvg-name="TELE1" tvg-chno="29" group-title="NOTÍCIAS" tvg-language="Turkish",29 - TELE1
 #EXTVLCOPT:network-caching=2000
 https://tele1-live.ercdn.net/tele1/tele1_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TGRTHaber.tr@SD" tvg-name="TGRT Haber" tvg-chno="30" group-title="NOTÍCIAS" tvg-language="Turkish",30 - TGRT Haber
+#EXTINF:-1 tvg-id="TGRTHaber.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1718429323.png" tvg-name="TGRT Haber" tvg-chno="30" group-title="NOTÍCIAS" tvg-language="Turkish",30 - TGRT Haber
 #EXTVLCOPT:network-caching=3000
 https://canli.tgrthaber.com/tgrt_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TRTHaber.tr@SD" tvg-name="TRT Haber" tvg-chno="31" group-title="NOTÍCIAS" tvg-language="Turkish",31 - TRT Haber
+#EXTINF:-1 tvg-id="TRTHaber.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2003703357.png" tvg-name="TRT Haber" tvg-chno="31" group-title="NOTÍCIAS" tvg-language="Turkish",31 - TRT Haber
 #EXTVLCOPT:network-caching=2000
 https://tv-trthaber.medya.trt.com.tr/master_480.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12073 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TRTWorld.tr@SD" tvg-name="TRT World" tvg-chno="32" group-title="NOTÍCIAS" tvg-language="Turkish",32 - TRT World
+#EXTINF:-1 tvg-id="TRTWorld.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3203147403.png" tvg-name="TRT World" tvg-chno="32" group-title="NOTÍCIAS" tvg-language="Turkish",32 - TRT World
 #EXTVLCOPT:network-caching=3000
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12092 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="TurkHaberTV.tr@SD" tvg-name="TürkHaber" tvg-chno="33" group-title="NOTÍCIAS" tvg-language="Turkish",33 - TürkHaber
+#EXTINF:-1 tvg-id="TurkHaberTV.tr@SD" tvg-logo="https://i.ibb.co/ySv65wg/turk-haber.png" tvg-name="TürkHaber" tvg-chno="33" group-title="NOTÍCIAS" tvg-language="Turkish",33 - TürkHaber
 #EXTVLCOPT:network-caching=2000
 https://edge1.socialsmart.tv/turkhaber/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11996 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="5i5mds6ap6h7m7w" tvg-name="TV100" tvg-chno="34" group-title="NOTÍCIAS" tvg-language="Turkish",34 - TV100
+#EXTINF:-1 tvg-id="5i5mds6ap6h7m7w" tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" tvg-name="TV100" tvg-chno="34" group-title="NOTÍCIAS" tvg-language="Turkish",34 - TV100
 #EXTVLCOPT:network-caching=3000
 https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
 
@@ -210,25 +210,25 @@ https://ip252.ozelip.com:1936/protv5/protv5/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11901 V, SR 12500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TVNET.tr@SD" tvg-name="TVNET" tvg-chno="36" group-title="NOTÍCIAS" tvg-language="Turkish",36 - TVNET
+#EXTINF:-1 tvg-id="TVNET.tr@SD" tvg-logo="https://i.ibb.co/1RWhvy4/tvnet.png" tvg-name="TVNET" tvg-chno="36" group-title="NOTÍCIAS" tvg-language="Turkish",36 - TVNET
 #EXTVLCOPT:network-caching=3000
 https://tv.ensonhaber.com/tv/tr/tvnet/index.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="UlkeTV.tr@SD" tvg-name="Ülke TV" tvg-chno="37" group-title="NOTÍCIAS" tvg-language="Turkish",37 - Ülke TV
+#EXTINF:-1 tvg-id="UlkeTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3053206623.png" tvg-name="Ülke TV" tvg-chno="37" group-title="NOTÍCIAS" tvg-language="Turkish",37 - Ülke TV
 #EXTVLCOPT:network-caching=2000
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12207 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="SozcuTV.tr@SD" tvg-name="Sözcü TV" tvg-chno="38" group-title="NOTÍCIAS" tvg-language="Turkish",38 - Sözcü TV
+#EXTINF:-1 tvg-id="SozcuTV.tr@SD" tvg-logo="https://i.imgur.com/BxpdvsG.png" tvg-name="Sözcü TV" tvg-chno="38" group-title="NOTÍCIAS" tvg-language="Turkish",38 - Sözcü TV
 #EXTVLCOPT:network-caching=3000
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="3kluptlla8k8re0" tvg-name="Ekol TV" tvg-chno="39" group-title="NOTÍCIAS" tvg-language="Turkish",39 - Ekol TV
+#EXTINF:-1 tvg-id="3kluptlla8k8re0" tvg-logo="https://logo.huhu.to/logo?c=414950309.png" tvg-name="Ekol TV" tvg-chno="39" group-title="NOTÍCIAS" tvg-language="Turkish",39 - Ekol TV
 #EXTVLCOPT:network-caching=2000
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv_480p.m3u8
 
@@ -240,13 +240,13 @@ https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="TYT.TÜRK.tr" tvg-name="TYT TÜRK" tvg-chno="41" group-title="NOTÍCIAS" tvg-language="Turkish",41 - TYT TÜRK
+#EXTINF:-1 tvg-id="TYT.TÜRK.tr" tvg-logo="https://tytturk.com/upload/tyt-logo.png" tvg-name="TYT TÜRK" tvg-chno="41" group-title="NOTÍCIAS" tvg-language="Turkish",41 - TYT TÜRK
 #EXTVLCOPT:network-caching=2000
 https://tytturk-live.ercdn.net/tytturk/tytturk_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12423 V, SR 27500, FEC 2/3
 
-#EXTINF:-1 tvg-id="LifeTV.tr@SD" tvg-name="Life TV" tvg-chno="42" group-title="NOTÍCIAS" tvg-language="Turkish",42 - Life TV
+#EXTINF:-1 tvg-id="LifeTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3572490349.png" tvg-name="Life TV" tvg-chno="42" group-title="NOTÍCIAS" tvg-language="Turkish",42 - Life TV
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist_480p.m3u8
 
@@ -258,7 +258,7 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/k
 
 #FREQUÊNCIA: Türksat 4A: 12458 V, SR 30000, FEC 2/3
 
-#EXTINF:-1 tvg-id="360.tr@SD" tvg-name="360 TV" tvg-chno="44" group-title="ENTRETENIMENTO" tvg-language="Turkish",44 - 360 TV
+#EXTINF:-1 tvg-id="360.tr@SD" tvg-logo="https://i.ibb.co/RCYWMyN/360.png" tvg-name="360 TV" tvg-chno="44" group-title="ENTRETENIMENTO" tvg-language="Turkish",44 - 360 TV
 #EXTVLCOPT:network-caching=3000
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 
@@ -270,49 +270,49 @@ https://hls.4utv.live/hls/stream_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12207 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="A2TV.tr@SD" tvg-name="A2" tvg-chno="46" group-title="ENTRETENIMENTO" tvg-language="Turkish",46 - A2
+#EXTINF:-1 tvg-id="A2TV.tr@SD" tvg-logo="https://i.ibb.co/Y2fyvM7/a2.png" tvg-name="A2" tvg-chno="46" group-title="ENTRETENIMENTO" tvg-language="Turkish",46 - A2
 #EXTVLCOPT:network-caching=3000
 https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="ATV.tr@SD" tvg-name="ATV" tvg-chno="47" group-title="ENTRETENIMENTO" tvg-language="Turkish",47 - ATV
+#EXTINF:-1 tvg-id="ATV.tr@SD" tvg-logo="https://i.ibb.co/DwFJ0vn/atv.png" tvg-name="ATV" tvg-chno="47" group-title="ENTRETENIMENTO" tvg-language="Turkish",47 - ATV
 #EXTVLCOPT:network-caching=2000
 https://trkvz-live.daioncdn.net/atv/atv.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="BeyazTV.tr@SD" tvg-name="Beyaz TV" tvg-chno="48" group-title="ENTRETENIMENTO" tvg-language="Turkish",48 - Beyaz TV
+#EXTINF:-1 tvg-id="BeyazTV.tr@SD" tvg-logo="https://i.ibb.co/1mftzTP/beyaz-tv.png" tvg-name="Beyaz TV" tvg-chno="48" group-title="ENTRETENIMENTO" tvg-language="Turkish",48 - Beyaz TV
 #EXTVLCOPT:network-caching=3000
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 
 #FREQUÊNCIA: Türksat 5B: 11425 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="BiKanal.tr@SD" tvg-name="Bi Kanal" tvg-chno="49" group-title="ENTRETENIMENTO" tvg-language="Turkish",49 - Bi Kanal
+#EXTINF:-1 tvg-id="BiKanal.tr@SD" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" tvg-name="Bi Kanal" tvg-chno="49" group-title="ENTRETENIMENTO" tvg-language="Turkish",49 - Bi Kanal
 #EXTVLCOPT:network-caching=2000
 https://bikanal-live.ercdn.net/bikanal/bikanal_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11996 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="BirTV.tr@SD" tvg-name="Bir TV" tvg-chno="50" group-title="ENTRETENIMENTO" tvg-language="Turkish",50 - Bir TV
+#EXTINF:-1 tvg-id="BirTV.tr@SD" tvg-logo="https://i.ibb.co/dDdPMWq/birtv.png" tvg-name="Bir TV" tvg-chno="50" group-title="ENTRETENIMENTO" tvg-language="Turkish",50 - Bir TV
 #EXTVLCOPT:network-caching=3000
 https://edge.taksimbilisim.com/birtv/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12303 V, SR 27500, FEC 3/4 / Türksat 4A: 11845 V, SR 10833, FEC 2/3
 
-#EXTINF:-1 tvg-id="EuroD.tr@SD" tvg-name="Euro D" tvg-chno="51" group-title="ENTRETENIMENTO" tvg-language="Turkish",51 - EURO D
+#EXTINF:-1 tvg-id="EuroD.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1290434890.png" tvg-name="Euro D" tvg-chno="51" group-title="ENTRETENIMENTO" tvg-language="Turkish",51 - EURO D
 #EXTVLCOPT:network-caching=2000
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="Kanal7Avrupa.tr@SD" tvg-name="Kanal 7 Avrupa" tvg-chno="52" group-title="ENTRETENIMENTO" tvg-language="Turkish",52 - Kanal 7 Avrupa
+#EXTINF:-1 tvg-id="Kanal7Avrupa.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=916532487.png" tvg-name="Kanal 7 Avrupa" tvg-chno="52" group-title="ENTRETENIMENTO" tvg-language="Turkish",52 - Kanal 7 Avrupa
 #EXTVLCOPT:network-caching=3000
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12458 V, SR 30000, FEC 2/3
 
-#EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-name="Kanal D" tvg-chno="53" group-title="ENTRETENIMENTO" tvg-language="Turkish",53 - Kanal D
+#EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=387232860.png" tvg-name="Kanal D" tvg-chno="53" group-title="ENTRETENIMENTO" tvg-language="Turkish",53 - Kanal D
 #EXTVLCOPT:network-caching=2000
 https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
 
@@ -324,55 +324,55 @@ https://amg01602-themahqfrance-vivekanald-samsungspain-uu2zn.amagi.tv/ts-eu-w1-n
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Now.tr" tvg-name="NOW" tvg-chno="55" group-title="ENTRETENIMENTO" tvg-language="Turkish",55 - NOW
+#EXTINF:-1 tvg-id="Now.tr" tvg-logo="https://i.ibb.co/QvTPfhs/now.png" tvg-name="NOW" tvg-chno="55" group-title="ENTRETENIMENTO" tvg-language="Turkish",55 - NOW
 #EXTVLCOPT:network-caching=2000
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12303 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="pvr08e5grfsebfw" tvg-name="Show TV" tvg-chno="56" group-title="ENTRETENIMENTO" tvg-language="Turkish",56 - Show TV
+#EXTINF:-1 tvg-id="pvr08e5grfsebfw" tvg-logo="https://i.ibb.co/Rv0rWhZ/show.png" tvg-name="Show TV" tvg-chno="56" group-title="ENTRETENIMENTO" tvg-language="Turkish",56 - Show TV
 #EXTVLCOPT:network-caching=3000
 https://ciner-live.daioncdn.net/showtv/showtv.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12379 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-name="Star TV" tvg-chno="57" group-title="ENTRETENIMENTO" tvg-language="Turkish",57 - Star TV
+#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-logo="https://i.ibb.co/DYyDzGV/star22tv.png" tvg-name="Star TV" tvg-chno="57" group-title="ENTRETENIMENTO" tvg-language="Turkish",57 - Star TV
 #EXTVLCOPT:network-caching=2000
 https://dogus-live.daioncdn.net/startv/playlist.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12245 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="6vs4sg9183gdxth" tvg-name="teve2" tvg-chno="58" group-title="ENTRETENIMENTO" tvg-language="Turkish",58 - teve2
+#EXTINF:-1 tvg-id="6vs4sg9183gdxth" tvg-logo="https://logo.huhu.to/logo?c=4197507696.png" tvg-name="teve2" tvg-chno="58" group-title="ENTRETENIMENTO" tvg-language="Turkish",58 - teve2
 #EXTVLCOPT:network-caching=3000
 https://demiroren-live.daioncdn.net/teve2/teve2.m3u8
 
 #FREQUÊNCIA: Türksat 6A: 12149 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TRT1.tr@SD" tvg-name="TRT 1" tvg-chno="59" group-title="ENTRETENIMENTO" tvg-language="Turkish",59 - TRT 1
+#EXTINF:-1 tvg-id="TRT1.tr@SD" tvg-logo="https://i.ibb.co/sgsTmb7/trt1.png" tvg-name="TRT 1" tvg-chno="59" group-title="ENTRETENIMENTO" tvg-language="Turkish",59 - TRT 1
 #EXTVLCOPT:network-caching=2000
 https://tv-trt1.medya.trt.com.tr/master_480.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12092 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="TV8.tr@SD" tvg-name="TV8" tvg-chno="60" group-title="ENTRETENIMENTO" tvg-language="Turkish",60 - TV8
+#EXTINF:-1 tvg-id="TV8.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=4292306921.png" tvg-name="TV8" tvg-chno="60" group-title="ENTRETENIMENTO" tvg-language="Turkish",60 - TV8
 #EXTVLCOPT:network-caching=3000
 https://tv8-live.daioncdn.net/tv8/tv8.m3u8
 
 #FREQUÊNCIA: Türksat 6A: 12111 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TV4.tr@SD" tvg-name="TV4" tvg-chno="61" group-title="ENTRETENIMENTO" tvg-language="Turkish",61 - TV4
+#EXTINF:-1 tvg-id="TV4.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=975669992.png" tvg-name="TV4" tvg-chno="61" group-title="ENTRETENIMENTO" tvg-language="Turkish",61 - TV4
 #EXTVLCOPT:network-caching=2000
 https://turkmedya-live.ercdn.net/tv4/tv4_480p.m3u8
 
 #FREQUÊNCIA: Türksat 5B: 11225 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="TRTGenc.tr@SD" tvg-name="TRT Genç" tvg-chno="62" group-title="ENTRETENIMENTO" tvg-language="Turkish",62 - TRT Genç
+#EXTINF:-1 tvg-id="TRTGenc.tr@SD" tvg-logo="https://i.imgur.com/fCHQYWS.png" tvg-name="TRT Genç" tvg-chno="62" group-title="ENTRETENIMENTO" tvg-language="Turkish",62 - TRT Genç
 #EXTVLCOPT:network-caching=3000
 https://tv-trtgenc.medya.trt.com.tr/master_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12015 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="jgskjh5s5asjefn" tvg-name="CİNE1" tvg-chno="63" group-title="FILMES E SÉRIES" tvg-language="Turkish",63 - CİNE1
+#EXTINF:-1 tvg-id="jgskjh5s5asjefn" tvg-logo="https://cine1.com.tr/img/cine1loogo.png" tvg-name="CİNE1" tvg-chno="63" group-title="FILMES E SÉRIES" tvg-language="Turkish",63 - CİNE1
 #EXTVLCOPT:network-caching=2000
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_480p.m3u8
 
@@ -390,7 +390,7 @@ https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_480p.m3u8?sid=yoAHas4-h0yTN6NtBHZwp
 
 #FREQUÊNCIA: Türksat 4A: 11789 H, SR 20000, FEC 3/4
 
-#EXTINF:-1 tvg-id="BBCFirst.uk@Turkiye" tvg-name="BBC First Türkiye" tvg-chno="66" group-title="FILMES E SÉRIES" tvg-language="Turkish",66 - BBC First Türkiye
+#EXTINF:-1 tvg-id="BBCFirst.uk@Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" tvg-name="BBC First Türkiye" tvg-chno="66" group-title="FILMES E SÉRIES" tvg-language="Turkish",66 - BBC First Türkiye
 #EXTVLCOPT:network-caching=3000
 http://88.212.7.14/live/bbc_first/index_480p.m3u8
 
@@ -402,25 +402,25 @@ https://raw.githubusercontent.com/Tahir2020/TR_Avrupa/refs/heads/main/playlist/A
 
 #FREQUÊNCIA: Türksat 4A: 12379 H, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-name="Dizi TV" tvg-chno="68" group-title="FILMES E SÉRIES" tvg-language="Turkish",68 - Dizi TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/d/d5/Dizi_TV_logosu.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" tvg-name="Dizi TV" tvg-chno="68" group-title="FILMES E SÉRIES" tvg-language="Turkish",68 - Dizi TV
 #EXTVLCOPT:network-caching=3000
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="TLC.tr@SD" tvg-name="TLC" tvg-chno="69" group-title="DOCUMENTÁRIOS" tvg-language="Turkish",69 - TLC
+#EXTINF:-1 tvg-id="TLC.tr@SD" tvg-logo="https://i.ibb.co/Z1vHy41/tlc.png" tvg-name="TLC" tvg-chno="69" group-title="DOCUMENTÁRIOS" tvg-language="Turkish",69 - TLC
 #EXTVLCOPT:network-caching=2000
 https://dogus-live.daioncdn.net/tlc/playlist.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12245 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="LoveNature.ca@SD" tvg-name="Love Nature" tvg-chno="70" group-title="DOCUMENTÁRIOS" tvg-language="Turkish",70 - Love Nature
+#EXTINF:-1 tvg-id="LoveNature.ca@SD" tvg-logo="https://logo.huhu.to/logo?c=2593800839.png" tvg-name="Love Nature" tvg-chno="70" group-title="DOCUMENTÁRIOS" tvg-language="Turkish",70 - Love Nature
 #EXTVLCOPT:network-caching=3000
 https://mumbai-edge.smartplaytv.in/LoveNature/index_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="TRTEBA.tr@SD" tvg-name="TRT EBA Ortaokul" tvg-chno="71" group-title="CULTURA/EDUCAÇÃO" tvg-language="Turkish",71 - TRT EBA Ortaokul
+#EXTINF:-1 tvg-id="TRTEBA.tr@SD" tvg-logo="https://i.imgur.com/CRBfZi4.png" tvg-name="TRT EBA Ortaokul" tvg-chno="71" group-title="CULTURA/EDUCAÇÃO" tvg-language="Turkish",71 - TRT EBA Ortaokul
 #EXTVLCOPT:network-caching=2000
 https://tv-e-okul01.medya.trt.com.tr/master_480p.m3u8
 
@@ -444,7 +444,7 @@ https://30a-tv.com/music_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12245 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="DreamTurk.tr@SD" tvg-name="Dream Türk" tvg-chno="75" group-title="MÚSICA" tvg-language="Turkish",75 - Dream Türk
+#EXTINF:-1 tvg-id="DreamTurk.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=678794615.png" tvg-name="Dream Türk" tvg-chno="75" group-title="MÚSICA" tvg-language="Turkish",75 - Dream Türk
 #EXTVLCOPT:network-caching=2000
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist_480p.m3u8
 
@@ -456,7 +456,7 @@ https://str.yodacdn.net/tmb_tr_app/tracks-v1a1/mono_480p.m3u8?token=tmb_app_toke
 
 #FREQUÊNCIA: Türksat 6A: 12111 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-name="Med Müzik" tvg-chno="77" group-title="MÚSICA" tvg-language="Turkish",77 - Med Müzik
+#EXTINF:-1 tvg-id="MedMuzik.tr@SD" tvg-logo="https://i.imgur.com/gtUFmCD.png" tvg-name="Med Müzik" tvg-chno="77" group-title="MÚSICA" tvg-language="Turkish",77 - Med Müzik
 #EXTVLCOPT:network-caching=2000
 http://54.36.110.140/live3/live3_480p.m3u8
 
@@ -468,25 +468,25 @@ http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/chunklist_w538521591_480p.m
 
 #FREQUÊNCIA: Türksat 4A: 11887 V, SR 10833, FEC 2/3
 
-#EXTINF:-1 tvg-id="Number1Ask.tr@SD" tvg-name="NR1 Aşk" tvg-chno="79" group-title="MÚSICA" tvg-language="Turkish",79 - NR1 Aşk
+#EXTINF:-1 tvg-id="Number1Ask.tr@SD" tvg-logo="https://i.ibb.co/5cJ0KtQ/nr1-ask.png" tvg-name="NR1 Aşk" tvg-chno="79" group-title="MÚSICA" tvg-language="Turkish",79 - NR1 Aşk
 #EXTVLCOPT:network-caching=2000
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 3A: 12729 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="Number1Damar.tr@SD" tvg-name="NR1 Damar" tvg-chno="80" group-title="MÚSICA" tvg-language="Turkish",80 - NR1 Damar
+#EXTINF:-1 tvg-id="Number1Damar.tr@SD" tvg-logo="https://i.ibb.co/2yCF7ms/nr1-damar.png" tvg-name="NR1 Damar" tvg-chno="80" group-title="MÚSICA" tvg-language="Turkish",80 - NR1 Damar
 #EXTVLCOPT:network-caching=3000
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 3A: 12729 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="Number1Dance.tr@SD" tvg-name="NR1 Dance" tvg-chno="81" group-title="MÚSICA" tvg-language="Turkish",81 - NR1 Dance
+#EXTINF:-1 tvg-id="Number1Dance.tr@SD" tvg-logo="https://i.ibb.co/kXFSFTN/nr1-dance.png" tvg-name="NR1 Dance" tvg-chno="81" group-title="MÚSICA" tvg-language="Turkish",81 - NR1 Dance
 #EXTVLCOPT:network-caching=2000
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12015 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Number1TV.tr@SD" tvg-name="Number 1 TV" tvg-chno="82" group-title="MÚSICA" tvg-language="Turkish",82 - Number 1 TV
+#EXTINF:-1 tvg-id="Number1TV.tr@SD" tvg-logo="https://i.imgur.com/02cDIBi.png" tvg-name="Number 1 TV" tvg-chno="82" group-title="MÚSICA" tvg-language="Turkish",82 - Number 1 TV
 #EXTVLCOPT:network-caching=3000
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist_480p.m3u8
 
@@ -504,13 +504,13 @@ https://listen.powerapp.com.tr/plove/love.smil/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr@SD" tvg-name="PowerTürk Taptaze" tvg-chno="85" group-title="MÚSICA" tvg-language="Turkish",85 - PowerTürk Taptaze
+#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr@SD" tvg-logo="https://i.ibb.co/F5K5xs9/powerturk-taptaze.png" tvg-name="PowerTürk Taptaze" tvg-chno="85" group-title="MÚSICA" tvg-language="Turkish",85 - PowerTürk Taptaze
 #EXTVLCOPT:network-caching=2000
 http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="TRTMuzik.tr@SD" tvg-name="TRT Müzik" tvg-chno="86" group-title="MÚSICA" tvg-language="Turkish",86 - TRT Müzik
+#EXTINF:-1 tvg-id="TRTMuzik.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2332789634.png" tvg-name="TRT Müzik" tvg-chno="86" group-title="MÚSICA" tvg-language="Turkish",86 - TRT Müzik
 #EXTVLCOPT:network-caching=3000
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
@@ -528,13 +528,13 @@ http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6
 
 #FREQUÊNCIA: Türksat 4A: 12092 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="PowerTurkTV.tr@SD" tvg-name="PowerTürk TV" tvg-chno="89" group-title="MÚSICA" tvg-language="Turkish",89 - PowerTürk TV
+#EXTINF:-1 tvg-id="PowerTurkTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=176662368.png" tvg-name="PowerTürk TV" tvg-chno="89" group-title="MÚSICA" tvg-language="Turkish",89 - PowerTürk TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-name="KN Music TV" tvg-chno="90" group-title="MÚSICA" tvg-language="Turkish",90 - KN Music TV
+#EXTINF:-1 tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" tvg-name="KN Music TV" tvg-chno="90" group-title="MÚSICA" tvg-language="Turkish",90 - KN Music TV
 #EXTVLCOPT:network-caching=3000
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono_480p.m3u8
 
@@ -600,19 +600,19 @@ https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11958 V, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-name="A Spor" tvg-chno="101" group-title="ESPORTES" tvg-language="Turkish",101 - A Spor
+#EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=819272696.png" tvg-name="A Spor" tvg-chno="101" group-title="ESPORTES" tvg-language="Turkish",101 - A Spor
 #EXTVLCOPT:network-caching=2000
 https://trkvz-live.daioncdn.net/aspor/aspor.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12207 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="FBTV.tr@SD" tvg-name="FB TV" tvg-chno="102" group-title="ESPORTES" tvg-language="Turkish",102 - FB TV
+#EXTINF:-1 tvg-id="FBTV.tr@SD" tvg-logo="https://i.ibb.co/315SYpK/fb-tv.png" tvg-name="FB TV" tvg-chno="102" group-title="ESPORTES" tvg-language="Turkish",102 - FB TV
 #EXTVLCOPT:network-caching=3000
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 6A: 12111 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="HTSporTV.tr@SD" tvg-name="HT Spor TV" tvg-chno="103" group-title="ESPORTES" tvg-language="Turkish",103 - HT Spor TV
+#EXTINF:-1 tvg-id="HTSporTV.tr@SD" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" tvg-name="HT Spor TV" tvg-chno="103" group-title="ESPORTES" tvg-language="Turkish",103 - HT Spor TV
 #EXTVLCOPT:network-caching=2000
 https://ciner.daioncdn.net/ht-spor/ht-spor_480p.m3u8?ex=0&sid=8wn2p2rpc61m&app=d5539841-018b-48b4-80fe-8bac2ffc3d5e&ce=2
 
@@ -624,31 +624,31 @@ https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12034 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TJKTV.tr@SD" tvg-name="TJK TV" tvg-chno="105" group-title="ESPORTES" tvg-language="Turkish",105 - TJK TV
+#EXTINF:-1 tvg-id="TJKTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3887658051.png" tvg-name="TJK TV" tvg-chno="105" group-title="ESPORTES" tvg-language="Turkish",105 - TJK TV
 #EXTVLCOPT:network-caching=2000
 https://tjktv-live.tjk.org/tjktv_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-name="Ekol Sports" tvg-chno="106" group-title="ESPORTES" tvg-language="Turkish",106 - Ekol Sports
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ekoturk-tr.png" tvg-name="Ekol Sports" tvg-chno="106" group-title="ESPORTES" tvg-language="Turkish",106 - Ekol Sports
 #EXTVLCOPT:network-caching=3000
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="y923gh68shk17yg" tvg-name="Eurosport 1" tvg-chno="107" group-title="ESPORTES" tvg-language="Turkish",107 - Eurosport 1
+#EXTINF:-1 tvg-id="y923gh68shk17yg" tvg-logo="https://logo.huhu.to/logo?c=3458631461.png" tvg-name="Eurosport 1" tvg-chno="107" group-title="ESPORTES" tvg-language="Turkish",107 - Eurosport 1
 #EXTVLCOPT:network-caching=2000
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="Spor_EuroSport2" tvg-name="Eurosport 2" tvg-chno="108" group-title="ESPORTES" tvg-language="Turkish",108 - Eurosport 2
+#EXTINF:-1 tvg-id="Spor_EuroSport2" tvg-logo="https://logo.huhu.to/logo?c=2307325429.png" tvg-name="Eurosport 2" tvg-chno="108" group-title="ESPORTES" tvg-language="Turkish",108 - Eurosport 2
 #EXTVLCOPT:network-caching=3000
 http://213.91.179.28:8000/play/a04b
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="CiftciTV.tr@SD" tvg-name="Çiftçi TV" tvg-chno="109" group-title="ESTILO DE VIDA" tvg-language="Turkish",109 - Çiftçi TV
+#EXTINF:-1 tvg-id="CiftciTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3124431103.png" tvg-name="Çiftçi TV" tvg-chno="109" group-title="ESTILO DE VIDA" tvg-language="Turkish",109 - Çiftçi TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist_480p.m3u8
 
@@ -666,7 +666,7 @@ https://live.euromediacenter.com/tvmor/index_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="FortunaTV.tr" tvg-name="Fortuna TV" tvg-chno="112" group-title="ESTILO DE VIDA" tvg-language="Turkish",112 - Fortuna TV
+#EXTINF:-1 tvg-id="FortunaTV.tr" tvg-logo="https://i.imgur.com/ZbUSlOC.png" tvg-name="Fortuna TV" tvg-chno="112" group-title="ESTILO DE VIDA" tvg-language="Turkish",112 - Fortuna TV
 #EXTVLCOPT:network-caching=3000
 https://edge1.socialsmart.tv/ftvturk/bant1/playlist_480p.m3u8#all
 
@@ -678,31 +678,31 @@ https://ak.imamhussein.live/alzahratvlive/alzahra.smil/alzahrapublish/alzahra_48
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="DiyanetTV.tr@SD" tvg-name="Diyanet TV" tvg-chno="114" group-title="RELIGIOSOS" tvg-language="Turkish",114 - Diyanet TV
+#EXTINF:-1 tvg-id="DiyanetTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2131958841.png" tvg-name="Diyanet TV" tvg-chno="114" group-title="RELIGIOSOS" tvg-language="Turkish",114 - Diyanet TV
 #EXTVLCOPT:network-caching=3000
 http://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12264 V, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="DiyarTV.tr@SD" tvg-name="Diyar TV" tvg-chno="115" group-title="RELIGIOSOS" tvg-language="Turkish",115 - Diyar TV
+#EXTINF:-1 tvg-id="DiyarTV.tr@SD" tvg-logo="https://i.imgur.com/qWkHjRA.png" tvg-name="Diyar TV" tvg-chno="115" group-title="RELIGIOSOS" tvg-language="Turkish",115 - Diyar TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11996 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="DostTV.tr@SD" tvg-name="Dost TV" tvg-chno="116" group-title="RELIGIOSOS" tvg-language="Turkish",116 - Dost TV
+#EXTINF:-1 tvg-id="DostTV.tr@SD" tvg-logo="https://i.ibb.co/LrDzHxW/dost.png" tvg-name="Dost TV" tvg-chno="116" group-title="RELIGIOSOS" tvg-language="Turkish",116 - Dost TV
 #EXTVLCOPT:network-caching=3000
 https://dost.stream.emsal.im/tv/live_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="LalegulTV.tr@SD" tvg-name="Lalegül TV" tvg-chno="117" group-title="RELIGIOSOS" tvg-language="Turkish",117 - Lalegül TV
+#EXTINF:-1 tvg-id="LalegulTV.tr@SD" tvg-logo="https://i.ibb.co/HXMLHcS/lalegul.jpg" tvg-name="Lalegül TV" tvg-chno="117" group-title="RELIGIOSOS" tvg-language="Turkish",117 - Lalegül TV
 #EXTVLCOPT:network-caching=2000
 https://lbl.netmedya.net/hls/lalegultv_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="MeltemTV.tr@SD" tvg-name="Meltem TV" tvg-chno="118" group-title="RELIGIOSOS" tvg-language="Turkish",118 - Meltem TV
+#EXTINF:-1 tvg-id="MeltemTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1344824890.png" tvg-name="Meltem TV" tvg-chno="118" group-title="RELIGIOSOS" tvg-language="Turkish",118 - Meltem TV
 #EXTVLCOPT:network-caching=3000
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist_480p.m3u8
 
@@ -714,31 +714,31 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist/2_
 
 #FREQUÊNCIA: Türksat 5B: 11425 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-name="Rehber TV" tvg-chno="120" group-title="RELIGIOSOS" tvg-language="Turkish",120 - Rehber TV
+#EXTINF:-1 tvg-logo="https://logo.huhu.to/logo?c=4239242367.png" tvg-name="Rehber TV" tvg-chno="120" group-title="RELIGIOSOS" tvg-language="Turkish",120 - Rehber TV
 #EXTVLCOPT:network-caching=3000
 https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-name="Sat7 Türk" tvg-chno="121" group-title="RELIGIOSOS" tvg-language="Turkish",121 - Sat7 Türk
+#EXTINF:-1 tvg-id="Sat7Turk.cy@SD" tvg-logo="https://logo.huhu.to/logo?c=4228046562.png" tvg-name="Sat7 Türk" tvg-chno="121" group-title="RELIGIOSOS" tvg-language="Turkish",121 - Sat7 Türk
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 5B: 11425 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="SemerkandTV.tr@SD" tvg-name="Semerkand TV" tvg-chno="122" group-title="RELIGIOSOS" tvg-language="Turkish",122 - Semerkand TV
+#EXTINF:-1 tvg-id="SemerkandTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=786317112.png" tvg-name="Semerkand TV" tvg-chno="122" group-title="RELIGIOSOS" tvg-language="Turkish",122 - Semerkand TV
 #EXTVLCOPT:network-caching=3000
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/mt_2_480p.m3u8
 
 #FREQUÊNCIA: Türksat 6A: 12111 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="SercemTV.tr@HD" tvg-name="Sercem TV" tvg-chno="123" group-title="RELIGIOSOS" tvg-language="Turkish",123 - Sercem TV
+#EXTINF:-1 tvg-id="SercemTV.tr@HD" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" tvg-name="Sercem TV" tvg-chno="123" group-title="RELIGIOSOS" tvg-language="Turkish",123 - Sercem TV
 #EXTVLCOPT:network-caching=2000
 https://canli.sercemtv.com.tr/hls/0/stream_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11845 V, SR 10833, FEC 2/3
 
-#EXTINF:-1 tvg-id="VavTV.tr@SD" tvg-name="Vav TV" tvg-chno="124" group-title="RELIGIOSOS" tvg-language="Turkish",124 - Vav TV
+#EXTINF:-1 tvg-id="VavTV.tr@SD" tvg-logo="https://i.imgur.com/jw0gB8L.png" tvg-name="Vav TV" tvg-chno="124" group-title="RELIGIOSOS" tvg-language="Turkish",124 - Vav TV
 #EXTVLCOPT:network-caching=3000
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist_480p.m3u8
 
@@ -798,7 +798,7 @@ http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v3a1/mono_480p.m3u8
 
 #FREQUÊNCIA: Türksat 6A: 12149 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="448568" tvg-name="Syria TV" tvg-chno="134" group-title="INTERNACIONAIS" tvg-language="Turkish",134 - Syria TV
+#EXTINF:-1 tvg-id="448568" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" tvg-name="Syria TV" tvg-chno="134" group-title="INTERNACIONAIS" tvg-language="Turkish",134 - Syria TV
 #EXTVLCOPT:network-caching=3000
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_480p/chunks_dvr.m3u8
 
@@ -810,7 +810,7 @@ https://live.euromediacenter.com/balkanturktv/index_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="ThaqalaynTV.tr@SD" tvg-name="Thaqalayn TV" tvg-chno="136" group-title="INTERNACIONAIS" tvg-language="Turkish",136 - Thaqalayn TV
+#EXTINF:-1 tvg-id="ThaqalaynTV.tr@SD" tvg-logo="https://i.imgur.com/u02FSgI.png" tvg-name="Thaqalayn TV" tvg-chno="136" group-title="INTERNACIONAIS" tvg-language="Turkish",136 - Thaqalayn TV
 #EXTVLCOPT:network-caching=3000
 http://62.60.207.173:8080/hls/thaqalayn/1_2/index_480p.m3u8?tkn=751218219
 
@@ -840,7 +840,7 @@ http://tv1.intv.mk:1935/live/intv/index_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-name="İSVİÇRE TV" tvg-chno="141" group-title="INTERNACIONAIS" tvg-language="Turkish",141 - İSVİÇRE TV
+#EXTINF:-1 tvg-logo="https://isvicretv.com/upload/tema/20150623__1150018573.jpg" tvg-name="İSVİÇRE TV" tvg-chno="141" group-title="INTERNACIONAIS" tvg-language="Turkish",141 - İSVİÇRE TV
 #EXTVLCOPT:network-caching=2000
 https://i41.ozelip.com:3269/hybrid/play_480p.m3u8
 
@@ -858,67 +858,67 @@ https://familyhls.4utv.live/hls/stream_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="LuysTV.tr@SD" tvg-name="Luys TV" tvg-chno="144" group-title="INTERNACIONAIS" tvg-language="Turkish",144 - Luys TV
+#EXTINF:-1 tvg-id="LuysTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=550515719.png" tvg-name="Luys TV" tvg-chno="144" group-title="INTERNACIONAIS" tvg-language="Turkish",144 - Luys TV
 #EXTVLCOPT:network-caching=3000
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="TRTArabi.tr@SD" tvg-name="TRT Arabi" tvg-chno="145" group-title="INTERNACIONAIS" tvg-language="Turkish",145 - TRT Arabi
+#EXTINF:-1 tvg-id="TRTArabi.tr@SD" tvg-logo="https://i.imgur.com/dEfI2M9.png" tvg-name="TRT Arabi" tvg-chno="145" group-title="INTERNACIONAIS" tvg-language="Turkish",145 - TRT Arabi
 #EXTVLCOPT:network-caching=2000
 https://tv-trtarabi.medya.trt.com.tr/master_480.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11958 V, SR 27500, FEC 5/6 / Türksat 4A: 12092 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="TRTAvaz.tr@SD" tvg-name="TRT Avaz" tvg-chno="146" group-title="INTERNACIONAIS" tvg-language="Turkish",146 - TRT Avaz
+#EXTINF:-1 tvg-id="TRTAvaz.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=691149597.png" tvg-name="TRT Avaz" tvg-chno="146" group-title="INTERNACIONAIS" tvg-language="Turkish",146 - TRT Avaz
 #EXTVLCOPT:network-caching=3000
 https://tv-trtavaz.medya.trt.com.tr/master_480.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12092 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="TRTKurdi.tr@SD" tvg-name="TRT Kurdî" tvg-chno="147" group-title="INTERNACIONAIS" tvg-language="Turkish",147 - TRT Kurdî
+#EXTINF:-1 tvg-id="TRTKurdi.tr@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-kurdi-tr.png" tvg-name="TRT Kurdî" tvg-chno="147" group-title="INTERNACIONAIS" tvg-language="Turkish",147 - TRT Kurdî
 #EXTVLCOPT:network-caching=2000
 https://tv-trtkurdi.medya.trt.com.tr/master_480.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11958 V, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="TRTTurk.tr@SD" tvg-name="TRT Türk" tvg-chno="148" group-title="INTERNACIONAIS" tvg-language="Turkish",148 - TRT Türk
+#EXTINF:-1 tvg-id="TRTTurk.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=4098093256.png" tvg-name="TRT Türk" tvg-chno="148" group-title="INTERNACIONAIS" tvg-language="Turkish",148 - TRT Türk
 #EXTVLCOPT:network-caching=3000
 https://tv-trtturk.medya.trt.com.tr/master_480.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="ASTV.tr@SD" tvg-name="AS TV" tvg-chno="149" group-title="REGIONAIS" tvg-language="Turkish",149 - AS TV
+#EXTINF:-1 tvg-id="ASTV.tr@SD" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" tvg-name="AS TV" tvg-chno="149" group-title="REGIONAIS" tvg-language="Turkish",149 - AS TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12207 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="AksuTV.tr@SD" tvg-name="Aksu TV" tvg-chno="150" group-title="REGIONAIS" tvg-language="Turkish",150 - Aksu TV
+#EXTINF:-1 tvg-id="AksuTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2170702658.png" tvg-name="Aksu TV" tvg-chno="150" group-title="REGIONAIS" tvg-language="Turkish",150 - Aksu TV
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 6A: 12149 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="AlanyaPostaTV.tr@SD" tvg-name="Alanya Posta TV" tvg-chno="151" group-title="REGIONAIS" tvg-language="Turkish",151 - Alanya Posta TV
+#EXTINF:-1 tvg-id="AlanyaPostaTV.tr@SD" tvg-logo="https://i.imgur.com/a3w9eFe.png" tvg-name="Alanya Posta TV" tvg-chno="151" group-title="REGIONAIS" tvg-language="Turkish",151 - Alanya Posta TV
 #EXTVLCOPT:network-caching=2000
 https://api-tv3.yayin.com.tr/postatv/postatv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Eutelsat 7 West A: 11603 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="AltasTV.tr@SD" tvg-name="Altas TV" tvg-chno="152" group-title="REGIONAIS" tvg-language="Turkish",152 - Altas TV
+#EXTINF:-1 tvg-id="AltasTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=769414837.png" tvg-name="Altas TV" tvg-chno="152" group-title="REGIONAIS" tvg-language="Turkish",152 - Altas TV
 #EXTVLCOPT:network-caching=3000
 https://edge1.socialsmart.tv/altastv/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 3A: 11027 H, SR 7500, FEC 3/4
 
-#EXTINF:-1 tvg-id="ArasTV.tr@SD" tvg-name="ARAS TV" tvg-chno="153" group-title="REGIONAIS" tvg-language="Turkish",153 - ARAS TV
+#EXTINF:-1 tvg-id="ArasTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=511738384.png" tvg-name="ARAS TV" tvg-chno="153" group-title="REGIONAIS" tvg-language="Turkish",153 - ARAS TV
 #EXTVLCOPT:network-caching=2000
 http://1.rtmp.org/tv217/yayin.stream/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 5B: 11425 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="ATVAlanya.tr@SD" tvg-name="ATV Alanya" tvg-chno="154" group-title="REGIONAIS" tvg-language="Turkish",154 - ATV Alanya
+#EXTINF:-1 tvg-id="ATVAlanya.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=930209556.png" tvg-name="ATV Alanya" tvg-chno="154" group-title="REGIONAIS" tvg-language="Turkish",154 - ATV Alanya
 #EXTVLCOPT:network-caching=3000
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist_480p.m3u8
 
@@ -930,25 +930,25 @@ https://live.artidijitalmedya.com/artidijital_brtv/brtv/chunks_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12245 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="CayTV.tr@SD" tvg-name="Çay TV" tvg-chno="156" group-title="REGIONAIS" tvg-language="Turkish",156 - Çay TV
+#EXTINF:-1 tvg-id="CayTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2650916441.png" tvg-name="Çay TV" tvg-chno="156" group-title="REGIONAIS" tvg-language="Turkish",156 - Çay TV
 #EXTVLCOPT:network-caching=3000
 https://edge1.socialsmart.tv/caytv/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="DenizPostasiTV.tr@SD" tvg-name="Deniz Postası TV" tvg-chno="157" group-title="REGIONAIS" tvg-language="Turkish",157 - Deniz Postası TV
+#EXTINF:-1 tvg-id="DenizPostasiTV.tr@SD" tvg-logo="https://i.imgur.com/Mm8hdfx.png" tvg-name="Deniz Postası TV" tvg-chno="157" group-title="REGIONAIS" tvg-language="Turkish",157 - Deniz Postası TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="DimTV.tr" tvg-name="Dim TV" tvg-chno="158" group-title="REGIONAIS" tvg-language="Turkish",158 - Dim TV
+#EXTINF:-1 tvg-id="DimTV.tr" tvg-logo="https://logo.huhu.to/logo?c=1072972009.png" tvg-name="Dim TV" tvg-chno="158" group-title="REGIONAIS" tvg-language="Turkish",158 - Dim TV
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12380 V, SR 27500, FEC 3/4 / Türksat 4A: 12423 H, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="EdessaTV.tr@SD" tvg-name="Edessa TV" tvg-chno="159" group-title="REGIONAIS" tvg-language="Turkish",159 - Edessa TV
+#EXTINF:-1 tvg-id="EdessaTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2154492528.png" tvg-name="Edessa TV" tvg-chno="159" group-title="REGIONAIS" tvg-language="Turkish",159 - Edessa TV
 #EXTVLCOPT:network-caching=2000
 https://canli.edessatv.com/hls/stream_480p.m3u8
 
@@ -966,13 +966,13 @@ https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist_480p.
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="ErzurumWebTV.tr@SD" tvg-name="Erzurum Web TV" tvg-chno="162" group-title="REGIONAIS" tvg-language="Turkish",162 - Erzurum Web TV
+#EXTINF:-1 tvg-id="ErzurumWebTV.tr@SD" tvg-logo="https://i.imgur.com/HF7N4Li.png" tvg-name="Erzurum Web TV" tvg-chno="162" group-title="REGIONAIS" tvg-language="Turkish",162 - Erzurum Web TV
 #EXTVLCOPT:network-caching=3000
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="ESTV.tr@SD" tvg-name="ES TV" tvg-chno="163" group-title="REGIONAIS" tvg-language="Turkish",163 - ES TV
+#EXTINF:-1 tvg-id="ESTV.tr@SD" tvg-logo="https://i.imgur.com/epAEBrp.png" tvg-name="ES TV" tvg-chno="163" group-title="REGIONAIS" tvg-language="Turkish",163 - ES TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist_480p.m3u8
 
@@ -996,25 +996,25 @@ https://live.artidijitalmedya.com/artidijital_grt/grt/chunks_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12034 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="GuneydoguTV.tr@SD" tvg-name="Güneydoğu TV" tvg-chno="167" group-title="REGIONAIS" tvg-language="Turkish",167 - Güneydoğu TV
+#EXTINF:-1 tvg-id="GuneydoguTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3302625312.png" tvg-name="Güneydoğu TV" tvg-chno="167" group-title="REGIONAIS" tvg-language="Turkish",167 - Güneydoğu TV
 #EXTVLCOPT:network-caching=2000
 https://edge1.socialsmart.tv/gtv/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="HunatTV.tr@SD" tvg-name="Hunat TV" tvg-chno="168" group-title="REGIONAIS" tvg-language="Turkish",168 - Hunat TV
+#EXTINF:-1 tvg-id="HunatTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1602719314.png" tvg-name="Hunat TV" tvg-chno="168" group-title="REGIONAIS" tvg-language="Turkish",168 - Hunat TV
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="IcelTV.tr@SD" tvg-name="İçel TV" tvg-chno="169" group-title="REGIONAIS" tvg-language="Turkish",169 - İçel TV
+#EXTINF:-1 tvg-id="IcelTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2488859400.png" tvg-name="İçel TV" tvg-chno="169" group-title="REGIONAIS" tvg-language="Turkish",169 - İçel TV
 #EXTVLCOPT:network-caching=2000
 https://edge1.socialsmart.tv/iceltv/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12423 V, SR 27500, FEC 2/3
 
-#EXTINF:-1 tvg-id="KardelenTV.tr" tvg-name="Kardelen TV" tvg-chno="170" group-title="REGIONAIS" tvg-language="Turkish",170 - Kardelen TV
+#EXTINF:-1 tvg-id="KardelenTV.tr" tvg-logo="https://logo.huhu.to/logo?c=1270110607.png" tvg-name="Kardelen TV" tvg-chno="170" group-title="REGIONAIS" tvg-language="Turkish",170 - Kardelen TV
 #EXTVLCOPT:network-caching=3000
 https://edge1.socialsmart.tv/kardelentv/bant1/playlist_480p.m3u8
 
@@ -1032,25 +1032,25 @@ https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist_
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Kanal12.tr@SD" tvg-name="Kanal 12" tvg-chno="173" group-title="REGIONAIS" tvg-language="Turkish",173 - Kanal 12
+#EXTINF:-1 tvg-id="Kanal12.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2917371409.png" tvg-name="Kanal 12" tvg-chno="173" group-title="REGIONAIS" tvg-language="Turkish",173 - Kanal 12
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Kanal15.tr@SD" tvg-name="Kanal 15" tvg-chno="174" group-title="REGIONAIS" tvg-language="Turkish",174 - Kanal 15
+#EXTINF:-1 tvg-id="Kanal15.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=532894209.png" tvg-name="Kanal 15" tvg-chno="174" group-title="REGIONAIS" tvg-language="Turkish",174 - Kanal 15
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-name="Kanal 19" tvg-chno="175" group-title="REGIONAIS" tvg-language="Turkish",175 - Kanal 19
+#EXTINF:-1 tvg-logo="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%2090%22%20width%3D%22160%22%20height%3D%2290%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g19%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23b91c1c%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23dc2626%22%2F%3E%3C%2Fdefs%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22url(%23g19)%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2236%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2216%22%20fill%3D%22%23ffffff%22%20letter-spacing%3D%223%22%3EKANAL%3C%2Ftext%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2268%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2230%22%20fill%3D%22%23fef08a%22%3E19%3C%2Ftext%3E%3C%2Fsvg%3E" tvg-name="Kanal 19" tvg-chno="175" group-title="REGIONAIS" tvg-language="Turkish",175 - Kanal 19
 #EXTVLCOPT:network-caching=2000
 https://live.euromediacenter.com/kanal19/tracks-v1a1/mono_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Kanal23.tr@SD" tvg-name="Kanal 23" tvg-chno="176" group-title="REGIONAIS" tvg-language="Turkish",176 - Kanal 23
+#EXTINF:-1 tvg-id="Kanal23.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=370660623.png" tvg-name="Kanal 23" tvg-chno="176" group-title="REGIONAIS" tvg-language="Turkish",176 - Kanal 23
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist_480p.m3u8
 
@@ -1062,25 +1062,25 @@ https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11996 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Kanal3.tr@SD" tvg-name="Kanal 3" tvg-chno="178" group-title="REGIONAIS" tvg-language="Turkish",178 - Kanal 3
+#EXTINF:-1 tvg-id="Kanal3.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1558612099.png" tvg-name="Kanal 3" tvg-chno="178" group-title="REGIONAIS" tvg-language="Turkish",178 - Kanal 3
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11996 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Kanal32.tr@SD" tvg-name="Kanal 32" tvg-chno="179" group-title="REGIONAIS" tvg-language="Turkish",179 - Kanal 32
+#EXTINF:-1 tvg-id="Kanal32.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3760926490.png" tvg-name="Kanal 32" tvg-chno="179" group-title="REGIONAIS" tvg-language="Turkish",179 - Kanal 32
 #EXTVLCOPT:network-caching=2000
 https://edge1.socialsmart.tv/kanal32/bant1/chunks_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12458 V, SR 30000, FEC 2/3
 
-#EXTINF:-1 tvg-id="Kanal33.tr@SD" tvg-name="Kanal 33" tvg-chno="180" group-title="REGIONAIS" tvg-language="Turkish",180 - Kanal 33
+#EXTINF:-1 tvg-id="Kanal33.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3712681642.png" tvg-name="Kanal 33" tvg-chno="180" group-title="REGIONAIS" tvg-language="Turkish",180 - Kanal 33
 #EXTVLCOPT:network-caching=3000
 https://edge1.socialsmart.tv/kanal33/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="Kanal34.tr@SD" tvg-name="Kanal 34" tvg-chno="181" group-title="REGIONAIS" tvg-language="Turkish",181 - Kanal 34
+#EXTINF:-1 tvg-id="Kanal34.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1869339322.png" tvg-name="Kanal 34" tvg-chno="181" group-title="REGIONAIS" tvg-language="Turkish",181 - Kanal 34
 #EXTVLCOPT:network-caching=2000
 https://live.euromediacenter.com/kanal34/index_480p.m3u8
 
@@ -1092,7 +1092,7 @@ https://kanal53.ozelip.com:3448/hybrid/play_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Kanal58.tr@SD" tvg-name="Kanal 58" tvg-chno="183" group-title="REGIONAIS" tvg-language="Turkish",183 - Kanal 58
+#EXTINF:-1 tvg-id="Kanal58.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2093143206.png" tvg-name="Kanal 58" tvg-chno="183" group-title="REGIONAIS" tvg-language="Turkish",183 - Kanal 58
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist_480p.m3u8
 
@@ -1104,19 +1104,19 @@ https://tv.kanalb.tr/hls/kanalb/index_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12245 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="KanalFirat.tr@SD" tvg-name="Kanal Fırat" tvg-chno="185" group-title="REGIONAIS" tvg-language="Turkish",185 - Kanal Fırat
+#EXTINF:-1 tvg-id="KanalFirat.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=744021843.png" tvg-name="Kanal Fırat" tvg-chno="185" group-title="REGIONAIS" tvg-language="Turkish",185 - Kanal Fırat
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="KanalV.tr@SD" tvg-name="Kanal V" tvg-chno="186" group-title="REGIONAIS" tvg-language="Turkish",186 - Kanal V
+#EXTINF:-1 tvg-id="KanalV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=221540542.png" tvg-name="Kanal V" tvg-chno="186" group-title="REGIONAIS" tvg-language="Turkish",186 - Kanal V
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="KayTV.tr@SD" tvg-name="Kay TV" tvg-chno="187" group-title="REGIONAIS" tvg-language="Turkish",187 - Kay TV
+#EXTINF:-1 tvg-id="KayTV.tr@SD" tvg-logo="https://i.imgur.com/MymuDJ1.png" tvg-name="Kay TV" tvg-chno="187" group-title="REGIONAIS" tvg-language="Turkish",187 - Kay TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist_480p.m3u8
 
@@ -1134,7 +1134,7 @@ https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist_480
 
 #FREQUÊNCIA: Türksat 4A: 12245 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="KocaeliTV.tr@SD" tvg-name="Kocaeli TV" tvg-chno="190" group-title="REGIONAIS" tvg-language="Turkish",190 - Kocaeli TV
+#EXTINF:-1 tvg-id="KocaeliTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3702528985.png" tvg-name="Kocaeli TV" tvg-chno="190" group-title="REGIONAIS" tvg-language="Turkish",190 - Kocaeli TV
 #EXTVLCOPT:network-caching=3000
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist_480p.m3u8
 
@@ -1146,73 +1146,73 @@ https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/chunklist_w16313685_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="KonyaOlayTV.tr@SD" tvg-name="Konya Olay TV" tvg-chno="192" group-title="REGIONAIS" tvg-language="Turkish",192 - Konya Olay TV
+#EXTINF:-1 tvg-id="KonyaOlayTV.tr@SD" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" tvg-name="Konya Olay TV" tvg-chno="192" group-title="REGIONAIS" tvg-language="Turkish",192 - Konya Olay TV
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12423 V, SR 27500, FEC 2/3
 
-#EXTINF:-1 tvg-id="MercanTV.tr@SD" tvg-name="Mercan TV" tvg-chno="193" group-title="REGIONAIS" tvg-language="Turkish",193 - Mercan TV
+#EXTINF:-1 tvg-id="MercanTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3132704137.png" tvg-name="Mercan TV" tvg-chno="193" group-title="REGIONAIS" tvg-language="Turkish",193 - Mercan TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12207 H, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="MTurkTV.tr@SD" tvg-name="MTürk TV" tvg-chno="194" group-title="REGIONAIS" tvg-language="Turkish",194 - MTürk TV
+#EXTINF:-1 tvg-id="MTurkTV.tr@SD" tvg-logo="https://i.imgur.com/xj1gvrq.png" tvg-name="MTürk TV" tvg-chno="194" group-title="REGIONAIS" tvg-language="Turkish",194 - MTürk TV
 #EXTVLCOPT:network-caching=3000
 https://edge1.socialsmart.tv/muglaturk/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="TempoTV.tr@SD" tvg-name="Tempo TV" tvg-chno="195" group-title="REGIONAIS" tvg-language="Turkish",195 - Tempo TV
+#EXTINF:-1 tvg-id="TempoTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2302552744.png" tvg-name="Tempo TV" tvg-chno="195" group-title="REGIONAIS" tvg-language="Turkish",195 - Tempo TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12245 H, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="Tivi6.tr@SD" tvg-name="Tivi 6" tvg-chno="196" group-title="REGIONAIS" tvg-language="Turkish",196 - Tivi 6
+#EXTINF:-1 tvg-id="Tivi6.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=774168016.png" tvg-name="Tivi 6" tvg-chno="196" group-title="REGIONAIS" tvg-language="Turkish",196 - Tivi 6
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 5B: 11345 V, SR 29750, FEC 5/6
 
-#EXTINF:-1 tvg-id="TonTV.tr@SD" tvg-name="Ton TV" tvg-chno="197" group-title="REGIONAIS" tvg-language="Turkish",197 - Ton TV
+#EXTINF:-1 tvg-id="TonTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3855597416.png" tvg-name="Ton TV" tvg-chno="197" group-title="REGIONAIS" tvg-language="Turkish",197 - Ton TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11794 V, SR 30000, FEC 3/4
 
-#EXTINF:-1 tvg-id="TV1.tr@SD" tvg-name="TV 1" tvg-chno="198" group-title="REGIONAIS" tvg-language="Turkish",198 - TV 1
+#EXTINF:-1 tvg-id="TV1.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=4073129368.png" tvg-name="TV 1" tvg-chno="198" group-title="REGIONAIS" tvg-language="Turkish",198 - TV 1
 #EXTVLCOPT:network-caching=3000
 https://edge1.socialsmart.tv/tv1/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11996 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TV264.tr@SD" tvg-name="TV 264" tvg-chno="199" group-title="REGIONAIS" tvg-language="Turkish",199 - TV 264
+#EXTINF:-1 tvg-id="TV264.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1984101968.png" tvg-name="TV 264" tvg-chno="199" group-title="REGIONAIS" tvg-language="Turkish",199 - TV 264
 #EXTVLCOPT:network-caching=2000
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TV41.tr@SD" tvg-name="TV 41" tvg-chno="200" group-title="REGIONAIS" tvg-language="Turkish",200 - TV 41
+#EXTINF:-1 tvg-id="TV41.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2106403864.png" tvg-name="TV 41" tvg-chno="200" group-title="REGIONAIS" tvg-language="Turkish",200 - TV 41
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11996 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TV52.tr@SD" tvg-name="TV 52" tvg-chno="201" group-title="REGIONAIS" tvg-language="Turkish",201 - TV 52
+#EXTINF:-1 tvg-id="TV52.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=4050748781.png" tvg-name="TV 52" tvg-chno="201" group-title="REGIONAIS" tvg-language="Turkish",201 - TV 52
 #EXTVLCOPT:network-caching=2000
 https://edge1.socialsmart.tv/tv52/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11996 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="TVDen.tr@SD" tvg-name="TV DEN" tvg-chno="202" group-title="REGIONAIS" tvg-language="Turkish",202 - TV DEN
+#EXTINF:-1 tvg-id="TVDen.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=3341720640.png" tvg-name="TV DEN" tvg-chno="202" group-title="REGIONAIS" tvg-language="Turkish",202 - TV DEN
 #EXTVLCOPT:network-caching=3000
 http://canli.tvden.com.tr/hls/live_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12458 V, SR 30000, FEC 2/3
 
-#EXTINF:-1 tvg-name="Vuslat TV" tvg-chno="203" group-title="REGIONAIS" tvg-language="Turkish",203 - Vuslat TV
+#EXTINF:-1 tvg-logo="https://logo.huhu.to/logo?c=949033122.png" tvg-name="Vuslat TV" tvg-chno="203" group-title="REGIONAIS" tvg-language="Turkish",203 - Vuslat TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist_480p.m3u8
 
@@ -1224,25 +1224,25 @@ https://edge1.socialsmart.tv/naturaltv/bant1/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="SunRTV.tr@SD" tvg-name="Sun RTV" tvg-chno="205" group-title="REGIONAIS" tvg-language="Turkish",205 - Sun RTV
+#EXTINF:-1 tvg-id="SunRTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=2354543811.png" tvg-name="Sun RTV" tvg-chno="205" group-title="REGIONAIS" tvg-language="Turkish",205 - Sun RTV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 11958 V, SR 27500, FEC 5/6
 
-#EXTINF:-1 tvg-id="TBMMTV.tr@SD" tvg-name="TBMM TV" tvg-chno="206" group-title="REGIONAIS" tvg-language="Turkish",206 - TBMM TV
+#EXTINF:-1 tvg-id="TBMMTV.tr@SD" tvg-logo="https://logo.huhu.to/logo?c=1770699644.png" tvg-name="TBMM TV" tvg-chno="206" group-title="REGIONAIS" tvg-language="Turkish",206 - TBMM TV
 #EXTVLCOPT:network-caching=3000
 https://meclistv-live.ercdn.net/meclistv/meclistv_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="Van65TV.tr@SD" tvg-name="Van 65 TV" tvg-chno="207" group-title="REGIONAIS" tvg-language="Turkish",207 - Van 65 TV
+#EXTINF:-1 tvg-id="Van65TV.tr@SD" tvg-logo="https://van65tv.com/assets/images/logo/logo.png" tvg-name="Van 65 TV" tvg-chno="207" group-title="REGIONAIS" tvg-language="Turkish",207 - Van 65 TV
 #EXTVLCOPT:network-caching=2000
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist_480p.m3u8
 
 #FREQUÊNCIA: Türksat 4A: 12265 V, SR 27500, FEC 3/4
 
-#EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-name="YOL TV" tvg-chno="208" group-title="REGIONAIS" tvg-language="Turkish",208 - YOL TV
+#EXTINF:-1 tvg-id="YOLTV.de@SD" tvg-logo="https://logo.huhu.to/logo?c=1377055653.png" tvg-name="YOL TV" tvg-chno="208" group-title="REGIONAIS" tvg-language="Turkish",208 - YOL TV
 #EXTVLCOPT:network-caching=3000
 https://live.yoltv.com/hls/stream_480p.m3u8
 
@@ -1266,7 +1266,7 @@ https://tv191.radyotelekom.com.tr:3612/stream/play_480p.m3u8
 
 #FREQUÊNCIA: Satélite: a verificar
 
-#EXTINF:-1 tvg-id="UrfaNatikTV.tr@SD" tvg-name="Urfanatik TV" tvg-chno="212" group-title="REGIONAIS" tvg-language="Turkish",212 - Urfanatik TV
+#EXTINF:-1 tvg-id="UrfaNatikTV.tr@SD" tvg-logo="https://i.imgur.com/8KO0uxn.png" tvg-name="Urfanatik TV" tvg-chno="212" group-title="REGIONAIS" tvg-language="Turkish",212 - Urfanatik TV
 #EXTVLCOPT:network-caching=3000
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist_480p.m3u8
 
