@@ -1,9 +1,9 @@
 # Monitor inteligente — TV principal
 
-- Canais testados: **215**
-- Respostas válidas: **68**
-- Falhas: **147**
-- Respostas lentas (≥5 s): **4**
+- Canais testados: **216**
+- Respostas válidas: **70**
+- Falhas: **146**
+- Respostas lentas (≥5 s): **2**
 
 ## Análise da IA
 
@@ -13,221 +13,222 @@ IA externa aguardando o segredo OPENAI_API_KEY. Diagnóstico técnico local exec
 
 | Canal | Categoria | Estado | HTTP | Latência | Tipo | Detalhe |
 |---|---|---|---:|---:|---|---|
-| 1 - BabyTV | INFANTIS | FALHA | 404 | 260 ms | HTTP | Not Found |
-| 2 - Cartoon Network Türkiye | INFANTIS | FALHA | 404 | 319 ms | HTTP | Not Found |
-| 3 - Minika Çocuk | INFANTIS | OK | 200 | 1028 ms | HLS | Resposta recebida |
-| 4 - Minika GO | INFANTIS | OK | 200 | 859 ms | HLS | Resposta recebida |
-| 5 - Spacetoon Türkiye | INFANTIS | FALHA | 404 | 1937 ms | HTTP | Not Found |
-| 6 - TRT Çocuk | INFANTIS | FALHA | 403 | 73 ms | HTTP | Forbidden |
-| 7 - TRT Diyanet Çocuk | INFANTIS | OK | 206 | 354 ms | HLS | Resposta recebida |
-| 8 - Zarok TV Kurmanji | INFANTIS | FALHA | 404 | 726 ms | HTTP | Not Found |
-| 9 - Zarok TV Sorani | INFANTIS | FALHA | 404 | 549 ms | HTTP | Not Found |
-| 10 - BabyFirst TV | INFANTIS | FALHA | 404 | 157 ms | HTTP | Not Found |
-| 11 - 24 TV | NOTÍCIAS | OK | 206 | 973 ms | HLS | Resposta recebida |
-| 12 - Lider Haber | NOTÍCIAS | OK | 206 | 521 ms | HLS | Resposta recebida |
-| 13 - A Haber | NOTÍCIAS | FALHA | 404 | 615 ms | HTTP | Not Found |
-| 14 - A Para | NOTÍCIAS | OK | 200 | 875 ms | HLS | Resposta recebida |
-| 15 - Bengü Türk | NOTÍCIAS | OK | 206 | 538 ms | HLS | Resposta recebida |
-| 16 - Bloomberg HT | NOTÍCIAS | FALHA | 404 | 1043 ms | HTTP | Not Found |
-| 17 - Bloomberg HT 2 | NOTÍCIAS | OK | 206 | 269 ms | HLS | Resposta recebida |
-| 18 - CNBC e | NOTÍCIAS | OK | 200 | 1036 ms | HLS | Resposta recebida |
-| 19 - CNN Türk | NOTÍCIAS | FALHA | 403 | 752 ms | HTTP | Forbidden |
-| 20 - DHA | NOTÍCIAS | OK | 206 | 942 ms | HLS | Resposta recebida |
-| 21 - Ekotürk | NOTÍCIAS | FALHA | 404 | 740 ms | HTTP | Not Found |
-| 22 - Flash Haber TV | NOTÍCIAS | FALHA | 404 | 911 ms | HTTP | Not Found |
-| 23 - Haber Global | NOTÍCIAS | FALHA | 500 | 202 ms | HTTP | Internal Server Error |
-| 24 - Haber61 TV | NOTÍCIAS | FALHA | 404 | 634 ms | HTTP | Not Found |
-| 25 - Habertürk | NOTÍCIAS | FALHA | 403 | 745 ms | HTTP | Forbidden |
-| 26 - Halk TV | NOTÍCIAS | FALHA | 404 | 1349 ms | HTTP | Not Found |
-| 27 - İlke TV | NOTÍCIAS | FALHA | 404 | 704 ms | HTTP | Not Found |
-| 28 - NTV | NOTÍCIAS | OK | 206 | 893 ms | HLS | Resposta recebida |
-| 29 - TELE1 | NOTÍCIAS | FALHA | 404 | 1203 ms | HTTP | Not Found |
-| 30 - TGRT Haber | NOTÍCIAS | FALHA | 404 | 512 ms | HTTP | Not Found |
-| 31 - TRT Haber | NOTÍCIAS | OK | 206 | 312 ms | HLS | Resposta recebida |
-| 32 - TRT World | NOTÍCIAS | OK | 206 | 1489 ms | HLS | Resposta recebida |
-| 33 - TürkHaber | NOTÍCIAS | FALHA | - | 492 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 34 - TV100 | NOTÍCIAS | FALHA | - | 153 ms | rede | <urlopen error [Errno -2] Name or service not known> |
-| 35 - TV5 | NOTÍCIAS | OK | 206 | 869 ms | HLS | Resposta recebida |
-| 36 - TVNET | NOTÍCIAS | FALHA | 500 | 534 ms | HTTP | Internal Server Error |
-| 37 - Ülke TV | NOTÍCIAS | OK | 206 | 645 ms | HLS | Resposta recebida |
-| 38 - Sözcü TV | NOTÍCIAS | FALHA | 404 | 112 ms | HTTP | Not Found |
-| 39 - Ekol TV | NOTÍCIAS | FALHA | 404 | 1032 ms | HTTP | Not Found |
-| 40 - GZT | NOTÍCIAS | OK | 200 | 422 ms | HLS | Resposta recebida |
-| 41 - TYT TÜRK | NOTÍCIAS | FALHA | 404 | 1231 ms | HTTP | Not Found |
-| 42 - Life TV | NOTÍCIAS | FALHA | 404 | 1557 ms | HTTP | Not Found |
-| 43 - KRT | NOTÍCIAS | FALHA | 404 | 93 ms | HTTP | Not Found |
-| 44 - 360 TV | ENTRETENIMENTO | OK | 206 | 594 ms | HLS | Resposta recebida |
-| 45 - 4U TV | ENTRETENIMENTO | FALHA | 404 | 563 ms | HTTP | Not Found |
-| 46 - A2 | ENTRETENIMENTO | FALHA | 404 | 599 ms | HTTP | Not Found |
-| 47 - ATV | ENTRETENIMENTO | FALHA | 404 | 581 ms | HTTP | Not Found |
-| 48 - Beyaz TV | ENTRETENIMENTO | OK | 206 | 738 ms | HLS | Resposta recebida |
-| 49 - Bi Kanal | ENTRETENIMENTO | FALHA | 404 | 1154 ms | HTTP | Not Found |
-| 50 - Bir TV | ENTRETENIMENTO | FALHA | 404 | 812 ms | HTTP | Not Found |
-| 51 - EURO D | ENTRETENIMENTO | FALHA | 500 | 4169 ms | HTTP | Internal Server Error |
-| 52 - Kanal 7 Avrupa | ENTRETENIMENTO | OK | 206 | 657 ms | HLS | Resposta recebida |
-| 53 - Kanal D | ENTRETENIMENTO | FALHA | 403 | 594 ms | HTTP | Forbidden |
-| 54 - Kanal D Drama | ENTRETENIMENTO | OK | 200 | 180 ms | HLS | Resposta recebida |
-| 55 - NOW | ENTRETENIMENTO | FALHA | - | 5687 ms | rede | The read operation timed out |
-| 56 - Show TV | ENTRETENIMENTO | FALHA | 403 | 594 ms | HTTP | Forbidden |
-| 57 - Star TV | ENTRETENIMENTO | OK | 206 | 752 ms | HLS | Resposta recebida |
-| 58 - teve2 | ENTRETENIMENTO | FALHA | 403 | 583 ms | HTTP | Forbidden |
-| 59 - TRT 1 | ENTRETENIMENTO | OK | 206 | 388 ms | HLS | Resposta recebida |
-| 60 - TV8 | ENTRETENIMENTO | FALHA | 403 | 727 ms | HTTP | Forbidden |
-| 61 - TV4 | ENTRETENIMENTO | FALHA | 404 | 1038 ms | HTTP | Not Found |
-| 62 - TRT Genç | ENTRETENIMENTO | FALHA | 404 | 1610 ms | HTTP | Not Found |
-| 63 - CİNE1 | FILMES E SÉRIES | FALHA | 404 | 887 ms | HTTP | Not Found |
-| 64 - Grand Cinema | FILMES E SÉRIES | FALHA | 404 | 512 ms | HTTP | Not Found |
-| 65 - Tabii | FILMES E SÉRIES | OK | 200 | 869 ms | HLS | Resposta recebida |
-| 66 - BBC First Türkiye | FILMES E SÉRIES | FALHA | 503 | 390 ms | HTTP | Service Unavailable |
-| 67 - Arzu Film | FILMES E SÉRIES | OK | 206 | 118 ms | HLS | Resposta recebida |
-| 68 - Dizi TV | FILMES E SÉRIES | FALHA | 404 | 640 ms | HTTP | Not Found |
-| 69 - TLC | DOCUMENTÁRIOS | OK | 206 | 590 ms | HLS | Resposta recebida |
-| 70 - Love Nature | DOCUMENTÁRIOS | FALHA | 404 | 1048 ms | HTTP | Not Found |
-| 71 - TRT EBA Ortaokul | CULTURA/EDUCAÇÃO | FALHA | 404 | 2248 ms | HTTP | Not Found |
-| 72 - Finest TV | MÚSICA | FALHA | 404 | 744 ms | HTTP | Not Found |
-| 73 - 1Mus | MÚSICA | FALHA | 404 | 383 ms | HTTP | Not Found |
-| 74 - 30A Music | MÚSICA | OK | 200 | 5986 ms | HTTP | Resposta recebida |
-| 75 - Dream Türk | MÚSICA | FALHA | - | 5454 ms | rede | The read operation timed out |
-| 76 - TMB TV | MÚSICA | FALHA | 404 | 1267 ms | HTTP | Not Found |
-| 77 - Med Müzik | MÚSICA | FALHA | 404 | 373 ms | HTTP | Not Found |
-| 78 - Play TV | MÚSICA | OK | 206 | 968 ms | HLS | Resposta recebida |
-| 79 - NR1 Aşk | MÚSICA | OK | 206 | 740 ms | HLS | Resposta recebida |
-| 80 - NR1 Damar | MÚSICA | OK | 206 | 699 ms | HLS | Resposta recebida |
-| 81 - NR1 Dance | MÚSICA | OK | 206 | 593 ms | HLS | Resposta recebida |
-| 82 - Number 1 TV | MÚSICA | OK | 206 | 521 ms | HLS | Resposta recebida |
-| 83 - Power Dance TV | MÚSICA | FALHA | 404 | 1324 ms | HTTP | Not Found |
-| 84 - Power Love TV | MÚSICA | FALHA | 404 | 1575 ms | HTTP | Not Found |
-| 85 - PowerTürk Taptaze | MÚSICA | FALHA | 404 | 383 ms | HTTP | Not Found |
-| 86 - TRT Müzik | MÚSICA | OK | 206 | 709 ms | HLS | Resposta recebida |
-| 87 - Kral Pop | MÚSICA | OK | 200 | 681 ms | HLS | Resposta recebida |
-| 88 - NR1 Fashion One | MÚSICA | OK | 206 | 370 ms | HLS | Resposta recebida |
-| 89 - PowerTürk TV | MÚSICA | FALHA | 404 | 911 ms | HTTP | Not Found |
-| 90 - KN Music TV | MÚSICA | FALHA | 404 | 694 ms | HTTP | Not Found |
-| 91 - Dost | MÚSICA | FALHA | 404 | 398 ms | HTTP | Not Found |
-| 92 - Company TV | MÚSICA | OK | 206 | 534 ms | HLS | Resposta recebida |
-| 93 - Güçlü TV | MÚSICA | FALHA | 404 | 193 ms | HTTP | Not Found |
-| 94 - Now 70 s | MÚSICA | OK | 206 | 493 ms | HLS | Resposta recebida |
-| 95 - Now 80 s | MÚSICA | OK | 206 | 494 ms | HLS | Resposta recebida |
-| 96 - NOW ROCK | MÚSICA | OK | 206 | 53 ms | HLS | Resposta recebida |
-| 97 - IQ Channel | MÚSICA | FALHA | 404 | 342 ms | HTTP | Not Found |
-| 98 - TopPop | MÚSICA | FALHA | 404 | 197 ms | HTTP | Not Found |
-| 99 - Retro Music Television | MÚSICA | OK | 206 | 487 ms | HLS | Resposta recebida |
-| 100 - Power TV (480p) | MÚSICA | FALHA | 404 | 930 ms | HTTP | Not Found |
-| 101 - A Spor | ESPORTES | FALHA | 404 | 595 ms | HTTP | Not Found |
-| 102 - FB TV | ESPORTES | OK | 206 | 557 ms | HLS | Resposta recebida |
-| 103 - HT Spor TV | ESPORTES | OK | 200 | 1356 ms | HLS | Resposta recebida |
-| 104 - TAY TV | ESPORTES | FALHA | 502 | 5469 ms | HTTP | Bad Gateway |
-| 105 - TJK TV | ESPORTES | OK | 200 | 746 ms | HLS | Resposta recebida |
-| 106 - Ekol Sports | ESPORTES | FALHA | 404 | 855 ms | HTTP | Not Found |
-| 107 - Eurosport 1 | ESPORTES | OK | 200 | 1421 ms | HLS | Resposta recebida |
-| 108 - Eurosport 2 | ESPORTES | OK | 200 | 714 ms | HTTP | Resposta recebida |
-| 109 - Çiftçi TV | ESTILO DE VIDA | FALHA | 404 | 912 ms | HTTP | Not Found |
-| 110 - Fashion One | ESTILO DE VIDA | OK | 206 | 534 ms | HLS | Resposta recebida |
-| 111 - MOR TV | ESTILO DE VIDA | FALHA | 404 | 685 ms | HTTP | Not Found |
-| 112 - Fortuna TV | ESTILO DE VIDA | FALHA | - | 471 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 113 - Al Zahra TV Turkic | RELIGIOSOS | OK | 200 | 794 ms | HLS | Resposta recebida |
-| 114 - Diyanet TV | RELIGIOSOS | FALHA | 404 | 616 ms | HTTP | Not Found |
-| 115 - Diyar TV | RELIGIOSOS | FALHA | 404 | 932 ms | HTTP | Not Found |
-| 116 - Dost TV | RELIGIOSOS | FALHA | 404 | 860 ms | HTTP | Not Found |
-| 117 - Lalegül TV | RELIGIOSOS | FALHA | 404 | 365 ms | HTTP | Not Found |
-| 118 - Meltem TV | RELIGIOSOS | OK | 206 | 917 ms | HLS | Resposta recebida |
-| 119 - MUKABELE TV | RELIGIOSOS | FALHA | 404 | 446 ms | HTTP | Not Found |
-| 120 - Rehber TV | RELIGIOSOS | FALHA | 404 | 681 ms | HTTP | Not Found |
-| 121 - Sat7 Türk | RELIGIOSOS | FALHA | 404 | 933 ms | HTTP | Not Found |
-| 122 - Semerkand TV | RELIGIOSOS | FALHA | 404 | 1791 ms | HTTP | Not Found |
-| 123 - Sercem TV | RELIGIOSOS | FALHA | 404 | 652 ms | HTTP | Not Found |
-| 124 - Vav TV | RELIGIOSOS | FALHA | 404 | 450 ms | HTTP | Not Found |
-| 125 - MADINAH TV | RELIGIOSOS | FALHA | 400 | 620 ms | HTTP | Bad Request |
-| 126 - ABN TURKEY | RELIGIOSOS | FALHA | 404 | 345 ms | HTTP | Not Found |
-| 127 - Makkah TV | RELIGIOSOS | FALHA | 404 | 864 ms | HTTP | Not Found |
-| 128 - Anadolu Net TV | REGIONAIS | FALHA | 404 | 899 ms | HTTP | Not Found |
-| 129 - Euro Star TV | INTERNACIONAIS | OK | 206 | 115 ms | HLS | Resposta recebida |
-| 130 - Mekameleen TV | INTERNACIONAIS | OK | 200 | 531 ms | HLS | Resposta recebida |
-| 131 - Almahriah TV | INTERNACIONAIS | FALHA | 404 | 567 ms | HTTP | Not Found |
-| 132 - Elsharq TV | INTERNACIONAIS | OK | 200 | 684 ms | HLS | Resposta recebida |
-| 133 - Kanal Avrupa | INTERNACIONAIS | FALHA | 404 | 358 ms | HTTP | Not Found |
-| 134 - Syria TV | INTERNACIONAIS | OK | 200 | 352 ms | HLS | Resposta recebida |
-| 135 - Balkan Türk | INTERNACIONAIS | FALHA | 404 | 631 ms | HTTP | Not Found |
-| 136 - Thaqalayn TV | INTERNACIONAIS | OK | 200 | 772 ms | HLS | Resposta recebida |
-| 137 - RTG International | INTERNACIONAIS | OK | 200 | 880 ms | HTTP | Resposta recebida |
-| 138 - MC EU TV | INTERNACIONAIS | OK | 200 | 1210 ms | HLS | Resposta recebida |
-| 139 - Persiana Türkiye | INTERNACIONAIS | FALHA | 404 | 478 ms | HTTP | Not Found |
-| 140 - INTV Australia | INTERNACIONAIS | OK | 206 | 558 ms | HLS | Resposta recebida |
-| 141 - İSVİÇRE TV | INTERNACIONAIS | FALHA | 404 | 677 ms | HTTP | Not Found |
-| 142 - JÎN TV | INTERNACIONAIS | FALHA | 404 | 955 ms | HTTP | Not Found |
-| 143 - 4U Family (persa) | INTERNACIONAIS | FALHA | 404 | 521 ms | HTTP | Not Found |
-| 144 - Luys TV | INTERNACIONAIS | FALHA | 404 | 735 ms | HTTP | Not Found |
-| 145 - TRT Arabi | INTERNACIONAIS | OK | 200 | 247 ms | HLS | Resposta recebida |
-| 146 - TRT Avaz | INTERNACIONAIS | OK | 200 | 229 ms | HLS | Resposta recebida |
-| 147 - TRT Kurdî | INTERNACIONAIS | OK | 206 | 643 ms | HLS | Resposta recebida |
-| 148 - TRT Türk | INTERNACIONAIS | OK | 206 | 307 ms | HLS | Resposta recebida |
-| 149 - AS TV | REGIONAIS | FALHA | 404 | 921 ms | HTTP | Not Found |
-| 150 - Aksu TV | REGIONAIS | FALHA | 404 | 898 ms | HTTP | Not Found |
-| 151 - Alanya Posta TV | REGIONAIS | OK | 206 | 993 ms | HLS | Resposta recebida |
-| 152 - Altas TV | REGIONAIS | FALHA | - | 464 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 153 - ARAS TV | REGIONAIS | OK | 200 | 554 ms | HLS | Resposta recebida |
-| 154 - ATV Alanya | REGIONAIS | OK | 206 | 885 ms | HLS | Resposta recebida |
-| 155 - BRTV Karabük | REGIONAIS | FALHA | 404 | 900 ms | HTTP | Not Found |
-| 156 - Çay TV | REGIONAIS | FALHA | - | 464 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 157 - Deniz Postası TV | REGIONAIS | FALHA | 404 | 915 ms | HTTP | Not Found |
-| 158 - Dim TV | REGIONAIS | FALHA | 404 | 892 ms | HTTP | Not Found |
-| 159 - Edessa TV | REGIONAIS | FALHA | 404 | 506 ms | HTTP | Not Found |
-| 160 - ER TV Malatya | REGIONAIS | FALHA | 404 | 920 ms | HTTP | Not Found |
-| 161 - Erciyes TV | REGIONAIS | FALHA | 404 | 918 ms | HTTP | Not Found |
-| 162 - Erzurum Web TV | REGIONAIS | OK | 206 | 897 ms | HLS | Resposta recebida |
-| 163 - ES TV | REGIONAIS | FALHA | 404 | 926 ms | HTTP | Not Found |
-| 164 - ETV | REGIONAIS | FALHA | 404 | 893 ms | HTTP | Not Found |
-| 165 - Ezgi TV | REGIONAIS | FALHA | 404 | 628 ms | HTTP | Not Found |
-| 166 - GRT Gaziantep TV | REGIONAIS | FALHA | 404 | 890 ms | HTTP | Not Found |
-| 167 - Güneydoğu TV | REGIONAIS | FALHA | - | 465 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 168 - Hunat TV | REGIONAIS | FALHA | 404 | 898 ms | HTTP | Not Found |
-| 169 - İçel TV | REGIONAIS | FALHA | - | 462 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 170 - Kardelen TV | REGIONAIS | FALHA | - | 462 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 171 - İzmir Time 35 TV | REGIONAIS | OK | 206 | 1152 ms | HLS | Resposta recebida |
-| 172 - K+ Kayseri | REGIONAIS | FALHA | 404 | 926 ms | HTTP | Not Found |
-| 173 - Kanal 12 | REGIONAIS | FALHA | 404 | 908 ms | HTTP | Not Found |
-| 174 - Kanal 15 | REGIONAIS | FALHA | 404 | 924 ms | HTTP | Not Found |
-| 175 - Kanal 19 | REGIONAIS | FALHA | 404 | 641 ms | HTTP | Not Found |
-| 176 - Kanal 23 | REGIONAIS | FALHA | 404 | 940 ms | HTTP | Not Found |
-| 177 - Kanal 26 Eskişehir | REGIONAIS | FALHA | 404 | 930 ms | HTTP | Not Found |
-| 178 - Kanal 3 | REGIONAIS | FALHA | 404 | 910 ms | HTTP | Not Found |
-| 179 - Kanal 32 | REGIONAIS | FALHA | - | 460 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 180 - Kanal 33 | REGIONAIS | FALHA | - | 460 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 181 - Kanal 34 | REGIONAIS | FALHA | 404 | 635 ms | HTTP | Not Found |
-| 182 - Kanal 53 | REGIONAIS | FALHA | 404 | 698 ms | HTTP | Not Found |
-| 183 - Kanal 58 | REGIONAIS | FALHA | 404 | 954 ms | HTTP | Not Found |
-| 184 - Kanal B | REGIONAIS | OK | 200 | 2047 ms | HLS | Resposta recebida |
-| 185 - Kanal Fırat | REGIONAIS | FALHA | 404 | 898 ms | HTTP | Not Found |
-| 186 - Kanal V | REGIONAIS | FALHA | 404 | 935 ms | HTTP | Not Found |
-| 187 - Kay TV | REGIONAIS | FALHA | 404 | 893 ms | HTTP | Not Found |
-| 188 - Kayhan TV | REGIONAIS | OK | 200 | 517 ms | HLS | Resposta recebida |
-| 189 - Kent Türk TV | REGIONAIS | FALHA | 404 | 897 ms | HTTP | Not Found |
-| 190 - Kocaeli TV | REGIONAIS | FALHA | 404 | 798 ms | HTTP | Not Found |
-| 191 - Konya KTV | REGIONAIS | OK | 206 | 897 ms | HLS | Resposta recebida |
-| 192 - Konya Olay TV | REGIONAIS | FALHA | 404 | 916 ms | HTTP | Not Found |
-| 193 - Mercan TV | REGIONAIS | FALHA | 404 | 909 ms | HTTP | Not Found |
-| 194 - MTürk TV | REGIONAIS | FALHA | - | 462 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 195 - Tempo TV | REGIONAIS | FALHA | 404 | 933 ms | HTTP | Not Found |
-| 196 - Tivi 6 | REGIONAIS | FALHA | 404 | 910 ms | HTTP | Not Found |
-| 197 - Ton TV | REGIONAIS | FALHA | 404 | 924 ms | HTTP | Not Found |
-| 198 - TV 1 | REGIONAIS | FALHA | - | 460 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 199 - TV 264 | REGIONAIS | FALHA | 404 | 929 ms | HTTP | Not Found |
-| 200 - TV 41 | REGIONAIS | FALHA | 404 | 895 ms | HTTP | Not Found |
-| 201 - TV 52 | REGIONAIS | FALHA | - | 463 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 202 - TV DEN | REGIONAIS | FALHA | 404 | 1106 ms | HTTP | Not Found |
-| 203 - Vuslat TV | REGIONAIS | FALHA | 404 | 915 ms | HTTP | Not Found |
-| 204 - Natural TV | REGIONAIS | FALHA | - | 463 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 205 - Sun RTV | REGIONAIS | FALHA | 404 | 901 ms | HTTP | Not Found |
-| 206 - TBMM TV | REGIONAIS | FALHA | 404 | 895 ms | HTTP | Not Found |
-| 207 - Van 65 TV | REGIONAIS | FALHA | 404 | 981 ms | HTTP | Not Found |
-| 208 - YOL TV | REGIONAIS | FALHA | 404 | 580 ms | HTTP | Not Found |
-| 209 - Kanal Ada | REGIONAIS | OK | 206 | 496 ms | HLS | Resposta recebida |
-| 210 - Kanal Urfa | REGIONAIS | FALHA | - | 462 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 211 - Trabzon Buyuksehir Belediyesi TV | REGIONAIS | FALHA | 404 | 814 ms | HTTP | Not Found |
-| 212 - Urfanatik TV | REGIONAIS | FALHA | 404 | 902 ms | HTTP | Not Found |
-| 213 - ETV Manisa | REGIONAIS | FALHA | - | 459 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
-| 214 - TV Karadeniz | REGIONAIS | FALHA | 404 | 946 ms | HTTP | Not Found |
-| 215 - Line TV | REGIONAIS | FALHA | - | 461 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 1 - BabyTV |  | FALHA | 404 | 1250 ms | HTTP | Not Found |
+| 2 - Cartoon Network Türkiye |  | FALHA | 404 | 220 ms | HTTP | Not Found |
+| 3 - Minika Çocuk |  | OK | 200 | 902 ms | HLS | Resposta recebida |
+| 4 - Minika GO |  | OK | 200 | 934 ms | HLS | Resposta recebida |
+| 5 - Spacetoon Türkiye |  | FALHA | 404 | 2534 ms | HTTP | Not Found |
+| 6 - TRT Çocuk |  | OK | 200 | 831 ms | HLS | Resposta recebida |
+| 7 - TRT Diyanet Çocuk |  | OK | 200 | 726 ms | HLS | Resposta recebida |
+| 8 - Zarok TV Kurmanji |  | FALHA | 404 | 838 ms | HTTP | Not Found |
+| 9 - Zarok TV Sorani |  | FALHA | 404 | 545 ms | HTTP | Not Found |
+| 10 - BabyFirst TV |  | FALHA | 404 | 431 ms | HTTP | Not Found |
+| 11 - 24 TV |  | OK | 206 | 778 ms | HLS | Resposta recebida |
+| 12 - Lider Haber |  | OK | 206 | 421 ms | HLS | Resposta recebida |
+| 13 - A Haber |  | FALHA | 404 | 628 ms | HTTP | Not Found |
+| 14 - A Para |  | OK | 200 | 1028 ms | HLS | Resposta recebida |
+| 15 - Bengü Türk |  | OK | 206 | 673 ms | HLS | Resposta recebida |
+| 16 - Bloomberg HT |  | FALHA | 404 | 953 ms | HTTP | Not Found |
+| 17 - Bloomberg HT 2 |  | OK | 206 | 404 ms | HLS | Resposta recebida |
+| 18 - CNBC e |  | OK | 200 | 1066 ms | HLS | Resposta recebida |
+| 19 - CNN Türk |  | FALHA | 403 | 793 ms | HTTP | Forbidden |
+| 20 - DHA |  | FALHA | - | 5249 ms | rede | <urlopen error _ssl.c:1001: The handshake operation timed out> |
+| 21 - Ekotürk |  | FALHA | 404 | 586 ms | HTTP | Not Found |
+| 22 - Flash Haber TV |  | FALHA | 404 | 849 ms | HTTP | Not Found |
+| 23 - Haber Global |  | FALHA | 500 | 202 ms | HTTP | Internal Server Error |
+| 24 - Haber61 TV |  | FALHA | 404 | 574 ms | HTTP | Not Found |
+| 25 - Habertürk |  | FALHA | 403 | 635 ms | HTTP | Forbidden |
+| 26 - Halk TV |  | FALHA | 404 | 1195 ms | HTTP | Not Found |
+| 27 - İlke TV |  | FALHA | 404 | 717 ms | HTTP | Not Found |
+| 28 - NTV |  | OK | 206 | 736 ms | HLS | Resposta recebida |
+| 29 - TELE1 |  | FALHA | 404 | 1461 ms | HTTP | Not Found |
+| 30 - TGRT Haber |  | FALHA | 404 | 426 ms | HTTP | Not Found |
+| 31 - TRT Haber |  | OK | 206 | 690 ms | HLS | Resposta recebida |
+| 32 - TRT World |  | OK | 206 | 872 ms | HLS | Resposta recebida |
+| 33 - TürkHaber |  | FALHA | - | 278 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 34 - TV100 |  | FALHA | - | 162 ms | rede | <urlopen error [Errno -2] Name or service not known> |
+| 35 - TV5 |  | OK | 206 | 708 ms | HLS | Resposta recebida |
+| 36 - TVNET |  | FALHA | 500 | 180 ms | HTTP | Internal Server Error |
+| 37 - Ülke TV |  | OK | 206 | 505 ms | HLS | Resposta recebida |
+| 38 - Sözcü TV |  | FALHA | 404 | 107 ms | HTTP | Not Found |
+| 39 - Ekol TV |  | FALHA | 404 | 897 ms | HTTP | Not Found |
+| 40 - GZT |  | OK | 200 | 332 ms | HLS | Resposta recebida |
+| 41 - TYT TÜRK |  | FALHA | 404 | 1064 ms | HTTP | Not Found |
+| 42 - Life TV |  | FALHA | 404 | 1283 ms | HTTP | Not Found |
+| 43 - KRT |  | FALHA | 404 | 112 ms | HTTP | Not Found |
+| 44 - 360 TV |  | OK | 206 | 588 ms | HLS | Resposta recebida |
+| 45 - 4U TV |  | FALHA | 404 | 542 ms | HTTP | Not Found |
+| 46 - A2 |  | FALHA | 404 | 594 ms | HTTP | Not Found |
+| 47 - ATV |  | FALHA | 404 | 587 ms | HTTP | Not Found |
+| 48 - ATV (360p) |  | OK | 200 | 563 ms | HLS | Resposta recebida |
+| 49 - Beyaz TV |  | OK | 206 | 651 ms | HLS | Resposta recebida |
+| 50 - Bi Kanal |  | FALHA | 404 | 1097 ms | HTTP | Not Found |
+| 51 - Bir TV |  | FALHA | 404 | 547 ms | HTTP | Not Found |
+| 52 - EURO D |  | FALHA | 500 | 3397 ms | HTTP | Internal Server Error |
+| 53 - Kanal 7 Avrupa |  | OK | 206 | 507 ms | HLS | Resposta recebida |
+| 54 - Kanal D |  | FALHA | 403 | 610 ms | HTTP | Forbidden |
+| 55 - Kanal D Drama |  | OK | 200 | 294 ms | HLS | Resposta recebida |
+| 56 - NOW |  | OK | 200 | 876 ms | HLS | Resposta recebida |
+| 57 - Show TV |  | FALHA | 403 | 619 ms | HTTP | Forbidden |
+| 58 - Star TV |  | OK | 206 | 829 ms | HLS | Resposta recebida |
+| 59 - teve2 |  | FALHA | 403 | 646 ms | HTTP | Forbidden |
+| 60 - TRT 1 |  | OK | 206 | 410 ms | HLS | Resposta recebida |
+| 61 - TV8 |  | FALHA | 403 | 591 ms | HTTP | Forbidden |
+| 62 - TV4 |  | FALHA | 404 | 1126 ms | HTTP | Not Found |
+| 63 - TRT Genç |  | FALHA | 404 | 2676 ms | HTTP | Not Found |
+| 64 - CİNE1 |  | FALHA | 404 | 798 ms | HTTP | Not Found |
+| 65 - Grand Cinema |  | FALHA | 404 | 589 ms | HTTP | Not Found |
+| 66 - Tabii |  | OK | 200 | 717 ms | HLS | Resposta recebida |
+| 67 - BBC First Türkiye |  | FALHA | 503 | 288 ms | HTTP | Service Unavailable |
+| 68 - Arzu Film |  | OK | 206 | 161 ms | HLS | Resposta recebida |
+| 69 - Dizi TV |  | FALHA | 404 | 519 ms | HTTP | Not Found |
+| 70 - TLC |  | OK | 206 | 736 ms | HLS | Resposta recebida |
+| 71 - Love Nature |  | FALHA | 404 | 966 ms | HTTP | Not Found |
+| 72 - TRT EBA Ortaokul |  | FALHA | 404 | 2277 ms | HTTP | Not Found |
+| 73 - Finest TV |  | FALHA | - | 5302 ms | rede | <urlopen error timed out> |
+| 74 - 1Mus |  | FALHA | 404 | 262 ms | HTTP | Not Found |
+| 75 - 30A Music |  | OK | 200 | 3653 ms | HTTP | Resposta recebida |
+| 76 - Dream Türk |  | FALHA | 502 | 3489 ms | HTTP | Bad Gateway |
+| 77 - TMB TV |  | FALHA | 404 | 1187 ms | HTTP | Not Found |
+| 78 - Med Müzik |  | FALHA | 404 | 247 ms | HTTP | Not Found |
+| 79 - Play TV |  | OK | 206 | 689 ms | HLS | Resposta recebida |
+| 80 - NR1 Aşk |  | OK | 206 | 706 ms | HLS | Resposta recebida |
+| 81 - NR1 Damar |  | OK | 206 | 386 ms | HLS | Resposta recebida |
+| 82 - NR1 Dance |  | OK | 206 | 703 ms | HLS | Resposta recebida |
+| 83 - Number 1 TV |  | OK | 206 | 646 ms | HLS | Resposta recebida |
+| 84 - Power Dance TV |  | FALHA | 404 | 1768 ms | HTTP | Not Found |
+| 85 - Power Love TV |  | FALHA | 404 | 1780 ms | HTTP | Not Found |
+| 86 - PowerTürk Taptaze |  | FALHA | 404 | 835 ms | HTTP | Not Found |
+| 87 - TRT Müzik |  | OK | 206 | 957 ms | HLS | Resposta recebida |
+| 88 - Kral Pop |  | OK | 200 | 660 ms | HLS | Resposta recebida |
+| 89 - NR1 Fashion One |  | OK | 206 | 504 ms | HLS | Resposta recebida |
+| 90 - PowerTürk TV |  | FALHA | 404 | 1705 ms | HTTP | Not Found |
+| 91 - KN Music TV |  | FALHA | 404 | 698 ms | HTTP | Not Found |
+| 92 - Dost |  | FALHA | 404 | 346 ms | HTTP | Not Found |
+| 93 - Company TV |  | OK | 206 | 494 ms | HLS | Resposta recebida |
+| 94 - Güçlü TV |  | FALHA | 404 | 292 ms | HTTP | Not Found |
+| 95 - Now 70 s |  | OK | 206 | 754 ms | HLS | Resposta recebida |
+| 96 - Now 80 s |  | OK | 206 | 229 ms | HLS | Resposta recebida |
+| 97 - NOW ROCK |  | OK | 206 | 867 ms | HLS | Resposta recebida |
+| 98 - IQ Channel |  | FALHA | 404 | 1012 ms | HTTP | Not Found |
+| 99 - TopPop |  | FALHA | 404 | 171 ms | HTTP | Not Found |
+| 100 - Retro Music Television |  | OK | 206 | 565 ms | HLS | Resposta recebida |
+| 101 - Power TV (480p) |  | FALHA | 404 | 1122 ms | HTTP | Not Found |
+| 102 - A Spor |  | FALHA | 404 | 590 ms | HTTP | Not Found |
+| 103 - FB TV |  | OK | 206 | 589 ms | HLS | Resposta recebida |
+| 104 - HT Spor TV |  | OK | 200 | 701 ms | HLS | Resposta recebida |
+| 105 - TAY TV |  | FALHA | 502 | 3905 ms | HTTP | Bad Gateway |
+| 106 - TJK TV |  | OK | 200 | 626 ms | HLS | Resposta recebida |
+| 107 - Ekol Sports |  | FALHA | 404 | 925 ms | HTTP | Not Found |
+| 108 - Eurosport 1 |  | OK | 200 | 1300 ms | HLS | Resposta recebida |
+| 109 - Eurosport 2 |  | OK | 200 | 482 ms | HTTP | Resposta recebida |
+| 110 - Çiftçi TV |  | FALHA | 404 | 766 ms | HTTP | Not Found |
+| 111 - Fashion One |  | OK | 206 | 883 ms | HLS | Resposta recebida |
+| 112 - MOR TV |  | FALHA | 404 | 530 ms | HTTP | Not Found |
+| 113 - Fortuna TV |  | FALHA | - | 264 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 114 - Al Zahra TV Turkic |  | OK | 200 | 662 ms | HLS | Resposta recebida |
+| 115 - Diyanet TV |  | FALHA | 404 | 651 ms | HTTP | Not Found |
+| 116 - Diyar TV |  | FALHA | 404 | 1334 ms | HTTP | Not Found |
+| 117 - Dost TV |  | FALHA | 404 | 618 ms | HTTP | Not Found |
+| 118 - Lalegül TV |  | FALHA | 404 | 341 ms | HTTP | Not Found |
+| 119 - Meltem TV |  | OK | 206 | 950 ms | HLS | Resposta recebida |
+| 120 - MUKABELE TV |  | FALHA | 404 | 513 ms | HTTP | Not Found |
+| 121 - Rehber TV |  | FALHA | 404 | 727 ms | HTTP | Not Found |
+| 122 - Sat7 Türk |  | FALHA | 404 | 1659 ms | HTTP | Not Found |
+| 123 - Semerkand TV |  | FALHA | 404 | 731 ms | HTTP | Not Found |
+| 124 - Sercem TV |  | FALHA | 404 | 539 ms | HTTP | Not Found |
+| 125 - Vav TV |  | FALHA | 404 | 502 ms | HTTP | Not Found |
+| 126 - MADINAH TV |  | FALHA | 400 | 531 ms | HTTP | Bad Request |
+| 127 - ABN TURKEY |  | FALHA | 404 | 170 ms | HTTP | Not Found |
+| 128 - Makkah TV |  | FALHA | 404 | 660 ms | HTTP | Not Found |
+| 129 - Anadolu Net TV |  | FALHA | 404 | 1091 ms | HTTP | Not Found |
+| 130 - Euro Star TV |  | OK | 206 | 119 ms | HLS | Resposta recebida |
+| 131 - Mekameleen TV |  | OK | 200 | 484 ms | HLS | Resposta recebida |
+| 132 - Almahriah TV |  | FALHA | 404 | 404 ms | HTTP | Not Found |
+| 133 - Elsharq TV |  | OK | 200 | 500 ms | HLS | Resposta recebida |
+| 134 - Kanal Avrupa |  | FALHA | 404 | 430 ms | HTTP | Not Found |
+| 135 - Syria TV |  | OK | 200 | 657 ms | HLS | Resposta recebida |
+| 136 - Balkan Türk |  | FALHA | 404 | 497 ms | HTTP | Not Found |
+| 137 - Thaqalayn TV |  | OK | 200 | 704 ms | HLS | Resposta recebida |
+| 138 - RTG International |  | OK | 200 | 841 ms | HTTP | Resposta recebida |
+| 139 - MC EU TV |  | OK | 200 | 1213 ms | HLS | Resposta recebida |
+| 140 - Persiana Türkiye |  | FALHA | 404 | 374 ms | HTTP | Not Found |
+| 141 - INTV Australia |  | OK | 206 | 668 ms | HLS | Resposta recebida |
+| 142 - İSVİÇRE TV |  | FALHA | 404 | 554 ms | HTTP | Not Found |
+| 143 - JÎN TV |  | FALHA | 404 | 725 ms | HTTP | Not Found |
+| 144 - 4U Family (persa) |  | FALHA | 404 | 405 ms | HTTP | Not Found |
+| 145 - Luys TV |  | FALHA | 404 | 909 ms | HTTP | Not Found |
+| 146 - TRT Arabi |  | OK | 200 | 739 ms | HLS | Resposta recebida |
+| 147 - TRT Avaz |  | OK | 200 | 559 ms | HLS | Resposta recebida |
+| 148 - TRT Kurdî |  | OK | 206 | 756 ms | HLS | Resposta recebida |
+| 149 - TRT Türk |  | OK | 206 | 440 ms | HLS | Resposta recebida |
+| 150 - AS TV |  | FALHA | 404 | 1504 ms | HTTP | Not Found |
+| 151 - Aksu TV |  | FALHA | 404 | 1458 ms | HTTP | Not Found |
+| 152 - Alanya Posta TV |  | OK | 206 | 796 ms | HLS | Resposta recebida |
+| 153 - Altas TV |  | FALHA | - | 267 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 154 - ARAS TV |  | OK | 200 | 353 ms | HLS | Resposta recebida |
+| 155 - ATV Alanya |  | OK | 206 | 678 ms | HLS | Resposta recebida |
+| 156 - BRTV Karabük |  | FALHA | 404 | 1495 ms | HTTP | Not Found |
+| 157 - Çay TV |  | FALHA | - | 256 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 158 - Deniz Postası TV |  | FALHA | 404 | 934 ms | HTTP | Not Found |
+| 159 - Dim TV |  | FALHA | 404 | 764 ms | HTTP | Not Found |
+| 160 - Edessa TV |  | FALHA | 404 | 439 ms | HTTP | Not Found |
+| 161 - ER TV Malatya |  | FALHA | 404 | 1555 ms | HTTP | Not Found |
+| 162 - Erciyes TV |  | FALHA | 404 | 765 ms | HTTP | Not Found |
+| 163 - Erzurum Web TV |  | OK | 206 | 779 ms | HLS | Resposta recebida |
+| 164 - ES TV |  | FALHA | 404 | 1106 ms | HTTP | Not Found |
+| 165 - ETV |  | FALHA | 404 | 740 ms | HTTP | Not Found |
+| 166 - Ezgi TV |  | FALHA | 404 | 515 ms | HTTP | Not Found |
+| 167 - GRT Gaziantep TV |  | FALHA | 404 | 1493 ms | HTTP | Not Found |
+| 168 - Güneydoğu TV |  | FALHA | - | 269 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 169 - Hunat TV |  | FALHA | 404 | 765 ms | HTTP | Not Found |
+| 170 - İçel TV |  | FALHA | - | 274 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 171 - Kardelen TV |  | FALHA | - | 253 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 172 - İzmir Time 35 TV |  | OK | 206 | 918 ms | HLS | Resposta recebida |
+| 173 - K+ Kayseri |  | FALHA | 404 | 789 ms | HTTP | Not Found |
+| 174 - Kanal 12 |  | FALHA | 404 | 771 ms | HTTP | Not Found |
+| 175 - Kanal 15 |  | FALHA | 404 | 1254 ms | HTTP | Not Found |
+| 176 - Kanal 19 |  | FALHA | 404 | 505 ms | HTTP | Not Found |
+| 177 - Kanal 23 |  | FALHA | 404 | 769 ms | HTTP | Not Found |
+| 178 - Kanal 26 Eskişehir |  | FALHA | 404 | 763 ms | HTTP | Not Found |
+| 179 - Kanal 3 |  | FALHA | 404 | 766 ms | HTTP | Not Found |
+| 180 - Kanal 32 |  | FALHA | - | 268 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 181 - Kanal 33 |  | FALHA | - | 261 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 182 - Kanal 34 |  | FALHA | 404 | 509 ms | HTTP | Not Found |
+| 183 - Kanal 53 |  | FALHA | 404 | 571 ms | HTTP | Not Found |
+| 184 - Kanal 58 |  | FALHA | 404 | 764 ms | HTTP | Not Found |
+| 185 - Kanal B |  | OK | 200 | 1804 ms | HLS | Resposta recebida |
+| 186 - Kanal Fırat |  | FALHA | 404 | 773 ms | HTTP | Not Found |
+| 187 - Kanal V |  | FALHA | 404 | 1357 ms | HTTP | Not Found |
+| 188 - Kay TV |  | FALHA | 404 | 1593 ms | HTTP | Not Found |
+| 189 - Kayhan TV |  | OK | 200 | 428 ms | HLS | Resposta recebida |
+| 190 - Kent Türk TV |  | FALHA | 404 | 1564 ms | HTTP | Not Found |
+| 191 - Kocaeli TV |  | FALHA | 404 | 515 ms | HTTP | Not Found |
+| 192 - Konya KTV |  | OK | 206 | 825 ms | HLS | Resposta recebida |
+| 193 - Konya Olay TV |  | FALHA | 404 | 1094 ms | HTTP | Not Found |
+| 194 - Mercan TV |  | FALHA | 404 | 1430 ms | HTTP | Not Found |
+| 195 - MTürk TV |  | FALHA | - | 257 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 196 - Tempo TV |  | FALHA | 404 | 776 ms | HTTP | Not Found |
+| 197 - Tivi 6 |  | FALHA | 404 | 762 ms | HTTP | Not Found |
+| 198 - Ton TV |  | FALHA | 404 | 765 ms | HTTP | Not Found |
+| 199 - TV 1 |  | FALHA | - | 248 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 200 - TV 264 |  | FALHA | 404 | 859 ms | HTTP | Not Found |
+| 201 - TV 41 |  | FALHA | 404 | 1759 ms | HTTP | Not Found |
+| 202 - TV 52 |  | FALHA | - | 264 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 203 - TV DEN |  | FALHA | 404 | 1051 ms | HTTP | Not Found |
+| 204 - Vuslat TV |  | FALHA | 404 | 767 ms | HTTP | Not Found |
+| 205 - Natural TV |  | FALHA | - | 281 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 206 - Sun RTV |  | FALHA | 404 | 762 ms | HTTP | Not Found |
+| 207 - TBMM TV |  | FALHA | 404 | 800 ms | HTTP | Not Found |
+| 208 - Van 65 TV |  | FALHA | 404 | 776 ms | HTTP | Not Found |
+| 209 - YOL TV |  | FALHA | 404 | 506 ms | HTTP | Not Found |
+| 210 - Kanal Ada |  | OK | 206 | 350 ms | HLS | Resposta recebida |
+| 211 - Kanal Urfa |  | FALHA | - | 271 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 212 - Trabzon Buyuksehir Belediyesi TV |  | FALHA | 404 | 675 ms | HTTP | Not Found |
+| 213 - Urfanatik TV |  | FALHA | 404 | 771 ms | HTTP | Not Found |
+| 214 - ETV Manisa |  | FALHA | - | 272 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
+| 215 - TV Karadeniz |  | FALHA | 404 | 765 ms | HTTP | Not Found |
+| 216 - Line TV |  | FALHA | - | 278 ms | rede | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)> |
 
 ## Limites e segurança
 
