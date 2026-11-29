@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-11-29 22:06 UTC
+- Executado em: 2026-11-29 22:09 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **216**
 - URLs únicas: **216**
@@ -9,8 +9,8 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| LINK NÃO ENCONTRADO (404) | 114 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 70 |
+| LINK NÃO ENCONTRADO (404) | 115 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 69 |
 | FALHA DE CONEXÃO (URLError) | 19 |
 | ACESSO NEGADO — possível restrição regional ou autorização | 6 |
 | ERRO HTTP 500 | 3 |
@@ -81,7 +81,7 @@
 | 57 - Show TV | \`ciner-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 58 - Star TV | \`dogus-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 59 - teve2 | \`demiroren-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 60 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 60 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 61 - TV8 | \`tv8-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 62 - TV4 | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 63 - TRT Genç | \`tv-trtgenc.medya.trt.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -184,7 +184,7 @@
 | 160 - Edessa TV | \`canli.edessatv.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 161 - ER TV Malatya | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 162 - Erciyes TV | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 163 - Erzurum Web TV | \`win29.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 163 - Erzurum Web TV | \`win29.yayin.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 164 - ES TV | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 165 - ETV | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 166 - Ezgi TV | \`live.euromediacenter.com\` | LINK NÃO ENCONTRADO (404) | 404 |
