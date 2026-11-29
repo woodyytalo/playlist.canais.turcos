@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-11-29 22:09 UTC
+- Executado em: 2026-11-29 22:14 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **216**
 - URLs únicas: **216**
@@ -28,7 +28,7 @@
 | 4 - Minika GO | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 10 - BabyFirst TV | \`cdn.fast.jwp.services\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -81,7 +81,7 @@
 | 57 - Show TV | \`ciner-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 58 - Star TV | \`dogus-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 59 - teve2 | \`demiroren-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 60 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 60 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 61 - TV8 | \`tv8-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 62 - TV4 | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 63 - TRT Genç | \`tv-trtgenc.medya.trt.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -167,8 +167,8 @@
 | 143 - JÎN TV | \`live.jintv.org\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 144 - 4U Family (persa) | \`familyhls.4utv.live\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 145 - Luys TV | \`b01c02nl.mediatriple.net\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 146 - TRT Arabi | \`tv-trtarabi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 147 - TRT Avaz | \`tv-trtavaz.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 146 - TRT Arabi | \`tv-trtarabi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 147 - TRT Avaz | \`tv-trtavaz.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 148 - TRT Kurdî | \`tv-trtkurdi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 149 - TRT Türk | \`tv-trtturk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 150 - AS TV | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
