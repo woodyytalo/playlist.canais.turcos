@@ -153,7 +153,7 @@ https://cdn.ekoturk.net/hls/master_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist_480p.m3u8
-#EXTINF:0 tvg-chno="23" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=652210082.png" group-title="" tvg-name="23 - Haber Global",23 - Haber Global
+#EXTINF:0 tvg-id="HaberGlobal.tr" tvg-chno="23" tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=652210082.png" group-title="" tvg-name="23 - Haber Global",23 - Haber Global
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
@@ -300,7 +300,7 @@ https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd_480p.m3u8
-#EXTINF:0 tvg-chno="44" tvg-country="TR" tvg-logo="https://i.ibb.co/RCYWMyN/360.png" group-title="" tvg-name="44 - 360 TV",44 - 360 TV
+#EXTINF:0 tvg-id="360TV.tr" tvg-chno="44" tvg-country="TR" tvg-logo="https://i.ibb.co/RCYWMyN/360.png" group-title="" tvg-name="44 - 360 TV",44 - 360 TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=720
