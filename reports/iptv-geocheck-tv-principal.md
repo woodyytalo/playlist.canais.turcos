@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-11-29 19:01 UTC
+- Executado em: 2026-11-29 19:04 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **215**
 - URLs únicas: **215**
@@ -10,8 +10,8 @@
 | Resultado | Quantidade |
 |---|---:|
 | LINK NÃO ENCONTRADO (404) | 114 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 67 |
-| FALHA DE CONEXÃO (URLError) | 19 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 66 |
+| FALHA DE CONEXÃO (URLError) | 20 |
 | ACESSO NEGADO — possível restrição regional ou autorização | 7 |
 | ERRO HTTP 500 | 3 |
 | ERRO HTTP 502 | 2 |
@@ -29,7 +29,7 @@
 | 4 - Minika GO | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 10 - BabyFirst TV | \`cdn.fast.jwp.services\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -57,7 +57,7 @@
 | 32 - TRT World | \`tv-trtworld.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 33 - TürkHaber | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 34 - TV100 | \`tv100-live.daioncdn.net\` | FALHA DE CONEXÃO (URLError) | - |
-| 35 - TV5 | \`ip252.ozelip.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 35 - TV5 | \`ip252.ozelip.com\` | FALHA DE CONEXÃO (URLError) | - |
 | 36 - TVNET | \`tv.ensonhaber.com\` | ERRO HTTP 500 | 500 |
 | 37 - Ülke TV | \`livetv.radyotvonline.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 38 - Sözcü TV | \`raw.githubusercontent.com\` | LINK NÃO ENCONTRADO (404) | 404 |
