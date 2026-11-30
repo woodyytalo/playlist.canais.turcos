@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-11-30 15:51 UTC
+- Executado em: 2026-11-30 21:11 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **580**
 - URLs únicas: **487**
@@ -9,17 +9,17 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| ACESSÍVEL NO AMBIENTE DO TESTE | 335 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 341 |
 | LINK NÃO ENCONTRADO (404) | 116 |
 | FALHA DE CONEXÃO (URLError) | 82 |
-| ACESSO NEGADO — possível restrição regional ou autorização | 16 |
+| ACESSO NEGADO — possível restrição regional ou autorização | 14 |
 | ERRO HTTP 500 | 6 |
-| FALHA DE CONEXÃO (TimeoutError) | 6 |
 | AUTENTICAÇÃO/PROXY NECESSÁRIO (401) | 5 |
 | ERRO HTTP 429 | 4 |
 | ERRO HTTP 503 | 4 |
 | FALHA DE CONEXÃO (ConnectionResetError) | 4 |
 | ERRO HTTP 400 | 2 |
+| FALHA DE CONEXÃO (TimeoutError) | 2 |
 
 ## Detalhamento
 
@@ -30,7 +30,7 @@
 | 3 - Minika Çocuk | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 4 - Minika GO | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -114,7 +114,7 @@
 | 87 - Kral Pop | \`dygvideo.dygdigital.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 88 - NR1 Fashion One | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 89 - PowerTürk TV | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 90 - KN Music TV | \`cdn4.yayin.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 90 - KN Music TV | \`cdn4.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 91 - Dost | \`yayin.santraltr.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 92 - Company TV | \`5929b138b139d.streamlock.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 93 - Güçlü TV | \`yayin.santraltr.com\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -144,7 +144,7 @@
 | 117 - Lalegül TV | \`lbl.netmedya.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 118 - Meltem TV | \`vhxyrsly.rocketcdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 119 - MUKABELE TV | \`playlist.fasttvcdn.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 120 - Rehber TV | \`cdn4.yayin.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 120 - Rehber TV | \`cdn4.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 121 - Sat7 Türk | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 122 - Semerkand TV | \`b01c02nl.mediatriple.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 123 - Sercem TV | \`canli.sercemtv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -153,8 +153,8 @@
 | 126 - ABN TURKEY | \`mediaserver.abnvideos.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 127 - Makkah TV | \`live.kwikmotion.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 128 - Anadolu Net TV | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 129 - Euro Star TV | \`raw.githubusercontent.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 130 - Mekameleen TV | \`mn-nl.mncdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 129 - Euro Star TV | \`dogusdyg-eurostar.lg.mncdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 130 - Mekameleen TV | \`mn-nl.mncdn.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 131 - Almahriah TV | \`starmenajo.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 132 - Elsharq TV | \`mn-nl.mncdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 133 - Kanal Avrupa | \`cdn-kanalavrupa.yayin.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -233,7 +233,7 @@
 | 206 - TBMM TV | \`meclistv-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 207 - Van 65 TV | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 208 - YOL TV | \`live.yoltv.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 209 - Kanal Ada | \`145.239.58.133\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 209 - Kanal Ada | \`145.239.58.133\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 210 - Kanal Urfa | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 211 - Trabzon Buyuksehir Belediyesi TV | \`tv191.radyotelekom.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 212 - Urfanatik TV | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
@@ -244,8 +244,8 @@
 | Canal sem nome | \`tv.cdn.xsg.ge\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`bozztv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
-| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`ciner.daioncdn.net\` | ERRO HTTP 500 | 500 |
 | Canal sem nome | \`list.iptvcat.net\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -255,7 +255,7 @@
 | Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`api-tv3.yayin.com.tr\` | FALHA DE CONEXÃO (URLError) | - |
 | Canal sem nome | \`starmenajo.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -311,7 +311,7 @@
 | Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| Canal sem nome | \`uycyyuuzyh.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| Canal sem nome | \`uycyyuuzyh.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -377,7 +377,7 @@
 | Canal sem nome | \`cdn.fast.jwp.services\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`38.44.109.41\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | Canal sem nome | \`138.121.15.230\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| Canal sem nome | \`181.78.12.119\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`181.78.12.119\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`saran-live.ercdn.net\` | AUTENTICAÇÃO/PROXY NECESSÁRIO (401) | 401 |
 | Canal sem nome | \`vuvuu-geil-m3u8.yaskar661.workers.dev\` | ERRO HTTP 429 | 429 |
 | Canal sem nome | \`57.129.0.61\` | FALHA DE CONEXÃO (URLError) | - |
@@ -542,7 +542,7 @@
 | Canal sem nome | \`powerturk.blutv.com\` | FALHA DE CONEXÃO (URLError) | - |
 | Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`46.53.200.153\` | FALHA DE CONEXÃO (URLError) | - |
-| Canal sem nome | \`s7.merlive.am\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`s7.merlive.am\` | FALHA DE CONEXÃO (URLError) | - |
 | Canal sem nome | \`stream.mcquack.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | Canal sem nome | \`31.148.48.15\` | FALHA DE CONEXÃO (URLError) | - |
 | Canal sem nome | \`31.148.48.15\` | FALHA DE CONEXÃO (URLError) | - |
@@ -572,13 +572,13 @@
 | Canal sem nome | \`tjktv-live.tjk.org\` | AUTENTICAÇÃO/PROXY NECESSÁRIO (401) | 401 |
 | Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| Canal sem nome | \`tv-trt2.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`tv-trt2.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`vuvuu-geil-m3u8.yaskar661.workers.dev\` | ERRO HTTP 429 | 429 |
 | Canal sem nome | \`tv-trt3.live.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`tv-trtarabi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`tv-trtavaz.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`tv-trtbelgesel.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| Canal sem nome | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| Canal sem nome | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`tv-e-okul01.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`tv-trtgenc.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
