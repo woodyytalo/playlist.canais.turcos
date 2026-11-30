@@ -2364,3 +2364,11 @@ https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playli
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/linetv/bant1/playlist_480p.m3u8
+
+
+
+
+#EXTINF:-1 tvg-language="Turkish" tvg-id="ShowMax.tr@HD" tvg-chno="216" tvg-logo="https://i.imgur.com/456FWA7.png" tvg-name="216 - Show Max" group-title="Entretenimento",216 - Show Max
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:adaptive-maxheight=480
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
