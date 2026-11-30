@@ -4587,3 +4587,84 @@ https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Vizyon58TV.tr" tvg-name="Vizyon 58 TV" tvg-logo="" group-title="Yerel ve Diğer",Vizyon 58 TV
 https://live.artidijitalmedya.com/artidijital_vizyon58/vizyon58/playlist.m3u8
+
+# Canais adicionais recuperados das fontes pesquisadas
+# Fonte: iptv-org/iptv — streams/tr.m3u — 13 canais novos
+# Fonte: itasli/TURKTV — index.m3u — 0 canais novos
+# Fonte: baycuman-hub/turk-tv — Turk-Kanallari.m3u.m3u — 0 canais novos
+# Fonte: ztps/iptv — playlist.m3u — 9 canais novos
+# Fonte: Tahir2020/TR_Avrupa — Euro_Star_TV.m3u — 1 canais novos
+# Fonte: Tahir2020/TR_Avrupa — Arzu_Film.m3u — 1 canais novos
+#EXTINF:-1 tvg-id="4UTV.tr@SD",4U TV (720p)
+https://hls.4utv.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="AfroturkTV.tr@SD",Afroturk TV (1080p)
+https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MekameleenTV.tr@SD",Mekameleen TV (1080p)
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NaturalTV.tr@SD",Natural TV (720p) [Not 24/7]
+http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="",Torba TV (720p) [Not 24/7]
+https://59cba4d34b678.streamlock.net/canlitv/torbatv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TRTWorld.tr@SD",TRT World (720p)
+https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
+
+#EXTINF:-1 tvg-id="TRTWorld.tr@SD",TRT World (576p)
+https://cdn.pishow.tv/ott/live/266/master.m3u8
+
+#EXTINF:-1 tvg-id="TRTWorld.tr@SD",TRT World (576p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://fta.ektv.in/live/416/master.m3u8
+
+#EXTINF:-1 tvg-id="ViasatHistory.tr@SD",Viasat History (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://nord.ayakkabiparti.lol/viasathistory/index.m3u8
+
+#EXTINF:-1 tvg-id="TV42.tr@SD",TV 42 (1080p)
+https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
+
+#EXTINF:-1 tvg-id="MojTV.tr@SD",Moj TV (1080p)
+https://mojhls.wns.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="KayiTV.tr@SD",Kayi TV (1080p)
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+
+#EXTINF:-1 tvg-id="ShowTV.tr@SD",Show TV (1080p) [Geo-blocked]
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Undefined",Kanal D (1080p)
+https://demiroren-live.daioncdn.net/kanald/kanald.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-id="" tvg-name="TV 8" tvg-logo="" group-title="ULUSAL",TV 8
+https://tv8-live.daioncdn.net/tv8/tv8_720p.m3u8
+
+#EXTINF:0 tvg-country="TR" tvg-logo="https://wmxznm9feqh3.merlincdn.net/assets/7149537c-dd50-4b7e-a042-9f7b45f4f136.png" group-title="Undefined",Star TV
+https://dogus-live.daioncdn.net/startv/startv_720p.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-id="" tvg-name="TRT 1" tvg-logo="" group-title="ULUSAL",TRT 1
+https://tv-trt1.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="TRT HABER" tvg-logo="" group-title="HABERLER",TRT HABER
+https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
+
+#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Undefined",NTV
+https://dogus-live.daioncdn.net/ntv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-id="" tvg-name="A HABER" tvg-logo="" group-title="HABERLER",A HABER
+http://213.172.73.133:8081/nimble_live/9076_A_Haber_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CNNTurk.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/512px-CNN_T%C3%BCrk_logo.svg.png" group-title="News",CNN Türk (720p)
+https://live.duhnet.tv/S2/HLS_LIVE/cnnturknp/playlist.m3u8
+
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.ibb.co/c1zC46V/idYZDje.jpg" group-title="Kids",TRT Cocuk
+https://tv-trtcocuk.live.trt.com.tr/master.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-country="TR" group-title="Filmes e séries",Euro Star TV
+https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/index.m3u8?st=HCg4SD7b4VrSUb9N5j54CQ&e=1796094669
+
+#EXTINF:-1 tvg-country="TR" group-title="Filmes e séries",Arzu Film
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796029881/ei/WekMa4KtB9PBsfIPv_K_uQ4/ip/3.42.157.118/id/GQ6t0cq2n2c.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr14---sn-qja5m5-5g.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/siu/1/bui/AZFAFb_HMPFvqgrAUB9Ea00olfy16mm-CmFPGQC3gR5Yh0nkLc_aFyN-VdnQ2nyyrVpVCBf3aA/spc/nfZ8ZulKqGOhmwTXlmXdDnQZf838Oc6yE-6LtdpVNRK_QMsqlhCkCL8TZkLy3p-DVQqtXUDUGVUL/vprv/1/ns/DUEN6k9Bdou4UCd_Qxe9_U8a/reg/0/playlist_type/DVR/met/1796008282,/mh/hw/mm/44/mn/sn-qja5m5-5g/ms/lva/mv/u/mvi/14/pl/17/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52338434/n/zY1ZlAF3qV0mXg/mt/1796007921/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,siu,bui,spc,vprv,ns,reg,playlist_type/sig/AE0s2JYwRAIgAlRF9kOiOdyORLVScGFd37zk6ekktzM2lLm56lyegvkCIE18NZZh84aNLfwHRSR9NvUD1Bla1t2mDYB6zlnVY89c/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgEyETyuqp3fO2gqUp7dXFcvKwiUYqmqi5vdgqrALKMeACIQCXL_P5mgXQDpjAXAF8jj-Lq9te0eAxh4ty9Jdur3HxLg%3D%3D/playlist/index.m3u8
