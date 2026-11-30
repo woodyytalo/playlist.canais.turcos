@@ -1,21 +1,24 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-11-30 07:14 UTC
+- Executado em: 2026-11-30 07:21 UTC
 - Playlist analisada: \`Tv.m3u\`
-- Entradas testadas: **216**
-- URLs únicas: **216**
+- Entradas testadas: **580**
+- URLs únicas: **487**
 
 ## Resumo
 
 | Resultado | Quantidade |
 |---|---:|
-| LINK NÃO ENCONTRADO (404) | 100 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 84 |
-| FALHA DE CONEXÃO (URLError) | 20 |
-| ACESSO NEGADO — possível restrição regional ou autorização | 5 |
-| ERRO HTTP 500 | 5 |
-| ERRO HTTP 400 | 1 |
-| ERRO HTTP 503 | 1 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 350 |
+| LINK NÃO ENCONTRADO (404) | 115 |
+| FALHA DE CONEXÃO (URLError) | 77 |
+| ACESSO NEGADO — possível restrição regional ou autorização | 11 |
+| ERRO HTTP 500 | 6 |
+| FALHA DE CONEXÃO (TimeoutError) | 6 |
+| AUTENTICAÇÃO/PROXY NECESSÁRIO (401) | 5 |
+| ERRO HTTP 503 | 4 |
+| FALHA DE CONEXÃO (ConnectionResetError) | 4 |
+| ERRO HTTP 400 | 2 |
 
 ## Detalhamento
 
@@ -26,8 +29,8 @@
 | 3 - Minika Çocuk | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 4 - Minika GO | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 10 - BabyFirst TV | \`cdn.fast.jwp.services\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -79,7 +82,7 @@
 | 56 - Show TV | \`ciner.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 57 - Star TV | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 58 - teve2 | \`demiroren-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 59 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 59 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 60 - TV8 | \`tv8-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 61 - TV4 | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 62 - TRT Genç | \`tv-trtgenc.medya.trt.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -165,7 +168,7 @@
 | 142 - JÎN TV | \`live.jintv.org\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 143 - 4U Family (persa) | \`familyhls.4utv.live\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 144 - Luys TV | \`b01c02nl.mediatriple.net\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 145 - TRT Arabi | \`tv-trtarabi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 145 - TRT Arabi | \`tv-trtarabi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 146 - TRT Avaz | \`tv-trtavaz.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 147 - TRT Kurdî | \`tv-trtkurdi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 148 - TRT Türk | \`tv-trtturk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -237,6 +240,370 @@
 | 214 - TV Karadeniz | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 215 - Line TV | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 216 - Show Max | \`rmtftbjlne.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`tv.cdn.xsg.ge\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`bozztv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`ciner.daioncdn.net\` | ERRO HTTP 500 | 500 |
+| Canal sem nome | \`list.iptvcat.net\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`teve2.daioncdn.net\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`turkmedya-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`api-tv3.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`starmenajo.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge.taksimbilisim.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`mumbai-edge.smartplaytv.in\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`hnpsechtsc.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`85.117.61.84\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`176.65.153.40\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`eustr73.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`dost.stream.emsal.im\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.duhnet.tv\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`canli.edessatv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`cdn.ekoturk.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`1hskrdto.rocketcdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`yayin30.haber100.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`gzttv-live.lg.mncdn.com\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`cdn-haber61tv.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`halktv-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`ciner.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`kanal7.blutv.com\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`livetv.radyotvonline.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`cdn-kanal23.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`demiroren.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`dogus-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`raw.githubusercontent.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`54.36.110.140\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`uycyyuuzyh.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| Canal sem nome | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`turkhls.persiana.live\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`canli.sercemtv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`raw.githubusercontent.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live-tr-next.spacetoongo.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`meclistv-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`canli.tgrthaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tjktv-live.tjk.org\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`vuvuu-geil-m3u8.yaskar661.workers.dev\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`stream8.cinerama.uz\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`turkmedya-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`stream.taksimbilisim.com\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`playlist.fasttvcdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`zindikurmanci.zaroktv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`vuvuu-geil-m3u8.yaskar661.workers.dev\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`turkmedya-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`yayin1.canlitv.fun\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.al-zahratv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`api-tv3.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`1.rtmp.org\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`waw2.artiyerelmedya.net\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| Canal sem nome | \`cdn-alanyatv.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`stream2.taksimbilisim.com\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`flask-api-hls-atvavrupahdtrkvz-live.onrender.com\` | ERRO HTTP 503 | 503 |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`jmp2.uk\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`168.196.127.137\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`168.228.44.241\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`181.78.106.127\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`jmp2.uk\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`cdn.fast.jwp.services\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`38.44.109.41\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| Canal sem nome | \`138.121.15.230\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`181.78.12.119\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`saran-live.ercdn.net\` | AUTENTICAÇÃO/PROXY NECESSÁRIO (401) | 401 |
+| Canal sem nome | \`vuvuu-geil-m3u8.yaskar661.workers.dev\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`57.129.0.61\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`185.234.111.229\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`mn-nl.mncdn.com\` | FALHA DE CONEXÃO (ConnectionResetError) | - |
+| Canal sem nome | \`bikanal-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge.taksimbilisim.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`mumbai-edge.smartplaytv.in\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`193.123.61.120\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| Canal sem nome | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`ciner-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| Canal sem nome | \`139.162.182.79\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`win1.yayin.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`176.65.153.40\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`cdn-cekmekoybeltv.yayin.com.tr\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`canliyayin.cine1.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`hnpsechtsc.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`85.117.61.84\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`603c568fccdf5.streamlock.net\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`37.49.224.5\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`saran-live.ercdn.net\` | AUTENTICAÇÃO/PROXY NECESSÁRIO (401) | 401 |
+| Canal sem nome | \`eustr73.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`dost.stream.emsal.im\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.duhnet.tv\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`canli.edessatv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`cdn.ekoturk.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`win29.yayin.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`213.91.179.28\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`88.212.7.14\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`90.183.52.46\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`88.212.7.14\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`185.228.163.146\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`89.44.231.73\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`s7.iptv-24.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`87.238.211.217\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`45.134.141.161\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`andro.mangeinde4.lat\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`88.212.7.14\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`46.244.99.71\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`88.212.7.14\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`185.228.163.146\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`89.44.231.73\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`s7.iptv-24.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`45.134.141.161\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`andro.mangeinde4.lat\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`1hskrdto.rocketcdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`yayin30.haber100.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`media.finest.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge.taksimbilisim.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`saran-live.ercdn.net\` | AUTENTICAÇÃO/PROXY NECESSÁRIO (401) | 401 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`gzttv-live.lg.mncdn.com\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`cdn-haber61tv.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`win8.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`halktv-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`ciner.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`59cba4d34b678.streamlock.net\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`stream.ilketv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.al-zahratv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`cdn-kanal23.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`waw2.artiyerelmedya.net\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`stream.taksimbilisim.com\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`vdo.digitalbox.xyz\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`kanal7.blutv.com\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`kanal7-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.radyotvonline.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`demiroren.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`190.93.224.42\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`bantel-cdn1.iptvperu.tv\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| Canal sem nome | \`bantel-cdn1.iptvperu.tv\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| Canal sem nome | \`cdn-uw2-prod.tsv2.amagi.tv\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`edge.taksimbilisim.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`dogus-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`raw.githubusercontent.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`5a3ed7a72ed4b.streamlock.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`lbl.netmedya.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`lalegultv.netmedya.net\` | ERRO HTTP 503 | 503 |
+| Canal sem nome | \`lalegultv.netmedya.net\` | ERRO HTTP 503 | 503 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`pb-ehs1glsha1juy.akamaized.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`88.212.15.50\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`88.212.15.50\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`mumbai-edge.smartplaytv.in\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`bamus-klowdtv.amagi.tv\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`jmp2.uk\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`aegis-cloudfront-1.tubi.video\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`120.70.60.179\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`212.42.111.152\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`vhxyrsly.rocketcdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`playhdnewjj.xyz\` | FALHA DE CONEXÃO (ConnectionResetError) | - |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`cdn-ue1-prod.tsv2.amagi.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`saran-live.ercdn.net\` | AUTENTICAÇÃO/PROXY NECESSÁRIO (401) | 401 |
+| Canal sem nome | \`uycyyuuzyh.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`mn-nl.mncdn.com\` | FALHA DE CONEXÃO (ConnectionResetError) | - |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`patitv.radyotelekomtv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`turkhls.persiana.live\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`mn-nl.mncdn.com\` | FALHA DE CONEXÃO (ConnectionResetError) | - |
+| Canal sem nome | \`powerturk.blutv.com\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`46.53.200.153\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`s7.merlive.am\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`stream.mcquack.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| Canal sem nome | \`31.148.48.15\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`31.148.48.15\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`bcovlive-a.akamaihd.net\` | ERRO HTTP 400 | 400 |
+| Canal sem nome | \`svs.itworkscdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`svs.itworkscdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`canli.sercemtv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`raw.githubusercontent.com\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`raw.githubusercontent.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live-tr-next.spacetoongo.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`d39g1vxj2ef6in.cloudfront.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`lotus.stingray.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`jmp2.uk\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tr.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`meclistv-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`tele1-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`canli.tgrthaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tjktv-live.tjk.org\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`tjktv-live.tjk.org\` | AUTENTICAÇÃO/PROXY NECESSÁRIO (401) | 401 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv-trt2.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`vuvuu-geil-m3u8.yaskar661.workers.dev\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`tv-trt3.live.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv-trtarabi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv-trtavaz.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv-trtbelgesel.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| Canal sem nome | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv-e-okul01.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv-trtgenc.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`tv-trthaber.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`stream8.cinerama.uz\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`corestream.siteyaptim.live\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`trt.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`r.eu.cdn-redge.media\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`tv-trtturk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`176.65.153.26\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`turkmedya-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`stream.taksimbilisim.com\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`stream.taksimbilisim.com\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`canli.tv42.com.tr\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`canli.tvden.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`tv8.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`tvnet-live.lg.mncdn.com\` | LINK NÃO ENCONTRADO (404) | 404 |
+| Canal sem nome | \`217.174.229.138\` | FALHA DE CONEXÃO (URLError) | - |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| Canal sem nome | \`playlist.fasttvcdn.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 
 ## Observações
 
