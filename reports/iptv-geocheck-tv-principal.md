@@ -1,22 +1,23 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-11-30 05:54 UTC
+- Executado em: 2026-11-30 06:19 UTC
 - Playlist analisada: \`Tv.m3u\`
-- Entradas testadas: **215**
-- URLs únicas: **215**
+- Entradas testadas: **216**
+- URLs únicas: **216**
 
 ## Resumo
 
 | Resultado | Quantidade |
 |---|---:|
-| LINK NÃO ENCONTRADO (404) | 99 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 82 |
+| LINK NÃO ENCONTRADO (404) | 100 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 81 |
 | FALHA DE CONEXÃO (URLError) | 20 |
 | ACESSO NEGADO — possível restrição regional ou autorização | 6 |
 | ERRO HTTP 500 | 5 |
 | ERRO HTTP 400 | 1 |
 | ERRO HTTP 502 | 1 |
 | ERRO HTTP 503 | 1 |
+| FALHA DE CONEXÃO (TimeoutError) | 1 |
 
 ## Detalhamento
 
@@ -27,7 +28,7 @@
 | 3 - Minika Çocuk | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 4 - Minika GO | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -76,14 +77,14 @@
 | 52 - Kanal 7 Avrupa | \`livetv.radyotvonline.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 53 - Kanal D | \`demiroren-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 54 - Kanal D Drama | \`amg01602-themahqfrance-vivekanald-samsungspain-uu2zn.amagi.tv\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 55 - NOW | \`uycyyuuzyh.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 55 - NOW | \`uycyyuuzyh.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
 | 56 - Show TV | \`ciner-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 57 - Star TV | \`dogus-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 58 - teve2 | \`demiroren-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 59 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 60 - TV8 | \`tv8-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 61 - TV4 | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 62 - TRT Genç | \`tv-trtgenc.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| 62 - TRT Genç | \`tv-trtgenc.medya.trt.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 63 - CİNE1 | \`canliyayin.cine1.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 64 - Grand Cinema | \`gcinemahls.wns.live\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 65 - Tabii | \`ceokzokgtd.erbvr.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
@@ -237,6 +238,7 @@
 | 213 - ETV Manisa | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 214 - TV Karadeniz | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 215 - Line TV | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| 216 - Show Max | \`rmtftbjlne.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 
 ## Observações
 
