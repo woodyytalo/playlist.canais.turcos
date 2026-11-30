@@ -1,7 +1,6 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-tr.xml" x-tvg-url="https://iptv-epg.org/files/epg-tr.xml"
 
 
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="1" tvg-logo="https://logo.huhu.to/logo?c=3820420855.png" group-title="Infantis" tvg-name="1 - BabyTV",1 - BabyTV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -9,8 +8,6 @@
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://138.121.15.230:9002/BABY-TV/index_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="2" tvg-logo="" group-title="Infantis" tvg-name="2 - Cartoon Network Türkiye",2 - Cartoon Network Türkiye
@@ -22,8 +19,6 @@ http://138.121.15.230:9002/BABY-TV/index_480p.m3u8
 http://176.65.153.40:6002/play/a013/index_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="3" tvg-logo="https://logo.huhu.to/logo?c=1127812993.png" group-title="Infantis" tvg-name="3 - Minika Çocuk",3 - Minika Çocuk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -31,8 +26,6 @@ http://176.65.153.40:6002/play/a013/index_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="4" tvg-logo="https://logo.huhu.to/logo?c=2831274809.png" group-title="Infantis" tvg-name="4 - Minika GO",4 - Minika GO
@@ -44,8 +37,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_48
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="5" tvg-logo="" group-title="Infantis" tvg-name="5 - Spacetoon Türkiye",5 - Spacetoon Türkiye
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -53,8 +44,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TRTCocuk.tr" tvg-chno="6" tvg-logo="https://i.ibb.co/mbvwYMB/trt-cocuk.png" group-title="Infantis" tvg-name="6 - TRT Çocuk",6 - TRT Çocuk
@@ -66,8 +55,6 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1_480p.m3u8
 https://tv-trtcocuk.medya.trt.com.tr/master_480.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="7" tvg-logo="https://logo.huhu.to/logo?c=1101849390.png" group-title="Infantis" tvg-name="7 - TRT Diyanet Çocuk",7 - TRT Diyanet Çocuk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -75,8 +62,6 @@ https://tv-trtcocuk.medya.trt.com.tr/master_480.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_480.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="8" tvg-logo="" group-title="Infantis" tvg-name="8 - Zarok TV Kurmanji",8 - Zarok TV Kurmanji
@@ -88,8 +73,6 @@ https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_480.m3u8
 https://zindikurmanci.zaroktv.com.tr/hls/stream_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="9" tvg-logo="" group-title="Infantis" tvg-name="9 - Zarok TV Sorani",9 - Zarok TV Sorani
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -97,8 +80,6 @@ https://zindikurmanci.zaroktv.com.tr/hls/stream_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://zindisorani.zaroktv.com.tr/hls/stream_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="10" tvg-logo="" group-title="Infantis" tvg-name="10 - BabyFirst TV",10 - BabyFirst TV
@@ -110,190 +91,6 @@ https://zindisorani.zaroktv.com.tr/hls/stream_480p.m3u8
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest/1_480p.m3u8
 
 
-
-
--1 tvg-chno="242" tvg-name="Cartoon Network" group-title="Infantis",242 - Cartoon Network
-#EXTVLCOPT:network-caching=1000
-http://176.65.153.40:6002/play/a013/index.m3u8
-
-
-
-
--1 tvg-chno="285" tvg-name="Minika Çocuk" group-title="Infantis",285 - Minika Çocuk
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-
-
-
-
--1 tvg-chno="286" tvg-name="Minika Go" group-title="Infantis",286 - Minika Go
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-
-
-
-
--1 tvg-chno="303" tvg-name="Spacetoon Turkey" group-title="Infantis",303 - Spacetoon Turkey
-#EXTVLCOPT:network-caching=1000
-https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-
-
-
-
--1 tvg-chno="322" tvg-name="Zarok TV" group-title="Infantis",322 - Zarok TV
-#EXTVLCOPT:network-caching=1000
-https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-
-
-
-
--1 tvg-chno="345" tvg-name="BabyFirst" group-title="Infantis",345 - BabyFirst (1)
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8
-
-
-
-
--1 tvg-chno="346" tvg-name="BabyFirst" group-title="Infantis",346 - BabyFirst (2)
-#EXTVLCOPT:network-caching=1000
-http://168.196.127.137:6001/play/a06j/index.m3u8
-
-
-
-
--1 tvg-chno="347" tvg-name="BabyFirst" group-title="Infantis",347 - BabyFirst (3)
-#EXTVLCOPT:network-caching=1000
-http://168.228.44.241:9997/play/a07u/index.m3u8
-
-
-
-
--1 tvg-chno="348" tvg-name="BabyFirst" group-title="Infantis",348 - BabyFirst (4)
-#EXTVLCOPT:network-caching=1000
-http://181.78.106.127:5000/play/a0sa/index.m3u8
-
-
-
-
--1 tvg-chno="349" tvg-name="BabyFirst" group-title="Infantis",349 - BabyFirst (5)
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/plu-5ebac49ce4dc8b00078b23bc.m3u8
-
-
-
-
--1 tvg-chno="350" tvg-name="BabyFirst" group-title="Infantis",350 - BabyFirst (6)
-#EXTVLCOPT:network-caching=1000
-https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-
-
-
-
--1 tvg-chno="351" tvg-name="BabyTV" group-title="Infantis",351 - BabyTV (1)
-#EXTVLCOPT:network-caching=1000
-http://38.44.109.41:8003/play/a0eh
-
-
-
-
--1 tvg-chno="352" tvg-name="BabyTV" group-title="Infantis",352 - BabyTV (2)
-#EXTVLCOPT:network-caching=1000
-http://138.121.15.230:9002/BABY-TV/index.m3u8
-
-
-
-
--1 tvg-chno="353" tvg-name="BabyTV" group-title="Infantis",353 - BabyTV (3)
-#EXTVLCOPT:network-caching=1000
-http://181.78.12.119:16123/play/ch01/index.m3u8
-
-
-
-
--1 tvg-chno="354" tvg-name="BabyTV" group-title="Infantis",354 - BabyTV (4)
-#EXTVLCOPT:network-caching=1000
-https://saran-live.ercdn.net/babytv/index.m3u8
-
-
-
-
--1 tvg-chno="369" tvg-name="Cartoon Network" group-title="Infantis",369 - Cartoon Network
-#EXTVLCOPT:network-caching=1000
-http://176.65.153.40:6002/play/a013/index.m3u8
-
-
-
-
--1 tvg-chno="380" tvg-name="Disney Jr." group-title="Infantis",380 - Disney Jr.
-#EXTVLCOPT:network-caching=1000
-https://saran-live.ercdn.net/disneyjunior/index.m3u8
-
-
-
-
--1 tvg-chno="487" tvg-name="Minika Cocuk" group-title="Infantis",487 - Minika Cocuk (1)
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-
-
-
-
--1 tvg-chno="488" tvg-name="Minika Cocuk" group-title="Infantis",488 - Minika Cocuk (2)
-#EXTVLCOPT:network-caching=1000
-http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-
-
-
-
--1 tvg-chno="489" tvg-name="Minika Go" group-title="Infantis",489 - Minika Go (1)
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-
-
-
-
--1 tvg-chno="490" tvg-name="Minika Go" group-title="Infantis",490 - Minika Go (2)
-#EXTVLCOPT:network-caching=1000
-http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-
-
-
-
--1 tvg-chno="531" tvg-name="Spacetoon Turkey" group-title="Infantis",531 - Spacetoon Turkey
-#EXTVLCOPT:network-caching=1000
-https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-
-
-
-
--1 tvg-chno="554" tvg-name="TRT Cocuk" group-title="Infantis",554 - TRT Cocuk
-#EXTVLCOPT:network-caching=1000
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="555" tvg-name="TRT Diyanet Cocuk" group-title="Infantis",555 - TRT Diyanet Cocuk
-#EXTVLCOPT:network-caching=1000
-https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="556" tvg-name="TRT EBA" group-title="Infantis",556 - TRT EBA
-#EXTVLCOPT:network-caching=1000
-https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="557" tvg-name="TRT Genc" group-title="Infantis",557 - TRT Genc
-#EXTVLCOPT:network-caching=1000
-https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-
-
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="11" tvg-logo="https://logo.huhu.to/logo?c=3822901239.png" group-title="Notícias" tvg-name="11 - 24 TV",11 - 24 TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -301,8 +98,6 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="12" tvg-logo="" group-title="Notícias" tvg-name="12 - Lider Haber",12 - Lider Haber
@@ -314,8 +109,6 @@ https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8?checkedby:iptvcat.net
 http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="13" tvg-logo="https://logo.huhu.to/logo?c=1596095882.png" group-title="Notícias" tvg-name="13 - A Haber",13 - A Haber
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -323,8 +116,6 @@ http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="14" tvg-logo="https://logo.huhu.to/logo?c=3892017014.png" group-title="Notícias" tvg-name="14 - A Para",14 - A Para
@@ -336,8 +127,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8?checkedby:ipt
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="15" tvg-logo="https://logo.huhu.to/logo?c=3030241554.png" group-title="Notícias" tvg-name="15 - Bengü Türk",15 - Bengü Türk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -345,8 +134,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv.ensonhaber.com/benguturk/benguturk_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="BloombergHT.tr" tvg-chno="16" tvg-logo="https://logo.huhu.to/logo?c=223866535.png" group-title="Notícias" tvg-name="16 - Bloomberg HT",16 - Bloomberg HT
@@ -358,8 +145,6 @@ https://tv.ensonhaber.com/benguturk/benguturk_480p.m3u8
 http://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="17" tvg-logo="" group-title="Notícias" tvg-name="17 - Bloomberg HT 2",17 - Bloomberg HT 2
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -367,8 +152,6 @@ http://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8?checkedby:iptvcat.ne
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="18" tvg-logo="https://i.ibb.co/5FjLh2Z/cnbc-e.png" group-title="Notícias" tvg-name="18 - CNBC e",18 - CNBC e
@@ -380,8 +163,6 @@ https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8?checkedby:iptvcat.net
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="19" tvg-logo="https://logo.huhu.to/logo?c=413381526.png" group-title="Notícias" tvg-name="19 - CNN Türk",19 - CNN Türk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -389,8 +170,6 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8?checkedby:ipt
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://85.117.61.84/cnnturk/index.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="DHA.tr" tvg-chno="20" tvg-logo="" group-title="Notícias" tvg-name="20 - DHA",20 - DHA
@@ -402,8 +181,6 @@ http://85.117.61.84/cnnturk/index.m3u8?checkedby:iptvcat.net
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="21" tvg-logo="https://logo.huhu.to/logo?c=2999246297.png" group-title="Notícias" tvg-name="21 - Ekotürk",21 - Ekotürk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -411,8 +188,6 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://cdn.ekoturk.net/hls/master_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="22" tvg-logo="https://logo.huhu.to/logo?c=3806979011.png" group-title="Notícias" tvg-name="22 - Flash Haber TV",22 - Flash Haber TV
@@ -424,8 +199,6 @@ https://cdn.ekoturk.net/hls/master_480p.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="HaberGlobal.tr" tvg-chno="23" tvg-logo="https://logo.huhu.to/logo?c=652210082.png" group-title="Notícias" tvg-name="23 - Haber Global",23 - Haber Global
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -433,8 +206,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c05
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv.ensonhaber.com/tv/tr/haberglobal/index.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="Haber61TV.tr" tvg-chno="24" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="Notícias" tvg-name="24 - Haber61 TV",24 - Haber61 TV
@@ -446,8 +217,6 @@ https://tv.ensonhaber.com/tv/tr/haberglobal/index.m3u8
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="25" tvg-logo="https://logo.huhu.to/logo?c=2402772380.png" group-title="Notícias" tvg-name="25 - Habertürk",25 - Habertürk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -455,8 +224,6 @@ https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="26" tvg-logo="https://i.ibb.co/DYhmg6k/halk-tv.png" group-title="Notícias" tvg-name="26 - Halk TV",26 - Halk TV
@@ -468,8 +235,6 @@ https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8
 https://halktv-live.ercdn.net/halktv/halktv.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="27" tvg-logo="https://logo.huhu.to/logo?c=1743510188.png" group-title="Notícias" tvg-name="27 - İlke TV",27 - İlke TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -477,8 +242,6 @@ https://halktv-live.ercdn.net/halktv/halktv.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://stream.ilketv.com.tr/hls/ilkecanli_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="28" tvg-logo="https://i.ibb.co/gRR1zpm/ntv.png" group-title="Notícias" tvg-name="28 - NTV",28 - NTV
@@ -490,8 +253,6 @@ https://stream.ilketv.com.tr/hls/ilkecanli_480p.m3u8
 https://dogus-live.daioncdn.net/ntv/playlist.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="29" tvg-logo="https://logo.huhu.to/logo?c=1357624643.png" group-title="Notícias" tvg-name="29 - TELE1",29 - TELE1
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -499,8 +260,6 @@ https://dogus-live.daioncdn.net/ntv/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tele1-live.ercdn.net/tele1/tele1_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TGRTHaber.tr" tvg-chno="30" tvg-logo="https://logo.huhu.to/logo?c=1718429323.png" group-title="Notícias" tvg-name="30 - TGRT Haber",30 - TGRT Haber
@@ -512,8 +271,6 @@ https://tele1-live.ercdn.net/tele1/tele1_480p.m3u8
 https://canli.tgrthaber.com/tgrt_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="31" tvg-logo="https://logo.huhu.to/logo?c=2003703357.png" group-title="Notícias" tvg-name="31 - TRT Haber",31 - TRT Haber
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -521,8 +278,6 @@ https://canli.tgrthaber.com/tgrt_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trthaber.medya.trt.com.tr/master_480.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TRTWorld.tr" tvg-chno="32" tvg-logo="https://logo.huhu.to/logo?c=3203147403.png" group-title="Notícias" tvg-name="32 - TRT World",32 - TRT World
@@ -534,8 +289,6 @@ https://tv-trthaber.medya.trt.com.tr/master_480.m3u8
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="33" tvg-logo="https://i.ibb.co/ySv65wg/turk-haber.png" group-title="Notícias" tvg-name="33 - TürkHaber",33 - TürkHaber
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -543,8 +296,6 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/turkhaber/bant1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="34" tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Notícias" tvg-name="34 - TV100",34 - TV100
@@ -556,8 +307,6 @@ https://edge1.socialsmart.tv/turkhaber/bant1/playlist_480p.m3u8
 https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="35" tvg-logo="" group-title="Notícias" tvg-name="35 - TV5",35 - TV5
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -565,8 +314,6 @@ https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://ip252.ozelip.com:1936/protv5/protv5/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="36" tvg-logo="https://i.ibb.co/1RWhvy4/tvnet.png" group-title="Notícias" tvg-name="36 - TVNET",36 - TVNET
@@ -578,8 +325,6 @@ https://ip252.ozelip.com:1936/protv5/protv5/playlist_480p.m3u8
 https://tv.ensonhaber.com/tv/tr/tvnet/index.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="37" tvg-logo="https://logo.huhu.to/logo?c=3053206623.png" group-title="Notícias" tvg-name="37 - Ülke TV",37 - Ülke TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -587,8 +332,6 @@ https://tv.ensonhaber.com/tv/tr/tvnet/index.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="38" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="Notícias" tvg-name="38 - Sözcü TV",38 - Sözcü TV
@@ -600,8 +343,6 @@ https://livetv.radyotvonline.net/kanal7live/ulketv/playlist_480p.m3u8
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="39" tvg-logo="https://logo.huhu.to/logo?c=414950309.png" group-title="Notícias" tvg-name="39 - Ekol TV",39 - Ekol TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -609,8 +350,6 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/s
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="40" tvg-logo="" group-title="Notícias" tvg-name="40 - GZT",40 - GZT
@@ -622,8 +361,6 @@ https://ekoltv-live.ercdn.net/ekoltv/ekoltv_480p.m3u8
 https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="41" tvg-logo="https://tytturk.com/upload/tyt-logo.png" group-title="Notícias" tvg-name="41 - TYT TÜRK",41 - TYT TÜRK
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -631,8 +368,6 @@ https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tytturk-live.ercdn.net/tytturk/tytturk_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="LifeTV.tr" tvg-chno="42" tvg-logo="https://logo.huhu.to/logo?c=3572490349.png" group-title="Notícias" tvg-name="42 - Life TV",42 - Life TV
@@ -644,8 +379,6 @@ https://tytturk-live.ercdn.net/tytturk/tytturk_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="43" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" group-title="Notícias" tvg-name="43 - KRT",43 - KRT
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -653,323 +386,6 @@ https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8?checke
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd_480p.m3u8
-
-
-
-
--1 tvg-chno="227" tvg-name="24 TV" group-title="Notícias",227 - 24 TV
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
-
-
-
-
--1 tvg-chno="228" tvg-name="A Haber" group-title="Notícias",228 - A Haber
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
-
-
-
-
--1 tvg-chno="238" tvg-name="Bloomberg HT" group-title="Notícias",238 - Bloomberg HT
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8
-
-
-
-
--1 tvg-chno="240" tvg-name="CNBC-e" group-title="Notícias",240 - CNBC-e
-#EXTVLCOPT:network-caching=1000
-https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-
-
-
-
--1 tvg-chno="241" tvg-name="CNN Türk" group-title="Notícias",241 - CNN Türk
-#EXTVLCOPT:network-caching=1000
-http://85.117.61.84/cnnturk/index.m3u8
-
-
-
-
--1 tvg-chno="253" tvg-name="Ekotürk" group-title="Notícias",253 - Ekotürk
-#EXTVLCOPT:network-caching=1000
-https://cdn.ekoturk.net/hls/master.m3u8
-
-
-
-
--1 tvg-chno="256" tvg-name="Flash Haber TV" group-title="Notícias",256 - Flash Haber TV
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="258" tvg-name="GZT" group-title="Notícias",258 - GZT
-#EXTVLCOPT:network-caching=1000
-https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
-
-
-
-
--1 tvg-chno="260" tvg-name="Haber61 TV" group-title="Notícias",260 - Haber61 TV
-#EXTVLCOPT:network-caching=1000
-https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
-
-
-
-
--1 tvg-chno="261" tvg-name="Halk TV" group-title="Notícias",261 - Halk TV
-#EXTVLCOPT:network-caching=1000
-https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-
-
-
-
--1 tvg-chno="277" tvg-name="KRT" group-title="Notícias",277 - KRT
-#EXTVLCOPT:network-caching=1000
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
-
-
-
-
--1 tvg-chno="288" tvg-name="NTV" group-title="Notícias",288 - NTV
-#EXTVLCOPT:network-caching=1000
-https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-
-
-
-
--1 tvg-chno="302" tvg-name="Sözcü TV" group-title="Notícias",302 - Sözcü TV
-#EXTVLCOPT:network-caching=1000
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
-
-
-
-
--1 tvg-chno="306" tvg-name="TGRT Haber" group-title="Notícias",306 - TGRT Haber
-#EXTVLCOPT:network-caching=1000
-https://canli.tgrthaber.com/tgrt.m3u8
-
-
-
-
--1 tvg-chno="325" tvg-name="24 TV" group-title="Notícias",325 - 24 TV (1)
-#EXTVLCOPT:network-caching=1000
-https://tv.ensonhaber.com/tv24/tv24.m3u8
-
-
-
-
--1 tvg-chno="326" tvg-name="24 TV" group-title="Notícias",326 - 24 TV (2)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
-
-
-
-
--1 tvg-chno="327" tvg-name="A Haber" group-title="Notícias",327 - A Haber
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
-
-
-
-
--1 tvg-chno="357" tvg-name="Benguturk TV" group-title="Notícias",357 - Benguturk TV (1)
-#EXTVLCOPT:network-caching=1000
-http://185.234.111.229:8000/play/a05u
-
-
-
-
--1 tvg-chno="358" tvg-name="Benguturk TV" group-title="Notícias",358 - Benguturk TV (2)
-#EXTVLCOPT:network-caching=1000
-https://tv.ensonhaber.com/benguturk/benguturk.m3u8
-
-
-
-
--1 tvg-chno="362" tvg-name="Bloomberg HT" group-title="Notícias",362 - Bloomberg HT (1)
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8
-
-
-
-
--1 tvg-chno="363" tvg-name="Bloomberg HT" group-title="Notícias",363 - Bloomberg HT (2)
-#EXTVLCOPT:network-caching=1000
-http://193.123.61.120:3000/kanal/bloomberght
-
-
-
-
--1 tvg-chno="364" tvg-name="Bloomberg HT" group-title="Notícias",364 - Bloomberg HT (3)
-#EXTVLCOPT:network-caching=1000
-https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
-
-
-
-
--1 tvg-chno="365" tvg-name="Bloomberg HT" group-title="Notícias",365 - Bloomberg HT (4)
-#EXTVLCOPT:network-caching=1000
-https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8
-
-
-
-
--1 tvg-chno="375" tvg-name="CNBC-e" group-title="Notícias",375 - CNBC-e
-#EXTVLCOPT:network-caching=1000
-https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-
-
-
-
--1 tvg-chno="376" tvg-name="CNN Turk" group-title="Notícias",376 - CNN Turk
-#EXTVLCOPT:network-caching=1000
-http://85.117.61.84/cnnturk/index.m3u8
-
-
-
-
--1 tvg-chno="378" tvg-name="DHA" group-title="Notícias",378 - DHA
-#EXTVLCOPT:network-caching=1000
-https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
-
-
-
-
--1 tvg-chno="386" tvg-name="Ekoturk" group-title="Notícias",386 - Ekoturk
-#EXTVLCOPT:network-caching=1000
-https://cdn.ekoturk.net/hls/master.m3u8
-
-
-
-
--1 tvg-chno="419" tvg-name="Flash Haber TV" group-title="Notícias",419 - Flash Haber TV
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="424" tvg-name="GZT" group-title="Notícias",424 - GZT
-#EXTVLCOPT:network-caching=1000
-https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
-
-
-
-
--1 tvg-chno="425" tvg-name="Haber Global" group-title="Notícias",425 - Haber Global
-#EXTVLCOPT:network-caching=1000
-https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-
-
-
-
--1 tvg-chno="426" tvg-name="Haber61 TV" group-title="Notícias",426 - Haber61 TV (1)
-#EXTVLCOPT:network-caching=1000
-https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
-
-
-
-
--1 tvg-chno="427" tvg-name="Haber61 TV" group-title="Notícias",427 - Haber61 TV (2)
-#EXTVLCOPT:network-caching=1000
-https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="428" tvg-name="Haberturk TV" group-title="Notícias",428 - Haberturk TV
-#EXTVLCOPT:network-caching=1000
-https://tv.ensonhaber.com/haberturk/haberturk.m3u8
-
-
-
-
--1 tvg-chno="429" tvg-name="Halk TV" group-title="Notícias",429 - Halk TV
-#EXTVLCOPT:network-caching=1000
-https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-
-
-
-
--1 tvg-chno="434" tvg-name="Ilke TV" group-title="Notícias",434 - Ilke TV
-#EXTVLCOPT:network-caching=1000
-https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-
-
-
-
--1 tvg-chno="465" tvg-name="KRT" group-title="Notícias",465 - KRT
-#EXTVLCOPT:network-caching=1000
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
-
-
-
-
--1 tvg-chno="497" tvg-name="NTV" group-title="Notícias",497 - NTV
-#EXTVLCOPT:network-caching=1000
-https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-
-
-
-
--1 tvg-chno="530" tvg-name="Sozcu TV" group-title="Notícias",530 - Sozcu TV
-#EXTVLCOPT:network-caching=1000
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
-
-
-
-
--1 tvg-chno="538" tvg-name="Tele 1" group-title="Notícias",538 - Tele 1
-#EXTVLCOPT:network-caching=1000
-https://tele1-live.ercdn.net/tele1/tele1.m3u8
-
-
-
-
--1 tvg-chno="541" tvg-name="TGRT Haber" group-title="Notícias",541 - TGRT Haber (1)
-#EXTVLCOPT:network-caching=1000
-https://canli.tgrthaber.com/tgrt.m3u8
-
-
-
-
--1 tvg-chno="542" tvg-name="TGRT Haber" group-title="Notícias",542 - TGRT Haber (2)
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="558" tvg-name="TRT Haber" group-title="Notícias",558 - TRT Haber
-#EXTVLCOPT:network-caching=1000
-https://tv-trthaber.medya.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="564" tvg-name="TurkHaber TV" group-title="Notícias",564 - TurkHaber TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="576" tvg-name="TVNET" group-title="Notícias",576 - TVNET
-#EXTVLCOPT:network-caching=1000
-https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
-
-
-
-
--1 tvg-chno="577" tvg-name="Ulke TV" group-title="Notícias",577 - Ulke TV
-#EXTVLCOPT:network-caching=1000
-http://217.174.229.138:8000/play/a0el
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="360TV.tr" tvg-chno="44" tvg-logo="https://i.ibb.co/RCYWMyN/360.png" group-title="Entretenimento" tvg-name="44 - 360 TV",44 - 360 TV
@@ -981,8 +397,6 @@ http://217.174.229.138:8000/play/a0el
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="45" tvg-logo="" group-title="Entretenimento" tvg-name="45 - 4U TV",45 - 4U TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -990,8 +404,6 @@ https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://hls.4utv.live/hls/stream_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="46" tvg-logo="https://i.ibb.co/Y2fyvM7/a2.png" group-title="Entretenimento" tvg-name="46 - A2",46 - A2
@@ -1003,8 +415,6 @@ https://hls.4utv.live/hls/stream_480p.m3u8
 https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="47" tvg-logo="https://i.ibb.co/DwFJ0vn/atv.png" group-title="Entretenimento" tvg-name="47 - ATV",47 - ATV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1012,8 +422,6 @@ https://trkvz-live.daioncdn.net/a2tv/a2tv.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://trkvz-live.daioncdn.net/atv/atv.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="BeyazTV.tr" tvg-chno="48" tvg-logo="https://i.ibb.co/1mftzTP/beyaz-tv.png" group-title="Entretenimento" tvg-name="48 - Beyaz TV",48 - Beyaz TV
@@ -1025,8 +433,6 @@ https://trkvz-live.daioncdn.net/atv/atv.m3u8
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="49" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Entretenimento" tvg-name="49 - Bi Kanal",49 - Bi Kanal
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1034,8 +440,6 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://bikanal-live.ercdn.net/bikanal/bikanal_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="50" tvg-logo="https://i.ibb.co/dDdPMWq/birtv.png" group-title="Entretenimento" tvg-name="50 - Bir TV",50 - Bir TV
@@ -1047,8 +451,6 @@ https://bikanal-live.ercdn.net/bikanal/bikanal_480p.m3u8
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="51" tvg-logo="https://logo.huhu.to/logo?c=1290434890.png" group-title="Entretenimento" tvg-name="51 - EURO D",51 - EURO D
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1056,8 +458,6 @@ https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8?checkedby:iptvcat.net
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="Kanal7Avrupa.tr" tvg-chno="52" tvg-logo="https://logo.huhu.to/logo?c=916532487.png" group-title="Entretenimento" tvg-name="52 - Kanal 7 Avrupa",52 - Kanal 7 Avrupa
@@ -1069,8 +469,6 @@ https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="53" tvg-logo="https://logo.huhu.to/logo?c=387232860.png" group-title="Entretenimento" tvg-name="53 - Kanal D",53 - Kanal D
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1078,8 +476,6 @@ https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="54" tvg-logo="" group-title="Entretenimento" tvg-name="54 - Kanal D Drama",54 - Kanal D Drama
@@ -1091,8 +487,6 @@ https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
 https://amg01602-themahqfrance-vivekanald-samsungspain-uu2zn.amagi.tv/ts-eu-w1-n2/playlist/amg01602-themahqfrance-vivekanald-samsungspain/cb543d19796c64869fd43b60cef341a8f93d1fde1d6988693eb5518975d30b0a8cb9f2c0bb4ebe7508cc4bd97c0b6c075c7a991088781c95d828f9576079112698cdb319b8a33131247d871b0a82502c279c1c23a667027cdaec6879ef5f904c75df6c940c2c54a8a81bf23607efb010bb7d3ab375ea40a7fb08107600259589b7aeb689c5c0ea1cbb8d690dd77005b29d22989645f8eaf561a53ed93ca848c1c3ef8ecd10a0b6bb53f365b366e939f79032371fb4d7475349d6f1fad9af1258bd2b8d63/12/848x480_1686360/index.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="55" tvg-logo="https://i.ibb.co/QvTPfhs/now.png" group-title="Entretenimento" tvg-name="55 - NOW",55 - NOW
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1100,8 +494,6 @@ https://amg01602-themahqfrance-vivekanald-samsungspain-uu2zn.amagi.tv/ts-eu-w1-n
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="ShowTV.tr" tvg-chno="56" tvg-logo="https://i.ibb.co/Rv0rWhZ/show.png" group-title="Entretenimento" tvg-name="56 - Show TV",56 - Show TV
@@ -1113,8 +505,6 @@ https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8
 https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="StarTV.tr" tvg-chno="57" tvg-logo="https://i.ibb.co/DYyDzGV/star22tv.png" group-title="Entretenimento" tvg-name="57 - Star TV",57 - Star TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1122,8 +512,6 @@ https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-3
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="58" tvg-logo="https://logo.huhu.to/logo?c=4197507696.png" group-title="Entretenimento" tvg-name="58 - teve2",58 - teve2
@@ -1135,8 +523,6 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-2
 https://demiroren-live.daioncdn.net/teve2/teve2.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TRT1.tr" tvg-chno="59" tvg-logo="https://i.ibb.co/sgsTmb7/trt1.png" group-title="Entretenimento" tvg-name="59 - TRT 1",59 - TRT 1
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1144,8 +530,6 @@ https://demiroren-live.daioncdn.net/teve2/teve2.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trt1.medya.trt.com.tr/master_480.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="60" tvg-logo="https://logo.huhu.to/logo?c=4292306921.png" group-title="Entretenimento" tvg-name="60 - TV8",60 - TV8
@@ -1157,8 +541,6 @@ https://tv-trt1.medya.trt.com.tr/master_480.m3u8
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TV4.tr" tvg-chno="61" tvg-logo="https://logo.huhu.to/logo?c=975669992.png" group-title="Entretenimento" tvg-name="61 - TV4",61 - TV4
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1166,8 +548,6 @@ https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://turkmedya-live.ercdn.net/tv4/tv4_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="62" tvg-logo="https://i.imgur.com/fCHQYWS.png" group-title="Entretenimento" tvg-name="62 - TRT Genç",62 - TRT Genç
@@ -1179,8 +559,6 @@ https://turkmedya-live.ercdn.net/tv4/tv4_480p.m3u8
 https://tv-trtgenc.medya.trt.com.tr/master_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="63" tvg-logo="" group-title="Entretenimento" tvg-name="65 - Tabii",63 - Tabii
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1188,8 +566,6 @@ https://tv-trtgenc.medya.trt.com.tr/master_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_480p.m3u8?sid=yoAHas4-h0yTN6NtBHZwpw&bvr_flags=10&bvr_ch=tabiitv&bvr_bw=1000000
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="64" tvg-logo="https://i.imgur.com/UBoBYUI.png" group-title="Entretenimento" tvg-name="66 - BBC First Türkiye",64 - BBC First Türkiye
@@ -1201,8 +577,6 @@ https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_480p.m3u8?sid=yoAHas4-h0yTN6NtBHZwp
 http://88.212.7.14/live/bbc_first/index_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="65" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/d/d5/Dizi_TV_logosu.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Entretenimento" tvg-name="68 - Dizi TV",65 - Dizi TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1210,8 +584,6 @@ http://88.212.7.14/live/bbc_first/index_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="66" tvg-logo="https://i.ibb.co/Z1vHy41/tlc.png" group-title="Entretenimento" tvg-name="69 - TLC",66 - TLC
@@ -1223,8 +595,6 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0_480p
 https://dogus-live.daioncdn.net/tlc/playlist.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="67" tvg-logo="https://i.imgur.com/CRBfZi4.png" group-title="Entretenimento" tvg-name="71 - TRT EBA Ortaokul",67 - TRT EBA Ortaokul
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1232,8 +602,6 @@ https://dogus-live.daioncdn.net/tlc/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-e-okul01.medya.trt.com.tr/master_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="68" tvg-logo="https://i.imgur.com/1uoP10V.png" group-title="Entretenimento" tvg-name="72 - Finest TV",68 - Finest TV
@@ -1245,8 +613,6 @@ https://tv-e-okul01.medya.trt.com.tr/master_480p.m3u8
 https://media.finest.tv/hls/live_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="CiftciTV.tr" tvg-chno="69" tvg-logo="https://logo.huhu.to/logo?c=3124431103.png" group-title="Entretenimento" tvg-name="109 - Çiftçi TV",69 - Çiftçi TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1254,8 +620,6 @@ https://media.finest.tv/hls/live_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="70" tvg-logo="" group-title="Entretenimento" tvg-name="110 - Fashion One",70 - Fashion One
@@ -1267,8 +631,6 @@ https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist_480p.m3
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="71" tvg-logo="" group-title="Entretenimento" tvg-name="111 - MOR TV",71 - MOR TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1276,8 +638,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2e
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.euromediacenter.com/tvmor/index_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="72" tvg-logo="https://i.imgur.com/ZbUSlOC.png" group-title="Entretenimento" tvg-name="112 - Fortuna TV",72 - Fortuna TV
@@ -1289,8 +649,6 @@ https://live.euromediacenter.com/tvmor/index_480p.m3u8
 https://edge1.socialsmart.tv/ftvturk/bant1/playlist_480p.m3u8#all
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="NaturalTV.tr" tvg-chno="73" tvg-logo="" group-title="Entretenimento" tvg-name="204 - Natural TV",73 - Natural TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1298,8 +656,6 @@ https://edge1.socialsmart.tv/ftvturk/bant1/playlist_480p.m3u8#all
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/naturaltv/bant1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="74" tvg-logo="https://logo.huhu.to/logo?c=1770699644.png" group-title="Entretenimento" tvg-name="206 - TBMM TV",74 - TBMM TV
@@ -1311,241 +667,10 @@ https://edge1.socialsmart.tv/naturaltv/bant1/playlist_480p.m3u8
 https://meclistv-live.ercdn.net/meclistv/meclistv_480p.m3u8
 
 
-
-
 #EXTINF:-1 tvg-country="TR" tvg-language="Turkish" tvg-id="ShowMax.tr@HD" tvg-chno="75" tvg-logo="https://i.imgur.com/456FWA7.png" tvg-name="216 - Show Max" group-title="Entretenimento",75 - Show Max
 #EXTVLCOPT:network-caching=1000
 #EXTVLCOPT:adaptive-maxheight=480
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
-
-
-
-
-0 tvg-chno="218" tvg-country="TR" tvg-logo="" group-title="Entretenimento",218 - A2TV (1080p)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8?checkedby:iptvcat.net
-
-
-
-
-0 tvg-chno="220" tvg-country="TR" tvg-logo="" group-title="Entretenimento",220 - ATV (1080p)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8?checkedby:iptvcat.net
-
-
-
-
-0 tvg-chno="221" tvg-country="TR" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="Entretenimento",221 - ATV (360p)
-http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8?checkedby:iptvcat.net
-
-
-
-
-0 tvg-chno="222" tvg-country="TR" tvg-logo="" group-title="Entretenimento",222 - ATV (720p)
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8?checkedby:iptvcat.net
-
-
-
-
--1 tvg-chno="226" tvg-name="Teve2" group-title="Entretenimento",226 - Teve2
-#EXTVLCOPT:network-caching=1000
-https://teve2.daioncdn.net/teve2/teve2.m3u8?app=web
-
-
-
-
--1 tvg-chno="230" tvg-name="A2TV" group-title="Entretenimento",230 - A2TV
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-
-
-
-
--1 tvg-chno="231" tvg-name="ATV" group-title="Entretenimento",231 - ATV
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
-
-
-
-
--1 tvg-chno="237" tvg-name="Bir TV" group-title="Entretenimento",237 - Bir TV
-#EXTVLCOPT:network-caching=1000
-https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="257" tvg-name="Fortuna TV" group-title="Entretenimento",257 - Fortuna TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="265" tvg-name="Kanal 7" group-title="Entretenimento",265 - Kanal 7
-#EXTVLCOPT:network-caching=1000
-https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
-
-
-
-
--1 tvg-chno="266" tvg-name="Kanal 7 Avrupa" group-title="Entretenimento",266 - Kanal 7 Avrupa
-#EXTVLCOPT:network-caching=1000
-https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-
-
-
-
--1 tvg-chno="272" tvg-name="Kanal D" group-title="Entretenimento",272 - Kanal D
-#EXTVLCOPT:network-caching=1000
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-
-
-
-
--1 tvg-chno="287" tvg-name="NOW" group-title="Entretenimento",287 - NOW
-#EXTVLCOPT:network-caching=1000
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-
-
-
-
--1 tvg-chno="310" tvg-name="TV4" group-title="Entretenimento",310 - TV4
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
-
-
-
-
--1 tvg-chno="329" tvg-name="A2TV" group-title="Entretenimento",329 - A2TV
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-
-
-
-
--1 tvg-chno="339" tvg-name="ATV" group-title="Entretenimento",339 - ATV (1)
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
-
-
-
-
--1 tvg-chno="340" tvg-name="ATV" group-title="Entretenimento",340 - ATV (2)
-#EXTVLCOPT:network-caching=1000
-http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
-
-
-
-
--1 tvg-chno="343" tvg-name="ATV Avrupa" group-title="Entretenimento",343 - ATV Avrupa
-#EXTVLCOPT:network-caching=1000
-https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8
-
-
-
-
--1 tvg-chno="359" tvg-name="Beyaz TV" group-title="Entretenimento",359 - Beyaz TV
-#EXTVLCOPT:network-caching=1000
-https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8
-
-
-
-
--1 tvg-chno="360" tvg-name="Bi Kanal" group-title="Entretenimento",360 - Bi Kanal
-#EXTVLCOPT:network-caching=1000
-https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
-
-
-
-
--1 tvg-chno="361" tvg-name="Bir TV" group-title="Entretenimento",361 - Bir TV
-#EXTVLCOPT:network-caching=1000
-https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="418" tvg-name="Finest TV" group-title="Entretenimento",418 - Finest TV
-#EXTVLCOPT:network-caching=1000
-https://media.finest.tv/hls/live.m3u8
-
-
-
-
--1 tvg-chno="420" tvg-name="Fortuna TV" group-title="Entretenimento",420 - Fortuna TV (1)
-#EXTVLCOPT:network-caching=1000
-https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="421" tvg-name="Fortuna TV" group-title="Entretenimento",421 - Fortuna TV (2)
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="449" tvg-name="Kanal 7" group-title="Entretenimento",449 - Kanal 7 (1)
-#EXTVLCOPT:network-caching=1000
-https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
-
-
-
-
--1 tvg-chno="450" tvg-name="Kanal 7" group-title="Entretenimento",450 - Kanal 7 (2)
-#EXTVLCOPT:network-caching=1000
-https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
-
-
-
-
--1 tvg-chno="451" tvg-name="Kanal 7 Avrupa" group-title="Entretenimento",451 - Kanal 7 Avrupa
-#EXTVLCOPT:network-caching=1000
-https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-
-
-
-
--1 tvg-chno="452" tvg-name="Kanal D" group-title="Entretenimento",452 - Kanal D
-#EXTVLCOPT:network-caching=1000
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-
-
-
-
--1 tvg-chno="496" tvg-name="NOW" group-title="Entretenimento",496 - NOW
-#EXTVLCOPT:network-caching=1000
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-
-
-
-
--1 tvg-chno="529" tvg-name="Show Turk" group-title="Entretenimento",529 - Show Turk
-#EXTVLCOPT:network-caching=1000
-https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8
-
-
-
-
--1 tvg-chno="547" tvg-name="TRT 1" group-title="Entretenimento",547 - TRT 1
-#EXTVLCOPT:network-caching=1000
-https://tv-trt1.medya.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="548" tvg-name="TRT 2" group-title="Entretenimento",548 - TRT 2
-#EXTVLCOPT:network-caching=1000
-https://tv-trt2.medya.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="575" tvg-name="TV8" group-title="Entretenimento",575 - TV8 (1)
-#EXTVLCOPT:network-caching=1000
-https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="76" tvg-logo="https://cine1.com.tr/img/cine1loogo.png" group-title="Filmes" tvg-name="63 - CİNE1",76 - CİNE1
@@ -1557,8 +682,6 @@ https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&c
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="77" tvg-logo="" group-title="Filmes" tvg-name="64 - Grand Cinema",77 - Grand Cinema
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1566,8 +689,6 @@ https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_480p.
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://gcinemahls.wns.live/hls/stream_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="78" tvg-logo="" group-title="Filmes" tvg-name="67 - Arzu Film",78 - Arzu Film
@@ -1579,57 +700,6 @@ https://gcinemahls.wns.live/hls/stream_480p.m3u8
 https://raw.githubusercontent.com/Tahir2020/TR_Avrupa/refs/heads/main/playlist/Arzu_Film.m3u
 
 
-
-
--1 tvg-chno="374" tvg-name="Cine 1" group-title="Filmes",374 - Cine 1
-#EXTVLCOPT:network-caching=1000
-https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-
-
-
-
--1 tvg-chno="422" tvg-name="FX" group-title="Filmes",422 - FX
-#EXTVLCOPT:network-caching=1000
-https://saran-live.ercdn.net/fx/index.m3u8
-
-
-
-
--1 tvg-chno="453" tvg-name="Kanal D Drama" group-title="Filmes",453 - Kanal D Drama (1)
-#EXTVLCOPT:network-caching=1000
-http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
-
-
-
-
--1 tvg-chno="454" tvg-name="Kanal D Drama" group-title="Filmes",454 - Kanal D Drama (2)
-#EXTVLCOPT:network-caching=1000
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD.stream/playlist.m3u8
-
-
-
-
--1 tvg-chno="455" tvg-name="Kanal D Drama" group-title="Filmes",455 - Kanal D Drama (3)
-#EXTVLCOPT:network-caching=1000
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD_principal_SRT/playlist.m3u8
-
-
-
-
--1 tvg-chno="456" tvg-name="Kanal D Drama" group-title="Filmes",456 - Kanal D Drama (4)
-#EXTVLCOPT:network-caching=1000
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
-
-
-
-
--1 tvg-chno="491" tvg-name="MovieSmart Turk" group-title="Filmes",491 - MovieSmart Turk
-#EXTVLCOPT:network-caching=1000
-http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174
-
-
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="79" tvg-logo="https://logo.huhu.to/logo?c=2593800839.png" group-title="Documentários" tvg-name="70 - Love Nature",79 - Love Nature
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1637,148 +707,6 @@ http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://mumbai-edge.smartplaytv.in/LoveNature/index_480p.m3u8
-
-
-
-
--1 tvg-chno="372" tvg-name="Chasse & Peche" group-title="Documentários",372 - Chasse & Peche
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="379" tvg-name="Discovery Science Europe" group-title="Documentários",379 - Discovery Science Europe
-#EXTVLCOPT:network-caching=1000
-http://37.49.224.5/stream/9/index.m3u8
-
-
-
-
--1 tvg-chno="472" tvg-name="Love Nature" group-title="Documentários",472 - Love Nature (1)
-#EXTVLCOPT:network-caching=1000
-https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
-
-
-
-
--1 tvg-chno="473" tvg-name="Love Nature" group-title="Documentários",473 - Love Nature (2)
-#EXTVLCOPT:network-caching=1000
-http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
-
-
-
-
--1 tvg-chno="474" tvg-name="Love Nature" group-title="Documentários",474 - Love Nature (3)
-#EXTVLCOPT:network-caching=1000
-http://88.212.15.50/live/test_lovenature/playlist.m3u8
-
-
-
-
--1 tvg-chno="475" tvg-name="Love Nature" group-title="Documentários",475 - Love Nature (4)
-#EXTVLCOPT:network-caching=1000
-https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
-
-
-
-
--1 tvg-chno="476" tvg-name="Love Nature" group-title="Documentários",476 - Love Nature (5)
-#EXTVLCOPT:network-caching=1000
-https://bamus-klowdtv.amagi.tv/playlist.m3u8
-
-
-
-
--1 tvg-chno="477" tvg-name="Love Nature" group-title="Documentários",477 - Love Nature (6)
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
-
-
-
-
--1 tvg-chno="478" tvg-name="Love Nature" group-title="Documentários",478 - Love Nature (7)
-#EXTVLCOPT:network-caching=1000
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
-
-
-
-
--1 tvg-chno="479" tvg-name="Love Nature" group-title="Documentários",479 - Love Nature (8)
-#EXTVLCOPT:network-caching=1000
-https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
-
-
-
-
--1 tvg-chno="480" tvg-name="Love Nature" group-title="Documentários",480 - Love Nature (9)
-#EXTVLCOPT:network-caching=1000
-https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
-
-
-
-
--1 tvg-chno="493" tvg-name="MyZen TV" group-title="Documentários",493 - MyZen TV (1)
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="494" tvg-name="MyZen TV" group-title="Documentários",494 - MyZen TV (2)
-#EXTVLCOPT:network-caching=1000
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-samsungen-samsungit/playlist.m3u8
-
-
-
-
--1 tvg-chno="495" tvg-name="National Geographic Wild" group-title="Documentários",495 - National Geographic Wild
-#EXTVLCOPT:network-caching=1000
-https://saran-live.ercdn.net/natgeowild/index.m3u8
-
-
-
-
--1 tvg-chno="526" tvg-name="Science & Vie TV" group-title="Documentários",526 - Science & Vie TV
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="532" tvg-name="Stingray Naturescape" group-title="Documentários",532 - Stingray Naturescape (1)
-#EXTVLCOPT:network-caching=1000
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883056
-
-
-
-
--1 tvg-chno="533" tvg-name="Stingray Naturescape" group-title="Documentários",533 - Stingray Naturescape (2)
-#EXTVLCOPT:network-caching=1000
-https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-
-
-
-
--1 tvg-chno="534" tvg-name="Stingray Naturescape" group-title="Documentários",534 - Stingray Naturescape (3)
-#EXTVLCOPT:network-caching=1000
-https://jmp2.uk/plu-5812bd9f249444e05d09cc4e.m3u8
-
-
-
-
--1 tvg-chno="540" tvg-name="TGRT Belgesel" group-title="Documentários",540 - TGRT Belgesel
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="553" tvg-name="TRT Belgesel" group-title="Documentários",553 - TRT Belgesel
-#EXTVLCOPT:network-caching=1000
-https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="80" tvg-logo="" group-title="Música" tvg-name="73 - 1Mus",80 - 1Mus
@@ -1790,8 +718,6 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 http://hz1.teleport.cc/HLS/HD_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="81" tvg-logo="" group-title="Música" tvg-name="74 - 30A Music",81 - 30A Music
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1799,8 +725,6 @@ http://hz1.teleport.cc/HLS/HD_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://30a-tv.com/music_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="82" tvg-logo="https://logo.huhu.to/logo?c=678794615.png" group-title="Música" tvg-name="75 - Dream Türk",82 - Dream Türk
@@ -1812,8 +736,6 @@ https://30a-tv.com/music_480p.m3u8
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="83" tvg-logo="" group-title="Música" tvg-name="76 - TMB TV",83 - TMB TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1821,8 +743,6 @@ https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://str.yodacdn.net/tmb_tr_app/tracks-v1a1/mono_480p.m3u8?token=tmb_app_token_13579
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="84" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="Música" tvg-name="77 - Med Müzik",84 - Med Müzik
@@ -1834,8 +754,6 @@ https://str.yodacdn.net/tmb_tr_app/tracks-v1a1/mono_480p.m3u8?token=tmb_app_toke
 http://54.36.110.140/live3/live3_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="85" tvg-logo="" group-title="Música" tvg-name="78 - Play TV",85 - Play TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1843,8 +761,6 @@ http://54.36.110.140/live3/live3_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/chunklist_w538521591_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="86" tvg-logo="https://i.ibb.co/5cJ0KtQ/nr1-ask.png" group-title="Música" tvg-name="79 - NR1 Aşk",86 - NR1 Aşk
@@ -1856,8 +772,6 @@ http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/chunklist_w538521591_480p.m
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="87" tvg-logo="https://i.ibb.co/2yCF7ms/nr1-damar.png" group-title="Música" tvg-name="80 - NR1 Damar",87 - NR1 Damar
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1865,8 +779,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="88" tvg-logo="https://i.ibb.co/kXFSFTN/nr1-dance.png" group-title="Música" tvg-name="81 - NR1 Dance",88 - NR1 Dance
@@ -1878,8 +790,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="89" tvg-logo="https://i.imgur.com/02cDIBi.png" group-title="Música" tvg-name="82 - Number 1 TV",89 - Number 1 TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1887,8 +797,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="90" tvg-logo="" group-title="Música" tvg-name="83 - Power Dance TV",90 - Power Dance TV
@@ -1900,8 +808,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="91" tvg-logo="" group-title="Música" tvg-name="84 - Power Love TV",91 - Power Love TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1909,8 +815,6 @@ https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8?checkedby:iptvcat.
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://listen.powerapp.com.tr/plove/love.smil/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="92" tvg-logo="https://i.ibb.co/F5K5xs9/powerturk-taptaze.png" group-title="Música" tvg-name="85 - PowerTürk Taptaze",92 - PowerTürk Taptaze
@@ -1922,8 +826,6 @@ https://listen.powerapp.com.tr/plove/love.smil/playlist_480p.m3u8
 http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="93" tvg-logo="https://logo.huhu.to/logo?c=2332789634.png" group-title="Música" tvg-name="86 - TRT Müzik",93 - TRT Müzik
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1931,8 +833,6 @@ http://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="94" tvg-logo="" group-title="Música" tvg-name="87 - Kral Pop",94 - Kral Pop
@@ -1944,8 +844,6 @@ https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 http://dygvideo.dygdigital.com/live/hls/kralpop
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="95" tvg-logo="" group-title="Música" tvg-name="88 - NR1 Fashion One",95 - NR1 Fashion One
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1953,8 +851,6 @@ http://dygvideo.dygdigital.com/live/hls/kralpop
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="PowerTurkTV.tr" tvg-chno="96" tvg-logo="https://logo.huhu.to/logo?c=176662368.png" group-title="Música" tvg-name="89 - PowerTürk TV",96 - PowerTürk TV
@@ -1966,8 +862,6 @@ http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="97" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Música" tvg-name="90 - KN Music TV",97 - KN Music TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1975,8 +869,6 @@ https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="98" tvg-logo="" group-title="Música" tvg-name="91 - Dost",98 - Dost
@@ -1988,8 +880,6 @@ https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono_480p.m3u8
 https://yayin.santraltr.com/hls/dost_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="99" tvg-logo="" group-title="Música" tvg-name="92 - Company TV",99 - Company TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -1997,8 +887,6 @@ https://yayin.santraltr.com/hls/dost_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/chunklist_w1608519565_b878000_slita_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="100" tvg-logo="" group-title="Música" tvg-name="93 - Güçlü TV",100 - Güçlü TV
@@ -2010,8 +898,6 @@ https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/chunklist_w16
 https://yayin.santraltr.com/hls/zeynotv_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="101" tvg-logo="" group-title="Música" tvg-name="94 - Now 70 s",101 - Now 70 s
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2019,8 +905,6 @@ https://yayin.santraltr.com/hls/zeynotv_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://lightning-now70s-samsungnz.amagi.tv/playlist480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="102" tvg-logo="" group-title="Música" tvg-name="95 - Now 80 s",102 - Now 80 s
@@ -2032,8 +916,6 @@ https://lightning-now70s-samsungnz.amagi.tv/playlist480p.m3u8
 https://lightning-now80s-samsungnz.amagi.tv/playlist480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="103" tvg-logo="" group-title="Música" tvg-name="96 - NOW ROCK",103 - NOW ROCK
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2041,8 +923,6 @@ https://lightning-now80s-samsungnz.amagi.tv/playlist480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://lightning-now90s-samsungnz.amagi.tv/playlist480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="104" tvg-logo="" group-title="Música" tvg-name="97 - IQ Channel",104 - IQ Channel
@@ -2054,8 +934,6 @@ https://lightning-now90s-samsungnz.amagi.tv/playlist480p.m3u8
 https://rtmp.info/iqtv/envivo/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="105" tvg-logo="" group-title="Música" tvg-name="98 - TopPop",105 - TopPop
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2063,8 +941,6 @@ https://rtmp.info/iqtv/envivo/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://yayin.santraltr.com/hls/toppop_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="106" tvg-logo="" group-title="Música" tvg-name="99 - Retro Music Television",106 - Retro Music Television
@@ -2076,8 +952,6 @@ https://yayin.santraltr.com/hls/toppop_480p.m3u8
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="PowerTV.tr" tvg-chno="107" tvg-logo="" group-title="Música" tvg-name="100 - Power TV (480p)",107 - Power TV (480p)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2085,239 +959,6 @@ https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8?checkedby:iptvcat.net
-
-
-
-
--1 tvg-chno="248" tvg-name="Dream Türk" group-title="Música",248 - Dream Türk
-#EXTVLCOPT:network-caching=1000
-https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-
-
-
-
--1 tvg-chno="276" tvg-name="Kral Pop TV" group-title="Música",276 - Kral Pop TV
-#EXTVLCOPT:network-caching=1000
-https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
-
-
-
-
--1 tvg-chno="283" tvg-name="Med Müzik" group-title="Música",283 - Med Müzik
-#EXTVLCOPT:network-caching=1000
-http://54.36.110.140/live3/live3.m3u8
-
-
-
-
--1 tvg-chno="289" tvg-name="Number 1 Damar" group-title="Música",289 - Number 1 Damar
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-
-
-
-
--1 tvg-chno="290" tvg-name="Number 1 Dance" group-title="Música",290 - Number 1 Dance
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-
-
-
-
--1 tvg-chno="291" tvg-name="Number 1 TV" group-title="Música",291 - Number 1 TV
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="293" tvg-name="Power Dance" group-title="Música",293 - Power Dance
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="294" tvg-name="Power Love" group-title="Música",294 - Power Love
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="295" tvg-name="Power TV" group-title="Música",295 - Power TV
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="296" tvg-name="PowerTürk Akustik" group-title="Música",296 - PowerTürk Akustik
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="297" tvg-name="PowerTürk Slow" group-title="Música",297 - PowerTürk Slow
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="298" tvg-name="PowerTürk Taptaze" group-title="Música",298 - PowerTürk Taptaze
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="299" tvg-name="PowerTürk TV" group-title="Música",299 - PowerTürk TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
-
-
-
-
--1 tvg-chno="309" tvg-name="TRT Müzik" group-title="Música",309 - TRT Müzik
-#EXTVLCOPT:network-caching=1000
-https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8
-
-
-
-
--1 tvg-chno="384" tvg-name="Dream Turk" group-title="Música",384 - Dream Turk
-#EXTVLCOPT:network-caching=1000
-https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-
-
-
-
--1 tvg-chno="464" tvg-name="Kral Pop TV" group-title="Música",464 - Kral Pop TV
-#EXTVLCOPT:network-caching=1000
-https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
-
-
-
-
--1 tvg-chno="498" tvg-name="Number 1 Ask" group-title="Música",498 - Number 1 Ask
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
-
-
-
-
--1 tvg-chno="499" tvg-name="Number 1 Damar" group-title="Música",499 - Number 1 Damar
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-
-
-
-
--1 tvg-chno="500" tvg-name="Number 1 Dance" group-title="Música",500 - Number 1 Dance
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-
-
-
-
--1 tvg-chno="501" tvg-name="Number 1 TV" group-title="Música",501 - Number 1 TV (1)
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="502" tvg-name="Number 1 TV" group-title="Música",502 - Number 1 TV (2)
-#EXTVLCOPT:network-caching=1000
-https://mn-nl.mncdn.com/blutv_nr12/live.m3u8
-
-
-
-
--1 tvg-chno="506" tvg-name="Power Dance" group-title="Música",506 - Power Dance
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="507" tvg-name="Power Love" group-title="Música",507 - Power Love
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="508" tvg-name="Power TV" group-title="Música",508 - Power TV (1)
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="509" tvg-name="Power TV" group-title="Música",509 - Power TV (2)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
-
-
-
-
--1 tvg-chno="510" tvg-name="PowerTurk Akustik" group-title="Música",510 - PowerTurk Akustik
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="511" tvg-name="PowerTurk Slow" group-title="Música",511 - PowerTurk Slow
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="512" tvg-name="PowerTurk Taptaze" group-title="Música",512 - PowerTurk Taptaze
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="513" tvg-name="PowerTurk TV" group-title="Música",513 - PowerTurk TV (1)
-#EXTVLCOPT:network-caching=1000
-https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="514" tvg-name="PowerTurk TV" group-title="Música",514 - PowerTurk TV (2)
-#EXTVLCOPT:network-caching=1000
-https://mn-nl.mncdn.com/blutv_powerturk/smil:powerturk_sd.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="515" tvg-name="PowerTurk TV" group-title="Música",515 - PowerTurk TV (3)
-#EXTVLCOPT:network-caching=1000
-https://powerturk.blutv.com/blutv_powerturk/powerturk_sd.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="516" tvg-name="PowerTurk TV" group-title="Música",516 - PowerTurk TV (4)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
-
-
-
-
--1 tvg-chno="559" tvg-name="TRT Muzik" group-title="Música",559 - TRT Muzik (1)
-#EXTVLCOPT:network-caching=1000
-https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="108" tvg-logo="https://logo.huhu.to/logo?c=819272696.png" group-title="Esporte" tvg-name="101 - A Spor",108 - A Spor
@@ -2329,8 +970,6 @@ https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="109" tvg-logo="https://i.ibb.co/315SYpK/fb-tv.png" group-title="Esporte" tvg-name="102 - FB TV",109 - FB TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2338,8 +977,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8?checkedby:iptvc
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="110" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Esporte" tvg-name="103 - HT Spor TV",110 - HT Spor TV
@@ -2351,8 +988,6 @@ http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8?checkedby:iptvcat.
 https://ciner.daioncdn.net/ht-spor/ht-spor_480p.m3u8?ex=0&sid=8wn2p2rpc61m&app=d5539841-018b-48b4-80fe-8bac2ffc3d5e&ce=2
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="111" tvg-logo="" group-title="Esporte" tvg-name="104 - TAY TV",111 - TAY TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2360,8 +995,6 @@ https://ciner.daioncdn.net/ht-spor/ht-spor_480p.m3u8?ex=0&sid=8wn2p2rpc61m&app=d
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="112" tvg-logo="https://logo.huhu.to/logo?c=3887658051.png" group-title="Esporte" tvg-name="105 - TJK TV",112 - TJK TV
@@ -2373,8 +1006,6 @@ https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist_480p.m3u8
 https://tjktv-live.tjk.org/tjktv_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="113" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ekoturk-tr.png" group-title="Esporte" tvg-name="106 - Ekol Sports",113 - Ekol Sports
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2382,8 +1013,6 @@ https://tjktv-live.tjk.org/tjktv_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="114" tvg-logo="https://logo.huhu.to/logo?c=3458631461.png" group-title="Esporte" tvg-name="107 - Eurosport 1",114 - Eurosport 1
@@ -2395,8 +1024,6 @@ https://ekoltv-live.ercdn.net/ekolsport/ekolsport_480p.m3u8
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="115" tvg-logo="https://logo.huhu.to/logo?c=2307325429.png" group-title="Esporte" tvg-name="108 - Eurosport 2",115 - Eurosport 2
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2404,289 +1031,6 @@ https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-ipt
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://213.91.179.28:8000/play/a04b
-
-
-
-
-0 tvg-chno="223" tvg-country="TR" tvg-logo="" group-title="Esporte",223 - HTSpor TV (1080p)
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&checkedby:iptvcat.net
-
-
-
-
--1 tvg-chno="229" tvg-name="A Spor" group-title="Esporte",229 - A Spor
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-
-
-
-
--1 tvg-chno="254" tvg-name="FB TV" group-title="Esporte",254 - FB TV
-#EXTVLCOPT:network-caching=1000
-http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="262" tvg-name="HTSpor TV" group-title="Esporte",262 - HTSpor TV
-#EXTVLCOPT:network-caching=1000
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-
-
-
-
--1 tvg-chno="307" tvg-name="TJK TV" group-title="Esporte",307 - TJK TV
-#EXTVLCOPT:network-caching=1000
-https://tjktv-live.tjk.org/tjktv.m3u8
-
-
-
-
--1 tvg-chno="324" tvg-name="beIN Sports 1 Türk" group-title="Esporte",324 - beIN Sports 1 Türk
-#EXTVLCOPT:network-caching=1000
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
-
-# ===== CATEGORIA: Free IPTV =====
-
-
-
-
--1 tvg-chno="328" tvg-name="A Spor" group-title="Esporte",328 - A Spor
-#EXTVLCOPT:network-caching=1000
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
-
-
-
-
--1 tvg-chno="355" tvg-name="beIN Sports 1 Turk" group-title="Esporte",355 - beIN Sports 1 Turk (1)
-#EXTVLCOPT:network-caching=1000
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
-
-
-
-
--1 tvg-chno="356" tvg-name="beIN Sports 1 Turk" group-title="Esporte",356 - beIN Sports 1 Turk (2)
-#EXTVLCOPT:network-caching=1000
-http://57.129.0.61:1990/stream/117/index.m3u8
-
-
-
-
--1 tvg-chno="392" tvg-name="Eurosport 1" group-title="Esporte",392 - Eurosport 1 (1)
-#EXTVLCOPT:network-caching=1000
-http://213.91.179.28:8000/play/a05y
-
-
-
-
--1 tvg-chno="393" tvg-name="Eurosport 1" group-title="Esporte",393 - Eurosport 1 (2)
-#EXTVLCOPT:network-caching=1000
-http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
-
-
-
-
--1 tvg-chno="394" tvg-name="Eurosport 1" group-title="Esporte",394 - Eurosport 1 (3)
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="395" tvg-name="Eurosport 1" group-title="Esporte",395 - Eurosport 1 (4)
-#EXTVLCOPT:network-caching=1000
-http://90.183.52.46:4000/play/a06v/index.m3u8
-
-
-
-
--1 tvg-chno="396" tvg-name="Eurosport 1" group-title="Esporte",396 - Eurosport 1 (5)
-#EXTVLCOPT:network-caching=1000
-http://88.212.7.14/live/esp1_hun/index.m3u8
-
-
-
-
--1 tvg-chno="397" tvg-name="Eurosport 1" group-title="Esporte",397 - Eurosport 1 (6)
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="398" tvg-name="Eurosport 1" group-title="Esporte",398 - Eurosport 1 (7)
-#EXTVLCOPT:network-caching=1000
-http://185.228.163.146:8000/play/a03z/index.m3u8
-
-
-
-
--1 tvg-chno="399" tvg-name="Eurosport 1" group-title="Esporte",399 - Eurosport 1 (8)
-#EXTVLCOPT:network-caching=1000
-http://89.44.231.73:7000/eurosport
-
-
-
-
--1 tvg-chno="400" tvg-name="Eurosport 1" group-title="Esporte",400 - Eurosport 1 (9)
-#EXTVLCOPT:network-caching=1000
-https://s7.iptv-24.net/1439/playlist.m3u8
-
-
-
-
--1 tvg-chno="401" tvg-name="Eurosport 1" group-title="Esporte",401 - Eurosport 1 (10)
-#EXTVLCOPT:network-caching=1000
-http://87.238.211.217:2209/stream/99/index.m3u8
-
-
-
-
--1 tvg-chno="402" tvg-name="Eurosport 1" group-title="Esporte",402 - Eurosport 1 (11)
-#EXTVLCOPT:network-caching=1000
-http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8
-
-
-
-
--1 tvg-chno="403" tvg-name="Eurosport 1" group-title="Esporte",403 - Eurosport 1 (13)
-#EXTVLCOPT:network-caching=1000
-https://andro.mangeinde4.lat/checklist/androstreamlivees1.m3u8
-
-
-
-
--1 tvg-chno="404" tvg-name="Eurosport 1" group-title="Esporte",404 - Eurosport 1 (14)
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="405" tvg-name="Eurosport 2" group-title="Esporte",405 - Eurosport 2 (2)
-#EXTVLCOPT:network-caching=1000
-http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
-
-
-
-
--1 tvg-chno="406" tvg-name="Eurosport 2" group-title="Esporte",406 - Eurosport 2 (3)
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="407" tvg-name="Eurosport 2" group-title="Esporte",407 - Eurosport 2 (4)
-#EXTVLCOPT:network-caching=1000
-http://46.244.99.71:8181/stream/74/index.m3u8
-
-
-
-
--1 tvg-chno="408" tvg-name="Eurosport 2" group-title="Esporte",408 - Eurosport 2 (5)
-#EXTVLCOPT:network-caching=1000
-http://88.212.7.14/live/esp2_hun/index.m3u8
-
-
-
-
--1 tvg-chno="409" tvg-name="Eurosport 2" group-title="Esporte",409 - Eurosport 2 (6)
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="410" tvg-name="Eurosport 2" group-title="Esporte",410 - Eurosport 2 (7)
-#EXTVLCOPT:network-caching=1000
-http://185.228.163.146:8000/play/a048/index.m3u8
-
-
-
-
--1 tvg-chno="411" tvg-name="Eurosport 2" group-title="Esporte",411 - Eurosport 2 (8)
-#EXTVLCOPT:network-caching=1000
-http://89.44.231.73:7000/eurosport2
-
-
-
-
--1 tvg-chno="412" tvg-name="Eurosport 2" group-title="Esporte",412 - Eurosport 2 (9)
-#EXTVLCOPT:network-caching=1000
-https://s7.iptv-24.net/1452/playlist.m3u8
-
-
-
-
--1 tvg-chno="413" tvg-name="Eurosport 2" group-title="Esporte",413 - Eurosport 2 (10)
-#EXTVLCOPT:network-caching=1000
-http://45.134.141.161:2200/ARG/Eurosport_2_HD/index.m3u8
-
-
-
-
--1 tvg-chno="414" tvg-name="Eurosport 2" group-title="Esporte",414 - Eurosport 2 (11)
-#EXTVLCOPT:network-caching=1000
-https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
-
-
-
-
--1 tvg-chno="415" tvg-name="Eurosport 2" group-title="Esporte",415 - Eurosport 2 (12)
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="416" tvg-name="FB TV" group-title="Esporte",416 - FB TV
-#EXTVLCOPT:network-caching=1000
-http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="430" tvg-name="HTSpor TV" group-title="Esporte",430 - HTSpor TV
-#EXTVLCOPT:network-caching=1000
-https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-
-
-
-
--1 tvg-chno="522" tvg-name="S Sport 2" group-title="Esporte",522 - S Sport 2
-#EXTVLCOPT:network-caching=1000
-https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
-
-
-
-
--1 tvg-chno="544" tvg-name="TJK TV" group-title="Esporte",544 - TJK TV
-#EXTVLCOPT:network-caching=1000
-https://tjktv-live.tjk.org/tjktv.m3u8
-
-
-
-
--1 tvg-chno="545" tvg-name="TJK TV 2" group-title="Esporte",545 - TJK TV 2
-#EXTVLCOPT:network-caching=1000
-https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
-
-
-
-
--1 tvg-chno="560" tvg-name="TRT Spor" group-title="Esporte",560 - TRT Spor
-#EXTVLCOPT:network-caching=1000
-https://corestream.siteyaptim.live/trt-spor/index.m3u8
-
-
-
-
--1 tvg-chno="561" tvg-name="TRT Spor Yildiz" group-title="Esporte",561 - TRT Spor Yildiz
-#EXTVLCOPT:network-caching=1000
-https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="AlZahraTVTurkic.tr" tvg-chno="116" tvg-logo="" group-title="Religiosos" tvg-name="113 - Al Zahra TV Turkic",116 - Al Zahra TV Turkic
@@ -2698,8 +1042,6 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/alzahrapublish/alzahra_480p/chunks.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="117" tvg-logo="https://logo.huhu.to/logo?c=2131958841.png" group-title="Religiosos" tvg-name="114 - Diyanet TV",117 - Diyanet TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2707,8 +1049,6 @@ https://ak.imamhussein.live/alzahratvlive/alzahra.smil/alzahrapublish/alzahra_48
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="118" tvg-logo="https://i.imgur.com/qWkHjRA.png" group-title="Religiosos" tvg-name="115 - Diyar TV",118 - Diyar TV
@@ -2720,8 +1060,6 @@ http://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="119" tvg-logo="https://i.ibb.co/LrDzHxW/dost.png" group-title="Religiosos" tvg-name="116 - Dost TV",119 - Dost TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2729,8 +1067,6 @@ https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://dost.stream.emsal.im/tv/live_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="LalegulTV.tr" tvg-chno="120" tvg-logo="https://i.ibb.co/HXMLHcS/lalegul.jpg" group-title="Religiosos" tvg-name="117 - Lalegül TV",120 - Lalegül TV
@@ -2742,8 +1078,6 @@ https://dost.stream.emsal.im/tv/live_480p.m3u8
 https://lbl.netmedya.net/hls/lalegultv_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="121" tvg-logo="https://logo.huhu.to/logo?c=1344824890.png" group-title="Religiosos" tvg-name="118 - Meltem TV",121 - Meltem TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2751,8 +1085,6 @@ https://lbl.netmedya.net/hls/lalegultv_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="122" tvg-logo="" group-title="Religiosos" tvg-name="119 - MUKABELE TV",122 - MUKABELE TV
@@ -2764,8 +1096,6 @@ https://vhxyrsly.rocketcdn.com/meltemtv/playlist_480p.m3u8
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist/2_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="123" tvg-logo="https://logo.huhu.to/logo?c=4239242367.png" group-title="Religiosos" tvg-name="120 - Rehber TV",123 - Rehber TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2773,8 +1103,6 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist/2_
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="124" tvg-logo="https://logo.huhu.to/logo?c=4228046562.png" group-title="Religiosos" tvg-name="121 - Sat7 Türk",124 - Sat7 Türk
@@ -2786,8 +1114,6 @@ https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="SemerkandTV.tr" tvg-chno="125" tvg-logo="https://logo.huhu.to/logo?c=786317112.png" group-title="Religiosos" tvg-name="122 - Semerkand TV",125 - Semerkand TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2795,8 +1121,6 @@ https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist_480p.m3
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/mt_2_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="126" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="Religiosos" tvg-name="123 - Sercem TV",126 - Sercem TV
@@ -2808,8 +1132,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d91
 https://canli.sercemtv.com.tr/hls/0/stream_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="127" tvg-logo="https://i.imgur.com/jw0gB8L.png" group-title="Religiosos" tvg-name="124 - Vav TV",127 - Vav TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2817,8 +1139,6 @@ https://canli.sercemtv.com.tr/hls/0/stream_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="128" tvg-logo="" group-title="Religiosos" tvg-name="125 - MADINAH TV",128 - MADINAH TV
@@ -2830,8 +1150,6 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist_
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-avc1_600000=2-mp4a_145600_ara=3_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="129" tvg-logo="" group-title="Religiosos" tvg-name="126 - ABN TURKEY",129 - ABN TURKEY
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2839,8 +1157,6 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://mediaserver.abnvideos.com/streams/turkish__discipleship_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="130" tvg-logo="" group-title="Religiosos" tvg-name="127 - Makkah TV",130 - Makkah TV
@@ -2852,138 +1168,6 @@ https://mediaserver.abnvideos.com/streams/turkish__discipleship_480p.m3u8
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist_480p.m3u8#all
 
 
-
-
--1 tvg-chno="245" tvg-name="Diyanet TV" group-title="Religiosos",245 - Diyanet TV
-#EXTVLCOPT:network-caching=1000
-https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="246" tvg-name="Diyar TV" group-title="Religiosos",246 - Diyar TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
-
-
-
-
--1 tvg-chno="247" tvg-name="Dost TV" group-title="Religiosos",247 - Dost TV
-#EXTVLCOPT:network-caching=1000
-https://dost.stream.emsal.im/tv/live.m3u8
-
-
-
-
--1 tvg-chno="301" tvg-name="Sercem TV" group-title="Religiosos",301 - Sercem TV
-#EXTVLCOPT:network-caching=1000
-https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-
-
-
-
--1 tvg-chno="320" tvg-name="Vav TV" group-title="Religiosos",320 - Vav TV
-#EXTVLCOPT:network-caching=1000
-https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
-
-
-
-
--1 tvg-chno="332" tvg-name="Al-Zahra TV Turkic" group-title="Religiosos",332 - Al-Zahra TV Turkic
-#EXTVLCOPT:network-caching=1000
-https://live.al-zahratv.com/live/playlist.m3u8
-
-
-
-
--1 tvg-chno="381" tvg-name="Diyanet TV" group-title="Religiosos",381 - Diyanet TV
-#EXTVLCOPT:network-caching=1000
-https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="382" tvg-name="Diyar TV" group-title="Religiosos",382 - Diyar TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
-
-
-
-
--1 tvg-chno="383" tvg-name="Dost TV" group-title="Religiosos",383 - Dost TV
-#EXTVLCOPT:network-caching=1000
-https://dost.stream.emsal.im/tv/live.m3u8
-
-
-
-
--1 tvg-chno="435" tvg-name="Imam Hussein TV 5" group-title="Religiosos",435 - Imam Hussein TV 5
-#EXTVLCOPT:network-caching=1000
-http://live.al-zahratv.com/live/playlist.m3u8
-
-
-
-
--1 tvg-chno="467" tvg-name="Lalegul TV" group-title="Religiosos",467 - Lalegul TV (1)
-#EXTVLCOPT:network-caching=1000
-https://lbl.netmedya.net/hls/lalegultv.m3u8
-
-
-
-
--1 tvg-chno="468" tvg-name="Lalegul TV" group-title="Religiosos",468 - Lalegul TV (2)
-#EXTVLCOPT:network-caching=1000
-http://lalegultv.netmedya.net/hls/lalegultv.m3u8
-
-
-
-
--1 tvg-chno="469" tvg-name="Lalegul TV" group-title="Religiosos",469 - Lalegul TV (3)
-#EXTVLCOPT:network-caching=1000
-http://lalegultv.netmedya.net/lalegul-tv/lalegultv.stream/playlist.m3u8
-
-
-
-
--1 tvg-chno="523" tvg-name="Sat 7 Turk" group-title="Religiosos",523 - Sat 7 Turk (1)
-#EXTVLCOPT:network-caching=1000
-https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist_dvr.m3u8
-
-
-
-
--1 tvg-chno="524" tvg-name="Sat 7 Turk" group-title="Religiosos",524 - Sat 7 Turk (2)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
-
-
-
-
--1 tvg-chno="525" tvg-name="Sat 7 Turk" group-title="Religiosos",525 - Sat 7 Turk (3)
-#EXTVLCOPT:network-caching=1000
-https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="527" tvg-name="Semerkand TV" group-title="Religiosos",527 - Semerkand TV
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="528" tvg-name="Sercem TV" group-title="Religiosos",528 - Sercem TV
-#EXTVLCOPT:network-caching=1000
-https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-
-
-
-
--1 tvg-chno="580" tvg-name="Vav TV" group-title="Religiosos",580 - Vav TV
-#EXTVLCOPT:network-caching=1000
-https://playlist.fasttvcdn.com/pl/rfrk9821hdy9day
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="131" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" group-title="Regionais" tvg-name="128 - Anadolu Net TV",131 - Anadolu Net TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -2991,8 +1175,6 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9day
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="132" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" group-title="Regionais" tvg-name="149 - AS TV",132 - AS TV
@@ -3004,8 +1186,6 @@ https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="133" tvg-logo="https://logo.huhu.to/logo?c=2170702658.png" group-title="Regionais" tvg-name="150 - Aksu TV",133 - Aksu TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3013,8 +1193,6 @@ https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8?checkedby:
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="AlanyaPostaTV.tr" tvg-chno="134" tvg-logo="https://i.imgur.com/a3w9eFe.png" group-title="Regionais" tvg-name="151 - Alanya Posta TV",134 - Alanya Posta TV
@@ -3026,8 +1204,6 @@ https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8?checke
 https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="135" tvg-logo="https://logo.huhu.to/logo?c=769414837.png" group-title="Regionais" tvg-name="152 - Altas TV",135 - Altas TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3035,8 +1211,6 @@ https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8?checkedby:iptvcat.net
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="ARASTV.tr" tvg-chno="136" tvg-logo="https://logo.huhu.to/logo?c=511738384.png" group-title="Regionais" tvg-name="153 - ARAS TV",136 - ARAS TV
@@ -3048,8 +1222,6 @@ https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8?checkedby:iptvcat.net
 http://1.rtmp.org/tv217/yayin.stream/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="ATVAlanya.tr" tvg-chno="137" tvg-logo="https://logo.huhu.to/logo?c=930209556.png" group-title="Regionais" tvg-name="154 - ATV Alanya",137 - ATV Alanya
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3057,8 +1229,6 @@ http://1.rtmp.org/tv217/yayin.stream/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="138" tvg-logo="" group-title="Regionais" tvg-name="155 - BRTV Karabük",138 - BRTV Karabük
@@ -3070,8 +1240,6 @@ https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="CayTV.tr" tvg-chno="139" tvg-logo="https://logo.huhu.to/logo?c=2650916441.png" group-title="Regionais" tvg-name="156 - Çay TV",139 - Çay TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3079,8 +1247,6 @@ https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8?checkedby:
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/caytv/bant1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="DenizPostasiTV.tr" tvg-chno="140" tvg-logo="https://i.imgur.com/Mm8hdfx.png" group-title="Regionais" tvg-name="157 - Deniz Postası TV",140 - Deniz Postası TV
@@ -3092,8 +1258,6 @@ https://edge1.socialsmart.tv/caytv/bant1/playlist_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="DIMTV.tr" tvg-chno="141" tvg-logo="https://logo.huhu.to/logo?c=1072972009.png" group-title="Regionais" tvg-name="158 - Dim TV",141 - Dim TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3101,8 +1265,6 @@ https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="142" tvg-logo="https://logo.huhu.to/logo?c=2154492528.png" group-title="Regionais" tvg-name="159 - Edessa TV",142 - Edessa TV
@@ -3114,8 +1276,6 @@ https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist_480p.m3u8
 https://canli.edessatv.com/hls/stream.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="143" tvg-logo="" group-title="Regionais" tvg-name="160 - ER TV Malatya",143 - ER TV Malatya
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3123,8 +1283,6 @@ https://canli.edessatv.com/hls/stream.m3u8?checkedby:iptvcat.net
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="144" tvg-logo="" group-title="Regionais" tvg-name="161 - Erciyes TV",144 - Erciyes TV
@@ -3136,8 +1294,6 @@ https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="ErzurumWebTV.tr" tvg-chno="145" tvg-logo="https://i.imgur.com/HF7N4Li.png" group-title="Regionais" tvg-name="162 - Erzurum Web TV",145 - Erzurum Web TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3145,8 +1301,6 @@ https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist_480p.
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="146" tvg-logo="https://i.imgur.com/epAEBrp.png" group-title="Regionais" tvg-name="163 - ES TV",146 - ES TV
@@ -3158,8 +1312,6 @@ https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="147" tvg-logo="" group-title="Regionais" tvg-name="164 - ETV",147 - ETV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3167,8 +1319,6 @@ https://live.artidijitalmedya.com/artidijital_estv/estv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="148" tvg-logo="" group-title="Regionais" tvg-name="165 - Ezgi TV",148 - Ezgi TV
@@ -3180,8 +1330,6 @@ https://live.artidijitalmedya.com/artidijital_etv/etv/playlist_480p.m3u8
 https://live.euromediacenter.com/ezgitv/index_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="149" tvg-logo="" group-title="Regionais" tvg-name="166 - GRT Gaziantep TV",149 - GRT Gaziantep TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3189,8 +1337,6 @@ https://live.euromediacenter.com/ezgitv/index_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_grt/grt/chunks_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="150" tvg-logo="https://logo.huhu.to/logo?c=3302625312.png" group-title="Regionais" tvg-name="167 - Güneydoğu TV",150 - Güneydoğu TV
@@ -3202,8 +1348,6 @@ https://live.artidijitalmedya.com/artidijital_grt/grt/chunks_480p.m3u8
 https://edge1.socialsmart.tv/gtv/bant1/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="HunatTV.tr" tvg-chno="151" tvg-logo="https://logo.huhu.to/logo?c=1602719314.png" group-title="Regionais" tvg-name="168 - Hunat TV",151 - Hunat TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3211,8 +1355,6 @@ https://edge1.socialsmart.tv/gtv/bant1/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="IcelTV.tr" tvg-chno="152" tvg-logo="https://logo.huhu.to/logo?c=2488859400.png" group-title="Regionais" tvg-name="169 - İçel TV",152 - İçel TV
@@ -3224,8 +1366,6 @@ https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist_480p.m3u8
 https://edge1.socialsmart.tv/iceltv/bant1/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="153" tvg-logo="https://logo.huhu.to/logo?c=1270110607.png" group-title="Regionais" tvg-name="170 - Kardelen TV",153 - Kardelen TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3233,8 +1373,6 @@ https://edge1.socialsmart.tv/iceltv/bant1/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/kardelentv/bant1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="154" tvg-logo="" group-title="Regionais" tvg-name="171 - İzmir Time 35 TV",154 - İzmir Time 35 TV
@@ -3246,8 +1384,6 @@ https://edge1.socialsmart.tv/kardelentv/bant1/playlist_480p.m3u8
 https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="155" tvg-logo="" group-title="Regionais" tvg-name="172 - K+ Kayseri",155 - K+ Kayseri
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3255,8 +1391,6 @@ https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="Kanal12.tr" tvg-chno="156" tvg-logo="https://logo.huhu.to/logo?c=2917371409.png" group-title="Regionais" tvg-name="173 - Kanal 12",156 - Kanal 12
@@ -3268,8 +1402,6 @@ https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist_
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="Kanal15.tr" tvg-chno="157" tvg-logo="https://logo.huhu.to/logo?c=532894209.png" group-title="Regionais" tvg-name="174 - Kanal 15",157 - Kanal 15
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3277,8 +1409,6 @@ https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="158" tvg-logo="" group-title="Regionais" tvg-name="175 - Kanal 19",158 - Kanal 19
@@ -3290,8 +1420,6 @@ https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist_480p.m3u8
 https://live.euromediacenter.com/kanal19/tracks-v1a1/mono_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="Kanal23.tr" tvg-chno="159" tvg-logo="https://logo.huhu.to/logo?c=370660623.png" group-title="Regionais" tvg-name="176 - Kanal 23",159 - Kanal 23
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3299,8 +1427,6 @@ https://live.euromediacenter.com/kanal19/tracks-v1a1/mono_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="160" tvg-logo="" group-title="Regionais" tvg-name="177 - Kanal 26 Eskişehir",160 - Kanal 26 Eskişehir
@@ -3312,8 +1438,6 @@ https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="Kanal3.tr" tvg-chno="161" tvg-logo="https://logo.huhu.to/logo?c=1558612099.png" group-title="Regionais" tvg-name="178 - Kanal 3",161 - Kanal 3
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3321,8 +1445,6 @@ https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="Kanal32.tr" tvg-chno="162" tvg-logo="https://logo.huhu.to/logo?c=3760926490.png" group-title="Regionais" tvg-name="179 - Kanal 32",162 - Kanal 32
@@ -3334,8 +1456,6 @@ https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist_480p.m3u8
 https://edge1.socialsmart.tv/kanal32/bant1/chunks_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="Kanal33.tr" tvg-chno="163" tvg-logo="https://logo.huhu.to/logo?c=3712681642.png" group-title="Regionais" tvg-name="180 - Kanal 33",163 - Kanal 33
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3343,8 +1463,6 @@ https://edge1.socialsmart.tv/kanal32/bant1/chunks_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/kanal33/bant1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="Kanal34.tr" tvg-chno="164" tvg-logo="https://logo.huhu.to/logo?c=1869339322.png" group-title="Regionais" tvg-name="181 - Kanal 34",164 - Kanal 34
@@ -3356,8 +1474,6 @@ https://edge1.socialsmart.tv/kanal33/bant1/playlist_480p.m3u8
 https://live.euromediacenter.com/kanal34/index_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="165" tvg-logo="" group-title="Regionais" tvg-name="182 - Kanal 53",165 - Kanal 53
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3365,8 +1481,6 @@ https://live.euromediacenter.com/kanal34/index_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://kanal53.ozelip.com:3448/hybrid/play_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="166" tvg-logo="https://logo.huhu.to/logo?c=2093143206.png" group-title="Regionais" tvg-name="183 - Kanal 58",166 - Kanal 58
@@ -3378,8 +1492,6 @@ https://kanal53.ozelip.com:3448/hybrid/play_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="KanalB.tr" tvg-chno="167" tvg-logo="" group-title="Regionais" tvg-name="184 - Kanal B",167 - Kanal B
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3387,8 +1499,6 @@ https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv.kanalb.tr/hls/kanalb/index_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="168" tvg-logo="https://logo.huhu.to/logo?c=744021843.png" group-title="Regionais" tvg-name="185 - Kanal Fırat",168 - Kanal Fırat
@@ -3400,8 +1510,6 @@ https://tv.kanalb.tr/hls/kanalb/index_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8?checkedby:iptvcat.net
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="KanalV.tr" tvg-chno="169" tvg-logo="https://logo.huhu.to/logo?c=221540542.png" group-title="Regionais" tvg-name="186 - Kanal V",169 - Kanal V
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3409,8 +1517,6 @@ https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="KayTV.tr" tvg-chno="170" tvg-logo="https://i.imgur.com/MymuDJ1.png" group-title="Regionais" tvg-name="187 - Kay TV",170 - Kay TV
@@ -3422,8 +1528,6 @@ https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="171" tvg-logo="" group-title="Regionais" tvg-name="188 - Kayhan TV",171 - Kayhan TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3431,8 +1535,6 @@ https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://playout395.livestreamingcdn.com/live/Stream1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="172" tvg-logo="" group-title="Regionais" tvg-name="189 - Kent Türk TV",172 - Kent Türk TV
@@ -3444,8 +1546,6 @@ https://playout395.livestreamingcdn.com/live/Stream1/playlist_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="173" tvg-logo="https://logo.huhu.to/logo?c=3702528985.png" group-title="Regionais" tvg-name="190 - Kocaeli TV",173 - Kocaeli TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3453,8 +1553,6 @@ https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist_480
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="174" tvg-logo="" group-title="Regionais" tvg-name="191 - Konya KTV",174 - Konya KTV
@@ -3466,8 +1564,6 @@ https://edge.taksimbilisim.com/kocaelitv/bant1/playlist_480p.m3u8
 https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/chunklist_w16313685_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="175" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" group-title="Regionais" tvg-name="192 - Konya Olay TV",175 - Konya Olay TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3475,8 +1571,6 @@ https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/chunklist_w16313685_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="MercanTV.tr" tvg-chno="176" tvg-logo="https://logo.huhu.to/logo?c=3132704137.png" group-title="Regionais" tvg-name="193 - Mercan TV",176 - Mercan TV
@@ -3488,8 +1582,6 @@ https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist_4
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="177" tvg-logo="https://i.imgur.com/xj1gvrq.png" group-title="Regionais" tvg-name="194 - MTürk TV",177 - MTürk TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3497,8 +1589,6 @@ https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist_480p.m3
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/muglaturk/bant1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="178" tvg-logo="https://logo.huhu.to/logo?c=2302552744.png" group-title="Regionais" tvg-name="195 - Tempo TV",178 - Tempo TV
@@ -3510,8 +1600,6 @@ https://edge1.socialsmart.tv/muglaturk/bant1/playlist_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="179" tvg-logo="https://logo.huhu.to/logo?c=774168016.png" group-title="Regionais" tvg-name="196 - Tivi 6",179 - Tivi 6
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3519,8 +1607,6 @@ https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TonTV.tr" tvg-chno="180" tvg-logo="https://logo.huhu.to/logo?c=3855597416.png" group-title="Regionais" tvg-name="197 - Ton TV",180 - Ton TV
@@ -3532,8 +1618,6 @@ https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="181" tvg-logo="https://logo.huhu.to/logo?c=4073129368.png" group-title="Regionais" tvg-name="198 - TV 1",181 - TV 1
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3541,8 +1625,6 @@ https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/tv1/bant1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="182" tvg-logo="https://logo.huhu.to/logo?c=1984101968.png" group-title="Regionais" tvg-name="199 - TV 264",182 - TV 264
@@ -3554,8 +1636,6 @@ https://edge1.socialsmart.tv/tv1/bant1/playlist_480p.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TV41.tr" tvg-chno="183" tvg-logo="https://logo.huhu.to/logo?c=2106403864.png" group-title="Regionais" tvg-name="200 - TV 41",183 - TV 41
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3563,8 +1643,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee2
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TV52.tr" tvg-chno="184" tvg-logo="https://logo.huhu.to/logo?c=4050748781.png" group-title="Regionais" tvg-name="201 - TV 52",184 - TV 52
@@ -3576,8 +1654,6 @@ https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8?checkedby:
 https://edge1.socialsmart.tv/tv52/bant1/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TVDen.tr" tvg-chno="185" tvg-logo="https://logo.huhu.to/logo?c=3341720640.png" group-title="Regionais" tvg-name="202 - TV DEN",185 - TV DEN
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3585,8 +1661,6 @@ https://edge1.socialsmart.tv/tv52/bant1/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://canli.tvden.com.tr/hls/live_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="VuslatTV.tr" tvg-chno="186" tvg-logo="https://logo.huhu.to/logo?c=949033122.png" group-title="Regionais" tvg-name="203 - Vuslat TV",186 - Vuslat TV
@@ -3598,8 +1672,6 @@ http://canli.tvden.com.tr/hls/live_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="SunRTV.tr" tvg-chno="187" tvg-logo="https://logo.huhu.to/logo?c=2354543811.png" group-title="Regionais" tvg-name="205 - Sun RTV",187 - Sun RTV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3607,8 +1679,6 @@ https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist_480p.m3
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="188" tvg-logo="https://van65tv.com/assets/images/logo/logo.png" group-title="Regionais" tvg-name="207 - Van 65 TV",188 - Van 65 TV
@@ -3620,8 +1690,6 @@ https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist_480p.m3u8
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="189" tvg-logo="https://logo.huhu.to/logo?c=1377055653.png" group-title="Regionais" tvg-name="208 - YOL TV",189 - YOL TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3629,8 +1697,6 @@ https://live.artidijitalmedya.com/artidijital_van65/van65/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.yoltv.com/hls/stream_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="190" tvg-logo="" group-title="Regionais" tvg-name="209 - Kanal Ada",190 - Kanal Ada
@@ -3642,8 +1708,6 @@ https://live.yoltv.com/hls/stream_480p.m3u8
 http://145.239.58.133:28008/kanalada/kanalada/sec-f5-v1-a1_480p.m3u8?app=supersatforum
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="KanalUrfa.tr" tvg-chno="191" tvg-logo="" group-title="Regionais" tvg-name="210 - Kanal Urfa",191 - Kanal Urfa
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3651,8 +1715,6 @@ http://145.239.58.133:28008/kanalada/kanalada/sec-f5-v1-a1_480p.m3u8?app=supersa
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/kanalurfa/bant1/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="192" tvg-logo="" group-title="Regionais" tvg-name="211 - Trabzon Buyuksehir Belediyesi TV",192 - Trabzon Buyuksehir Belediyesi TV
@@ -3664,8 +1726,6 @@ https://edge1.socialsmart.tv/kanalurfa/bant1/playlist_480p.m3u8
 https://tv191.radyotelekom.com.tr:3612/stream/play_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="193" tvg-logo="https://i.imgur.com/8KO0uxn.png" group-title="Regionais" tvg-name="212 - Urfanatik TV",193 - Urfanatik TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3673,8 +1733,6 @@ https://tv191.radyotelekom.com.tr:3612/stream/play_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/urfanatiktv/bant1/chunks.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="ETVManisa.tr" tvg-chno="194" tvg-logo="" group-title="Regionais" tvg-name="213 - ETV Manisa",194 - ETV Manisa
@@ -3686,8 +1744,6 @@ https://edge1.socialsmart.tv/urfanatiktv/bant1/chunks.m3u8?checkedby:iptvcat.net
 https://edge1.socialsmart.tv/manisaetv/bant1/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="195" tvg-logo="" group-title="Regionais" tvg-name="214 - TV Karadeniz",195 - TV Karadeniz
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -3695,8 +1751,6 @@ https://edge1.socialsmart.tv/manisaetv/bant1/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="LineTV.tr" tvg-chno="196" tvg-logo="https://i.imgur.com/6GNp7f8.png" group-title="Regionais" tvg-name="215 - Line TV",196 - Line TV
@@ -3708,798 +1762,6 @@ https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playli
 https://edge1.socialsmart.tv/linetv/bant1/playlist_480p.m3u8
 
 
-
-
-0 tvg-chno="224" tvg-country=" tvg-logo="" group-title="Regionais",224 - iptvcat.net
-https://list.iptvcat.net/assets/videos/lazycat-iptvcat.net.mp4
-
-
-
-
--1 tvg-chno="232" tvg-name="Aksu TV" group-title="Regionais",232 - Aksu TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-
-
-
-
--1 tvg-chno="233" tvg-name="Alanya Posta TV" group-title="Regionais",233 - Alanya Posta TV
-#EXTVLCOPT:network-caching=1000
-https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
-
-
-
-
--1 tvg-chno="235" tvg-name="Altas TV" group-title="Regionais",235 - Altas TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="236" tvg-name="Anadolu Net TV" group-title="Regionais",236 - Anadolu Net TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
-
-
-
-
--1 tvg-chno="239" tvg-name="Bursa AS TV" group-title="Regionais",239 - Bursa AS TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-
-
-
-
--1 tvg-chno="243" tvg-name="Çay TV" group-title="Regionais",243 - Çay TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="244" tvg-name="Deniz Postası TV" group-title="Regionais",244 - Deniz Postası TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
-
-
-
-
--1 tvg-chno="249" tvg-name="ES TV" group-title="Regionais",249 - ES TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
-
-
-
-
--1 tvg-chno="250" tvg-name="ETV Kayseri" group-title="Regionais",250 - ETV Kayseri
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
-
-
-
-
--1 tvg-chno="251" tvg-name="ETV Manisa" group-title="Regionais",251 - ETV Manisa
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="252" tvg-name="Edessa TV" group-title="Regionais",252 - Edessa TV
-#EXTVLCOPT:network-caching=1000
-https://canli.edessatv.com/hls/stream.m3u8
-
-
-
-
--1 tvg-chno="255" tvg-name="Finans Turk TV" group-title="Regionais",255 - Finans Turk TV
-#EXTVLCOPT:network-caching=1000
-https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-
-
-
-
--1 tvg-chno="259" tvg-name="Güneydoğu TV" group-title="Regionais",259 - Güneydoğu TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="263" tvg-name="İçel TV" group-title="Regionais",263 - İçel TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="264" tvg-name="Kanal 3" group-title="Regionais",264 - Kanal 3
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
-
-
-
-
--1 tvg-chno="267" tvg-name="Kanal 15" group-title="Regionais",267 - Kanal 15
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
-
-
-
-
--1 tvg-chno="268" tvg-name="Kanal 23" group-title="Regionais",268 - Kanal 23
-#EXTVLCOPT:network-caching=1000
-https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
-
-
-
-
--1 tvg-chno="269" tvg-name="Kanal 26" group-title="Regionais",269 - Kanal 26
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
-
-
-
-
--1 tvg-chno="270" tvg-name="Kanal 33" group-title="Regionais",270 - Kanal 33
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="271" tvg-name="Kanal 58" group-title="Regionais",271 - Kanal 58
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
-
-
-
-
--1 tvg-chno="273" tvg-name="Kanal Fırat" group-title="Regionais",273 - Kanal Fırat
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-
-
-
-
--1 tvg-chno="274" tvg-name="Kent Türk" group-title="Regionais",274 - Kent Türk
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
-
-
-
-
--1 tvg-chno="275" tvg-name="Konya Olay TV" group-title="Regionais",275 - Konya Olay TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
-
-
-
-
--1 tvg-chno="278" tvg-name="Life TV" group-title="Regionais",278 - Life TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-
-
-
-
--1 tvg-chno="279" tvg-name="Line TV" group-title="Regionais",279 - Line TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="281" tvg-name="MTürk TV" group-title="Regionais",281 - MTürk TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="282" tvg-name="MaviKaradeniz" group-title="Regionais",282 - MaviKaradeniz
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
-
-
-
-
--1 tvg-chno="284" tvg-name="Mercan TV" group-title="Regionais",284 - Mercan TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-
-
-
-
--1 tvg-chno="304" tvg-name="Sun RTV" group-title="Regionais",304 - Sun RTV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
-
-
-
-
--1 tvg-chno="305" tvg-name="TBMM TV" group-title="Regionais",305 - TBMM TV
-#EXTVLCOPT:network-caching=1000
-https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-
-
-
-
--1 tvg-chno="311" tvg-name="TV 41" group-title="Regionais",311 - TV 41
-#EXTVLCOPT:network-caching=1000
-http://stream.taksimbilisim.com:1935/tv41/bant1/TV41.m3u8
-
-
-
-
--1 tvg-chno="312" tvg-name="TV 52" group-title="Regionais",312 - TV 52
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="313" tvg-name="TV 264" group-title="Regionais",313 - TV 264
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="314" tvg-name="Tempo TV" group-title="Regionais",314 - Tempo TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
-
-
-
-
--1 tvg-chno="315" tvg-name="Tivi 6" group-title="Regionais",315 - Tivi 6
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
-
-
-
-
--1 tvg-chno="316" tvg-name="Ton TV" group-title="Regionais",316 - Ton TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
-
-
-
-
--1 tvg-chno="318" tvg-name="Urfa Natik TV" group-title="Regionais",318 - Urfa Natik TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
-
-
-
-
--1 tvg-chno="319" tvg-name="Van 65 TV" group-title="Regionais",319 - Van 65 TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
-
-
-
-
--1 tvg-chno="321" tvg-name="Vuslat TV" group-title="Regionais",321 - Vuslat TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
-
-
-
-
--1 tvg-chno="323" tvg-name="Çiftçi TV" group-title="Regionais",323 - Çiftçi TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-
-
-
-
--1 tvg-chno="331" tvg-name="Aksu TV" group-title="Regionais",331 - Aksu TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-
-
-
-
--1 tvg-chno="333" tvg-name="Alanya Posta TV" group-title="Regionais",333 - Alanya Posta TV
-#EXTVLCOPT:network-caching=1000
-https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
-
-
-
-
--1 tvg-chno="334" tvg-name="Altas TV" group-title="Regionais",334 - Altas TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="335" tvg-name="Anadolu Net TV" group-title="Regionais",335 - Anadolu Net TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
-
-
-
-
--1 tvg-chno="336" tvg-name="Aras TV" group-title="Regionais",336 - Aras TV
-#EXTVLCOPT:network-caching=1000
-http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
-
-
-
-
--1 tvg-chno="337" tvg-name="AS TV" group-title="Regionais",337 - AS TV (1)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
-
-
-
-
--1 tvg-chno="338" tvg-name="AS TV" group-title="Regionais",338 - AS TV (2)
-#EXTVLCOPT:network-caching=1000
-https://waw2.artiyerelmedya.net/astv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="341" tvg-name="ATV Alanya" group-title="Regionais",341 - ATV Alanya (1)
-#EXTVLCOPT:network-caching=1000
-https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
-
-
-
-
--1 tvg-chno="342" tvg-name="ATV Alanya" group-title="Regionais",342 - ATV Alanya (2)
-#EXTVLCOPT:network-caching=1000
-http://stream2.taksimbilisim.com:1935/alanyatv/alanyatv.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="366" tvg-name="Bric ve Satranc TV" group-title="Regionais",366 - Bric ve Satranc TV
-#EXTVLCOPT:network-caching=1000
-http://139.162.182.79/live/test/index.m3u8
-
-
-
-
--1 tvg-chno="367" tvg-name="BRTV" group-title="Regionais",367 - BRTV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
-
-
-
-
--1 tvg-chno="368" tvg-name="Bursa TV" group-title="Regionais",368 - Bursa TV
-#EXTVLCOPT:network-caching=1000
-https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
-
-
-
-
--1 tvg-chno="370" tvg-name="Cay TV" group-title="Regionais",370 - Cay TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="371" tvg-name="Cekmekoy TV" group-title="Regionais",371 - Cekmekoy TV
-#EXTVLCOPT:network-caching=1000
-https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
-
-
-
-
--1 tvg-chno="373" tvg-name="Ciftci TV" group-title="Regionais",373 - Ciftci TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-
-
-
-
--1 tvg-chno="377" tvg-name="Deniz Postasi TV" group-title="Regionais",377 - Deniz Postasi TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
-
-
-
-
--1 tvg-chno="385" tvg-name="Edessa TV" group-title="Regionais",385 - Edessa TV
-#EXTVLCOPT:network-caching=1000
-https://canli.edessatv.com/hls/stream.m3u8
-
-
-
-
--1 tvg-chno="387" tvg-name="ERTV" group-title="Regionais",387 - ERTV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-
-
-
-
--1 tvg-chno="388" tvg-name="Erzurum Web TV" group-title="Regionais",388 - Erzurum Web TV
-#EXTVLCOPT:network-caching=1000
-https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
-
-
-
-
--1 tvg-chno="389" tvg-name="ES TV" group-title="Regionais",389 - ES TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
-
-
-
-
--1 tvg-chno="390" tvg-name="ETV Kayseri" group-title="Regionais",390 - ETV Kayseri
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
-
-
-
-
--1 tvg-chno="391" tvg-name="ETV Manisa" group-title="Regionais",391 - ETV Manisa
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="417" tvg-name="Finans Turk TV" group-title="Regionais",417 - Finans Turk TV
-#EXTVLCOPT:network-caching=1000
-https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-
-
-
-
--1 tvg-chno="423" tvg-name="Guneydogu TV" group-title="Regionais",423 - Guneydogu TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="431" tvg-name="Hunat TV" group-title="Regionais",431 - Hunat TV (1)
-#EXTVLCOPT:network-caching=1000
-https://59cba4d34b678.streamlock.net/canlitv/hunattv/playlist.m3u8
-
-
-
-
--1 tvg-chno="432" tvg-name="Hunat TV" group-title="Regionais",432 - Hunat TV (2)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
-
-
-
-
--1 tvg-chno="433" tvg-name="Icel TV" group-title="Regionais",433 - Icel TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="436" tvg-name="Kanal 12" group-title="Regionais",436 - Kanal 12
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
-
-
-
-
--1 tvg-chno="437" tvg-name="Kanal 15" group-title="Regionais",437 - Kanal 15
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
-
-
-
-
--1 tvg-chno="438" tvg-name="Kanal 23" group-title="Regionais",438 - Kanal 23 (1)
-#EXTVLCOPT:network-caching=1000
-https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
-
-
-
-
--1 tvg-chno="439" tvg-name="Kanal 23" group-title="Regionais",439 - Kanal 23 (2)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8
-
-
-
-
--1 tvg-chno="440" tvg-name="Kanal 26" group-title="Regionais",440 - Kanal 26
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
-
-
-
-
--1 tvg-chno="441" tvg-name="Kanal 3" group-title="Regionais",441 - Kanal 3 (1)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
-
-
-
-
--1 tvg-chno="442" tvg-name="Kanal 3" group-title="Regionais",442 - Kanal 3 (2)
-#EXTVLCOPT:network-caching=1000
-https://waw2.artiyerelmedya.net/kanal3/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="443" tvg-name="Kanal 3" group-title="Regionais",443 - Kanal 3 (3)
-#EXTVLCOPT:network-caching=1000
-http://stream.taksimbilisim.com:1935/kanal3/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="444" tvg-name="Kanal 3" group-title="Regionais",444 - Kanal 3 (4)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8
-
-
-
-
--1 tvg-chno="445" tvg-name="Kanal 32" group-title="Regionais",445 - Kanal 32
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="446" tvg-name="Kanal 33" group-title="Regionais",446 - Kanal 33
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="447" tvg-name="Kanal 34" group-title="Regionais",447 - Kanal 34
-#EXTVLCOPT:network-caching=1000
-https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8
-
-
-
-
--1 tvg-chno="448" tvg-name="Kanal 58" group-title="Regionais",448 - Kanal 58
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
-
-
-
-
--1 tvg-chno="457" tvg-name="Kanal Firat" group-title="Regionais",457 - Kanal Firat
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-
-
-
-
--1 tvg-chno="458" tvg-name="Kanal V" group-title="Regionais",458 - Kanal V
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
-
-
-
-
--1 tvg-chno="459" tvg-name="Kay TV" group-title="Regionais",459 - Kay TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
-
-
-
-
--1 tvg-chno="460" tvg-name="Kent Turk" group-title="Regionais",460 - Kent Turk (1)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
-
-
-
-
--1 tvg-chno="461" tvg-name="Kent Turk" group-title="Regionais",461 - Kent Turk (2)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_38kenttv/38kenttv/playlist.m3u8
-
-
-
-
--1 tvg-chno="462" tvg-name="Kocaeli TV" group-title="Regionais",462 - Kocaeli TV
-#EXTVLCOPT:network-caching=1000
-https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="463" tvg-name="Konya Olay TV" group-title="Regionais",463 - Konya Olay TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
-
-
-
-
--1 tvg-chno="470" tvg-name="Life TV" group-title="Regionais",470 - Life TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-
-
-
-
--1 tvg-chno="471" tvg-name="Line TV" group-title="Regionais",471 - Line TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="484" tvg-name="MaviKaradeniz TV" group-title="Regionais",484 - MaviKaradeniz TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
-
-
-
-
--1 tvg-chno="485" tvg-name="Meltem TV" group-title="Regionais",485 - Meltem TV
-#EXTVLCOPT:network-caching=1000
-https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
-
-
-
-
--1 tvg-chno="486" tvg-name="Mercan TV" group-title="Regionais",486 - Mercan TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-
-
-
-
--1 tvg-chno="492" tvg-name="MTurk TV" group-title="Regionais",492 - MTurk TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="503" tvg-name="On4 TV" group-title="Regionais",503 - On4 TV
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="504" tvg-name="Pati TV" group-title="Regionais",504 - Pati TV
-#EXTVLCOPT:network-caching=1000
-https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
-
-
-
-
--1 tvg-chno="535" tvg-name="Sun RTV" group-title="Regionais",535 - Sun RTV (1)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
-
-
-
-
--1 tvg-chno="536" tvg-name="Sun RTV" group-title="Regionais",536 - Sun RTV (2)
-#EXTVLCOPT:network-caching=1000
-https://tr.socialsmart.tv/suntv/bant1/chunks.m3u8
-
-
-
-
--1 tvg-chno="537" tvg-name="TBMM TV" group-title="Regionais",537 - TBMM TV
-#EXTVLCOPT:network-caching=1000
-https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-
-
-
-
--1 tvg-chno="539" tvg-name="Tempo TV" group-title="Regionais",539 - Tempo TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
-
-
-
-
--1 tvg-chno="543" tvg-name="Tivi 6" group-title="Regionais",543 - Tivi 6
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
-
-
-
-
--1 tvg-chno="546" tvg-name="Ton TV" group-title="Regionais",546 - Ton TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
-
-
-
-
--1 tvg-chno="566" tvg-name="TV 1" group-title="Regionais",566 - TV 1
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="567" tvg-name="TV 264" group-title="Regionais",567 - TV 264
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="568" tvg-name="TV 4" group-title="Regionais",568 - TV 4
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
-
-
-
-
--1 tvg-chno="569" tvg-name="TV 41" group-title="Regionais",569 - TV 41 (1)
-#EXTVLCOPT:network-caching=1000
-http://stream.taksimbilisim.com:1935/tv41/bant1/TV41.m3u8
-
-
-
-
--1 tvg-chno="570" tvg-name="TV 41" group-title="Regionais",570 - TV 41 (2)
-#EXTVLCOPT:network-caching=1000
-http://stream.taksimbilisim.com:1935/tv41/smil:tv41.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="571" tvg-name="TV 41" group-title="Regionais",571 - TV 41 (3)
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8
-
-
-
-
--1 tvg-chno="572" tvg-name="TV 42" group-title="Regionais",572 - TV 42
-#EXTVLCOPT:network-caching=1000
-https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8
-
-
-
-
--1 tvg-chno="573" tvg-name="TV 52" group-title="Regionais",573 - TV 52
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="574" tvg-name="TV Den" group-title="Regionais",574 - TV Den
-#EXTVLCOPT:network-caching=1000
-http://canli.tvden.com.tr/hls/live.m3u8
-
-
-
-
--1 tvg-chno="578" tvg-name="Urfa Natik TV" group-title="Regionais",578 - Urfa Natik TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
-
-
-
-
--1 tvg-chno="579" tvg-name="Van 65 TV" group-title="Regionais",579 - Van 65 TV
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
-
-
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="197" tvg-logo="" group-title="Canais Internacionais" tvg-name="129 - Euro Star TV",197 - Euro Star TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4507,8 +1769,6 @@ https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/index.m3u8?st=HCg4SD7b4VrSUb9N5j54CQ&e=1796094669
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="198" tvg-logo="" group-title="Canais Internacionais" tvg-name="130 - Mekameleen TV",198 - Mekameleen TV
@@ -4520,8 +1780,6 @@ https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/i
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="199" tvg-logo="" group-title="Canais Internacionais" tvg-name="131 - Almahriah TV",199 - Almahriah TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4529,8 +1787,6 @@ https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000_480p
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://starmenajo.com/hls/almahriah/index.m3u8?checkedby:iptvcat.net
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="200" tvg-logo="" group-title="Canais Internacionais" tvg-name="132 - Elsharq TV",200 - Elsharq TV
@@ -4542,8 +1798,6 @@ https://starmenajo.com/hls/almahriah/index.m3u8?checkedby:iptvcat.net
 https://mn-nl.mncdn.com/elsharq_live/live/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="KanalAvrupa.tr" tvg-chno="201" tvg-logo="" group-title="Canais Internacionais" tvg-name="133 - Kanal Avrupa",201 - Kanal Avrupa
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4551,8 +1805,6 @@ https://mn-nl.mncdn.com/elsharq_live/live/playlist_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v3a1/mono_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="202" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="Canais Internacionais" tvg-name="134 - Syria TV",202 - Syria TV
@@ -4564,8 +1816,6 @@ http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v3a1/mono_480p.m3u8
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_480p/chunks_dvr.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="203" tvg-logo="" group-title="Canais Internacionais" tvg-name="135 - Balkan Türk",203 - Balkan Türk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4573,8 +1823,6 @@ https://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_480p/
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.euromediacenter.com/balkanturktv/index_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="ThaqalaynTV.tr" tvg-chno="204" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="Canais Internacionais" tvg-name="136 - Thaqalayn TV",204 - Thaqalayn TV
@@ -4586,8 +1834,6 @@ https://live.euromediacenter.com/balkanturktv/index_480p.m3u8
 http://62.60.207.173:8080/hls/thaqalayn/1_2/index_480p.m3u8?tkn=751218219
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="205" tvg-logo="" group-title="Canais Internacionais" tvg-name="137 - RTG International",205 - RTG International
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4595,8 +1841,6 @@ http://62.60.207.173:8080/hls/thaqalayn/1_2/index_480p.m3u8?tkn=751218219
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 http://213.91.179.28:8000/play/a0bw
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="206" tvg-logo="" group-title="Canais Internacionais" tvg-name="138 - MC EU TV",206 - MC EU TV
@@ -4608,8 +1852,6 @@ http://213.91.179.28:8000/play/a0bw
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="207" tvg-logo="" group-title="Canais Internacionais" tvg-name="139 - Persiana Türkiye",207 - Persiana Türkiye
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4617,8 +1859,6 @@ https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://turkhls.persiana.live/hls/stream_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="208" tvg-logo="" group-title="Canais Internacionais" tvg-name="140 - INTV Australia",208 - INTV Australia
@@ -4630,8 +1870,6 @@ https://turkhls.persiana.live/hls/stream_480p.m3u8
 http://tv1.intv.mk:1935/live/intv/index_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="209" tvg-logo="https://isvicretv.com/upload/tema/20150623__1150018573.jpg" group-title="Canais Internacionais" tvg-name="141 - İSVİÇRE TV",209 - İSVİÇRE TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4639,8 +1877,6 @@ http://tv1.intv.mk:1935/live/intv/index_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://i41.ozelip.com:3269/hybrid/play_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="210" tvg-logo="" group-title="Canais Internacionais" tvg-name="142 - JÎN TV",210 - JÎN TV
@@ -4652,8 +1888,6 @@ https://i41.ozelip.com:3269/hybrid/play_480p.m3u8
 https://live.jintv.org/medialive/jintv_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="211" tvg-logo="" group-title="Canais Internacionais" tvg-name="143 - 4U Family (persa)",211 - 4U Family (persa)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4661,8 +1895,6 @@ https://live.jintv.org/medialive/jintv_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://familyhls.4utv.live/hls/stream_480p.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="212" tvg-logo="https://logo.huhu.to/logo?c=550515719.png" group-title="Canais Internacionais" tvg-name="144 - Luys TV",212 - Luys TV
@@ -4674,8 +1906,6 @@ https://familyhls.4utv.live/hls/stream_480p.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist_480p.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="213" tvg-logo="https://i.imgur.com/dEfI2M9.png" group-title="Canais Internacionais" tvg-name="145 - TRT Arabi",213 - TRT Arabi
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4683,8 +1913,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trtarabi.medya.trt.com.tr/master_480.m3u8
-
-
 
 
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="TRTAvaz.tr" tvg-chno="214" tvg-logo="https://logo.huhu.to/logo?c=691149597.png" group-title="Canais Internacionais" tvg-name="146 - TRT Avaz",214 - TRT Avaz
@@ -4696,8 +1924,6 @@ https://tv-trtarabi.medya.trt.com.tr/master_480.m3u8
 https://tv-trtavaz.medya.trt.com.tr/master_480.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="215" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-kurdi-tr.png" group-title="Canais Internacionais" tvg-name="147 - TRT Kurdî",215 - TRT Kurdî
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4707,8 +1933,6 @@ https://tv-trtavaz.medya.trt.com.tr/master_480.m3u8
 https://tv-trtkurdi.medya.trt.com.tr/master_480.m3u8
 
 
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="216" tvg-logo="https://logo.huhu.to/logo?c=4098093256.png" group-title="Canais Internacionais" tvg-name="148 - TRT Türk",216 - TRT Türk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -4716,199 +1940,5 @@ https://tv-trtkurdi.medya.trt.com.tr/master_480.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trtturk.medya.trt.com.tr/master_480.m3u8
-
-
-
-
-0 tvg-chno="217" tvg-country="TR" tvg-logo="" group-title="Canais Internacionais",217 - 1TV GEO
-https://tv.cdn.xsg.ge/gpb-1tv/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
-
-
-
-
-0 tvg-chno="219" tvg-country="TR" tvg-logo="" group-title="Canais Internacionais",219 - AFN MUSIC IRAN
-https://bozztv.com/1gbw5/tintv2/tintv2/chunklist.m3u8?checkedby:iptvcat.net
-
-
-
-
-0 tvg-chno="225" tvg-country="TR" tvg-logo="https://i.imgur.com/o26IDy4.png" group-title="Canais Internacionais",225 - VTV (720p) [Not 24/7]
-https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8?checkedby:iptvcat.net
-
-
-
-
--1 tvg-chno="234" tvg-name="Almahriah TV" group-title="Canais Internacionais",234 - Almahriah TV
-#EXTVLCOPT:network-caching=1000
-https://starmenajo.com/hls/almahriah/index.m3u8
-
-
-
-
--1 tvg-chno="280" tvg-name="Luys TV" group-title="Canais Internacionais",280 - Luys TV
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="292" tvg-name="Persiana Türkiye" group-title="Canais Internacionais",292 - Persiana Türkiye
-#EXTVLCOPT:network-caching=1000
-https://turkhls.persiana.live/hls/stream.m3u8
-
-
-
-
--1 tvg-chno="300" tvg-name="Sat7 Türk" group-title="Canais Internacionais",300 - Sat7 Türk
-#EXTVLCOPT:network-caching=1000
-https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
-
-
-
-
--1 tvg-chno="308" tvg-name="TRT 3" group-title="Canais Internacionais",308 - TRT 3
-#EXTVLCOPT:network-caching=1000
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243
-
-
-
-
--1 tvg-chno="317" tvg-name="TürkHaber" group-title="Canais Internacionais",317 - TürkHaber
-#EXTVLCOPT:network-caching=1000
-https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
-
-
-
-
--1 tvg-chno="330" tvg-name="Ada TV" group-title="Canais Internacionais",330 - Ada TV
-#EXTVLCOPT:network-caching=1000
-https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
-
-
-
-
--1 tvg-chno="344" tvg-name="Automoto la chaine" group-title="Canais Internacionais",344 - Automoto la chaine
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="466" tvg-name="Kurdistan TV" group-title="Canais Internacionais",466 - Kurdistan TV
-#EXTVLCOPT:network-caching=1000
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="481" tvg-name="Luys TV" group-title="Canais Internacionais",481 - Luys TV
-#EXTVLCOPT:network-caching=1000
-https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
-
-
-
-
--1 tvg-chno="482" tvg-name="Manas TV" group-title="Canais Internacionais",482 - Manas TV (1)
-#EXTVLCOPT:network-caching=1000
-http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=0
-
-
-
-
--1 tvg-chno="483" tvg-name="Manas TV" group-title="Canais Internacionais",483 - Manas TV (2)
-#EXTVLCOPT:network-caching=1000
-http://212.42.111.152:8080/hls/manas.m3u8
-
-
-
-
--1 tvg-chno="505" tvg-name="Persiana Turkiye" group-title="Canais Internacionais",505 - Persiana Turkiye
-#EXTVLCOPT:network-caching=1000
-https://turkhls.persiana.live/hls/stream.m3u8
-
-
-
-
--1 tvg-chno="517" tvg-name="RTG TV" group-title="Canais Internacionais",517 - RTG TV (1)
-#EXTVLCOPT:network-caching=1000
-http://46.53.200.153:7777/play/a00u/index.m3u8
-
-
-
-
--1 tvg-chno="518" tvg-name="RTG TV" group-title="Canais Internacionais",518 - RTG TV (2)
-#EXTVLCOPT:network-caching=1000
-http://s7.merlive.am/rtgtv/index.m3u8
-
-
-
-
--1 tvg-chno="519" tvg-name="RTG TV" group-title="Canais Internacionais",519 - RTG TV (3)
-#EXTVLCOPT:network-caching=1000
-http://stream.mcquack.net/164/index.m3u8
-
-
-
-
--1 tvg-chno="520" tvg-name="RTG TV" group-title="Canais Internacionais",520 - RTG TV (4)
-#EXTVLCOPT:network-caching=1000
-http://31.148.48.15/RTG_HD/index.m3u8
-
-
-
-
--1 tvg-chno="521" tvg-name="RTG TV" group-title="Canais Internacionais",521 - RTG TV (5)
-#EXTVLCOPT:network-caching=1000
-http://31.148.48.15/RTG/index.m3u8
-
-
-
-
--1 tvg-chno="549" tvg-name="TRT 3" group-title="Canais Internacionais",549 - TRT 3 (1)
-#EXTVLCOPT:network-caching=1000
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243
-
-
-
-
--1 tvg-chno="550" tvg-name="TRT 3" group-title="Canais Internacionais",550 - TRT 3 (2)
-#EXTVLCOPT:network-caching=1000
-https://tv-trt3.live.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="551" tvg-name="TRT Arabi" group-title="Canais Internacionais",551 - TRT Arabi
-#EXTVLCOPT:network-caching=1000
-https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="552" tvg-name="TRT Avaz" group-title="Canais Internacionais",552 - TRT Avaz
-#EXTVLCOPT:network-caching=1000
-https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="562" tvg-name="TRT Turk" group-title="Canais Internacionais",562 - TRT Turk (1)
-#EXTVLCOPT:network-caching=1000
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
-
-
-
-
--1 tvg-chno="563" tvg-name="TRT Turk" group-title="Canais Internacionais",563 - TRT Turk (2)
-#EXTVLCOPT:network-caching=1000
-https://tv-trtturk.medya.trt.com.tr/master.m3u8
-
-
-
-
--1 tvg-chno="565" tvg-name="Turksat Tanitim" group-title="Canais Internacionais",565 - Turksat Tanitim
-#EXTVLCOPT:network-caching=1000
-http://176.65.153.26:6004/play/a02s/index.m3u8
-
 
 
