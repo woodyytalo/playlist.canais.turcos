@@ -1,0 +1,55 @@
+name: Remover pasta original após cópia das logos
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "remover-pasta-original-logos.trigger"
+
+permissions:
+  contents: write
+
+jobs:
+  remover-original:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout da branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Confirmar cópia completa e remover origem
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_dir="logos-turcas-catalogo/LOGOS-EXTRAIDAS-DAS-PLAYLISTS"
+          target_dir="logos-extraidas"
+
+          test -d "$source_dir"
+          test -d "$target_dir"
+
+          source_count=$(find "$source_dir" -type f | wc -l)
+          target_count=$(find "$target_dir" -type f | wc -l)
+
+          echo "Arquivos na origem: $source_count"
+          echo "Arquivos na cópia: $target_count"
+
+          test "$source_count" -gt 0
+          test "$source_count" -eq "$target_count"
+
+          rm -rf "$source_dir"
+          test ! -e "$source_dir"
+
+      - name: Publicar remoção da pasta original
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- "logos-turcas-catalogo/LOGOS-EXTRAIDAS-DAS-PLAYLISTS"
+          if git diff --cached --quiet; then
+            echo "Nenhuma remoção para publicar."
+            exit 0
+          fi
+          git commit -m "Remover pasta original de logos extraídas"
+          git push
