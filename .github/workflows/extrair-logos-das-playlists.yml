@@ -1,10 +1,12 @@
-name: Extrair logos das outras listas M3U
+name: Extrair logos dos backups para pasta independente
 on:
   workflow_dispatch:
   push:
+    branches:
+      - "github/workflows/atualizar-logos.yml"
     paths:
-      - "scripts/extrair_logos_das_playlists.py"
-      - ".github/workflows/extrair-logos-das-playlists.yml"
+      - "scripts/extrair_logos_backups_1_2.py"
+      - "extrair-logos-backups.trigger"
 jobs:
   extrair:
     runs-on: ubuntu-latest
@@ -13,23 +15,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: github/workflows/atualizar-logos.yml
-          fetch-depth: 1
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Instalar dependências
-        run: pip install pillow cairosvg
-      - name: Extrair logos
-        run: python scripts/extrair_logos_das_playlists.py
-      - name: Salvar pasta no repositório
+          ref: "github/workflows/atualizar-logos.yml"
+      - name: Extrair logos dos backups 1 e 2
+        run: python scripts/extrair_logos_backups_1_2.py
+      - name: Salvar na pasta independente
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add logos-turcas-catalogo/LOGOS-EXTRAIDAS-DAS-PLAYLISTS
+          git add -- logos-extraidas/backup-1 logos-extraidas/backup-2 logos-extraidas/RELATORIO-BACKUPS-1-E-2.csv
           if git diff --cached --quiet; then
             echo "Nenhuma alteração para salvar."
           else
-            git commit -m "Adicionar logos extraídas das outras listas M3U"
-            git push
+            git commit -m "Adicionar logos dos backups 1 e 2 à pasta independente"
+            git push origin HEAD:github/workflows/atualizar-logos.yml
           fi
