@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-01 02:03 UTC
+- Executado em: 2026-12-01 02:11 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **216**
 - URLs únicas: **216**
@@ -10,9 +10,9 @@
 | Resultado | Quantidade |
 |---|---:|
 | ACESSÍVEL NO AMBIENTE DO TESTE | 111 |
-| LINK NÃO ENCONTRADO (404) | 68 |
+| LINK NÃO ENCONTRADO (404) | 67 |
 | FALHA DE CONEXÃO (URLError) | 27 |
-| ERRO HTTP 500 | 4 |
+| ERRO HTTP 500 | 5 |
 | ACESSO NEGADO — possível restrição regional ou autorização | 3 |
 | ERRO HTTP 400 | 1 |
 | ERRO HTTP 503 | 1 |
@@ -103,7 +103,7 @@
 | 79 - Love Nature | \`mumbai-edge.smartplaytv.in\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 80 - 1Mus | \`hz1.teleport.cc\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 81 - 30A Music | \`30a-tv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 82 - Dream Türk | \`live.duhnet.tv\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 82 - Dream Türk | \`live.duhnet.tv\` | ERRO HTTP 500 | 500 |
 | 83 - TMB TV | \`str.yodacdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 84 - Med Müzik | \`54.36.110.140\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 85 - Play TV | \`web.onair-radio.eu\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
