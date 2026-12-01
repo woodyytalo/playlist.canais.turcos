@@ -114,7 +114,7 @@ def main() -> int:
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     temp_output = output_path.with_suffix(output_path.suffix + ".tmp")
-    tree.write(temp_output, encoding="utf-8", xml_declaration=True)
+    ET.ElementTree(root).write(temp_output, encoding="utf-8", xml_declaration=True)
     temp_output.replace(output_path)
 
     report = {
