@@ -39,10 +39,11 @@ jobs:
 
       - name: Coletar programação das fontes turcas
         working-directory: /tmp/iptv-org-epg
-        run: >
+        run: |
+          mkdir -p /tmp/iptv-org-sources
           npm run grab --- 
           --sites=digiturk.com.tr,dsmart.com.tr,tvplus.com.tr,turksatkablo.com.tr
-          --output=/tmp/iptv-org-source-guide.xml
+          --output=/tmp/iptv-org-sources/{site}.xml
           --days=7
           --maxConnections=5
 
