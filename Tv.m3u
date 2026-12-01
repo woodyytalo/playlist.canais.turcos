@@ -1138,16 +1138,6 @@ https://ekoltv-live.ercdn.net/ekolsport/ekolsport_480p.m3u8
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
 
 
-#EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-chno="115" tvg-logo="https://logo.huhu.to/logo?c=2307325429.png" group-title="Esporte" tvg-name="108 - Eurosport 2",115 - Eurosport 2
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:network-caching=3000
-#EXTVLCOPT:adaptive-maxheight=1080
-#EXTVLCOPT:adaptive-maxheight=720
-#EXTVLCOPT:adaptive-maxheight=480
-#EXTVLCOPT:adaptive-maxheight=360
-http://213.91.179.28:8000/play/a04b
-
-
 #EXTINF:0 tvg-country="TR" tvg-language="Turkish" tvg-id="AlZahraTVTurkic.tr" tvg-chno="116" tvg-logo="" group-title="Religiosos" tvg-name="113 - Al Zahra TV Turkic",116 - Al Zahra TV Turkic
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
