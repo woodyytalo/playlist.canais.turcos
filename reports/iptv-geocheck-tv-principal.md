@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-01 13:56 UTC
+- Executado em: 2026-12-01 13:59 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **215**
 - URLs únicas: **212**
@@ -9,8 +9,8 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| LINK NÃO ENCONTRADO (404) | 129 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 61 |
+| LINK NÃO ENCONTRADO (404) | 128 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 62 |
 | FALHA DE CONEXÃO (URLError) | 17 |
 | ACESSO NEGADO — possível restrição regional ou autorização | 3 |
 | FALHA DE CONEXÃO (ConnectionResetError) | 2 |
@@ -50,7 +50,7 @@
 | 26 - Halk TV | \`halktv.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 27 - İlke TV | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 28 - NTV | \`dogus-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 29 - TELE1 | \`tele1-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 29 - TELE1 | \`tele1-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 30 - TGRT Haber | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 31 - TRT Haber | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 32 - TRT World | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
