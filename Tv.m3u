@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://epg.tvcdn.net/guide/tr-guide.xml" x-tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR"
 
 
-#EXTINF:0 tvg-chno="1" tvg-logo="https://logo.huhu.to/logo?c=3820420855.png" group-title="Infantis" tvg-name="1 - BabyTV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",1 - BabyTV
+#EXTINF:0 tvg-id="babytv.tr" tvg-chno="1" tvg-logo="https://logo.huhu.to/logo?c=3820420855.png" group-title="Infantis" tvg-name="1 - BabyTV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",1 - BabyTV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -11,7 +11,7 @@
 https://kool.ws/vavoo-iptv/play/175831345619066ec797e8
 
 
-#EXTINF:0 tvg-chno="2" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/cartoon-network-turkiye.svg" group-title="Infantis" tvg-name="2 - Cartoon Network Türkiye" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",2 - Cartoon Network Türkiye
+#EXTINF:0 tvg-id="cartoonnetworkturkiye.tr" tvg-chno="2" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/cartoon-network-turkiye.svg" group-title="Infantis" tvg-name="2 - Cartoon Network Türkiye" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",2 - Cartoon Network Türkiye
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -41,7 +41,7 @@ https://kool.ws/vavoo-iptv/play/1127812993db2157455261
 https://kool.ws/vavoo-iptv/play/2831274809469fb72ac81c
 
 
-#EXTINF:0 tvg-chno="5" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/spacetoon-turkiye.svg" group-title="Infantis" tvg-name="5 - Spacetoon Türkiye" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",5 - Spacetoon Türkiye
+#EXTINF:0 tvg-id="spacetoonturkiye.tr" tvg-chno="5" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/spacetoon-turkiye.svg" group-title="Infantis" tvg-name="5 - Spacetoon Türkiye" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",5 - Spacetoon Türkiye
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -71,7 +71,7 @@ https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 https://kool.ws/vavoo-iptv/play/1101849390824792e0390b
 
 
-#EXTINF:0 tvg-chno="8" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/zarok-tv-tr.png" group-title="Infantis" tvg-name="8 - Zarok TV Kurmanji" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",8 - Zarok TV Kurmanji
+#EXTINF:0 tvg-id="zaroktvkurmanji.tr" tvg-chno="8" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/zarok-tv-tr.png" group-title="Infantis" tvg-name="8 - Zarok TV Kurmanji" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",8 - Zarok TV Kurmanji
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -81,7 +81,7 @@ https://kool.ws/vavoo-iptv/play/1101849390824792e0390b
 https://zindikurmanci.zaroktv.com.tr/hls/stream_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="9" tvg-logo="https://i.postimg.cc/g0fvZH6Q/Zarok-200.jpg" group-title="Infantis" tvg-name="9 - Zarok TV Sorani" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",9 - Zarok TV Sorani
+#EXTINF:0 tvg-id="zaroktvsorani.tr" tvg-chno="9" tvg-logo="https://i.postimg.cc/g0fvZH6Q/Zarok-200.jpg" group-title="Infantis" tvg-name="9 - Zarok TV Sorani" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",9 - Zarok TV Sorani
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -91,7 +91,7 @@ https://zindikurmanci.zaroktv.com.tr/hls/stream_480p.m3u8
 https://zindisorani.zaroktv.com.tr/hls/stream_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="10" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/babyfirst-tv.svg" group-title="Infantis" tvg-name="10 - BabyFirst TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",10 - BabyFirst TV
+#EXTINF:0 tvg-id="babyfirsttv.tr" tvg-chno="10" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/babyfirst-tv.svg" group-title="Infantis" tvg-name="10 - BabyFirst TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",10 - BabyFirst TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -161,7 +161,7 @@ https://kool.ws/vavoo-iptv/play/3030241554f63b28d76ab2
 https://kool.ws/vavoo-iptv/play/2238665354014ee25dcf7
 
 
-#EXTINF:0 tvg-chno="17" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bloomberg-ht-tr.png" group-title="Notícias" tvg-name="17 - Bloomberg HT 2" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",17 - Bloomberg HT 2
+#EXTINF:0 tvg-id="bloomberght2.tr" tvg-chno="17" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bloomberg-ht-tr.png" group-title="Notícias" tvg-name="17 - Bloomberg HT 2" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",17 - Bloomberg HT 2
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -481,7 +481,7 @@ https://kool.ws/vavoo-iptv/play/4559304258567c5d6cd2a
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 
 
-#EXTINF:0 tvg-chno="49" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Entretenimento" tvg-name="49 - Bi Kanal" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",49 - Bi Kanal
+#EXTINF:0 tvg-id="bikanal.tr" tvg-chno="49" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Entretenimento" tvg-name="49 - Bi Kanal" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",49 - Bi Kanal
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -621,7 +621,7 @@ https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
 https://kool.ws/vavoo-iptv/play/16568633748bbdabdeb1d2
 
 
-#EXTINF:0 tvg-chno="63" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/tabii.svg" group-title="Entretenimento" tvg-name="63 - Tabii" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",63 - Tabii
+#EXTINF:0 tvg-id="tabii.tr" tvg-chno="63" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/tabii.svg" group-title="Entretenimento" tvg-name="63 - Tabii" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",63 - Tabii
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -631,7 +631,7 @@ https://kool.ws/vavoo-iptv/play/16568633748bbdabdeb1d2
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_480p.m3u8?sid=yoAHas4-h0yTN6NtBHZwpw&bvr_flags=10&bvr_ch=tabiitv&bvr_bw=1000000
 
 
-#EXTINF:0 tvg-chno="64" tvg-logo="https://i.imgur.com/UBoBYUI.png" group-title="Entretenimento" tvg-name="64 - BBC First Türkiye" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",64 - BBC First Türkiye
+#EXTINF:0 tvg-id="bbcfirstturkiye.tr" tvg-chno="64" tvg-logo="https://i.imgur.com/UBoBYUI.png" group-title="Entretenimento" tvg-name="64 - BBC First Türkiye" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",64 - BBC First Türkiye
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -661,7 +661,7 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0_480p
 https://mn-nl.mncdn.com/blutv_tlc_dvr/live_720p2000000/index.m3u8
 
 
-#EXTINF:0 tvg-chno="67" tvg-logo="https://i.imgur.com/CRBfZi4.png" group-title="Cultura e Educação" tvg-name="67 - TRT EBA Ortaokul" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",67 - TRT EBA Ortaokul
+#EXTINF:0 tvg-id="trtebaortaokul.tr" tvg-chno="67" tvg-logo="https://i.imgur.com/CRBfZi4.png" group-title="Cultura e Educação" tvg-name="67 - TRT EBA Ortaokul" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",67 - TRT EBA Ortaokul
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -671,7 +671,7 @@ https://mn-nl.mncdn.com/blutv_tlc_dvr/live_720p2000000/index.m3u8
 https://kool.ws/vavoo-iptv/play/17020398633aafc0a6bc
 
 
-#EXTINF:0 tvg-chno="68" tvg-logo="https://i.imgur.com/1uoP10V.png" group-title="Entretenimento" tvg-name="68 - Finest TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",68 - Finest TV
+#EXTINF:0 tvg-id="finesttv.tr" tvg-chno="68" tvg-logo="https://i.imgur.com/1uoP10V.png" group-title="Entretenimento" tvg-name="68 - Finest TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",68 - Finest TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -691,7 +691,7 @@ https://kool.ws/vavoo-iptv/play/2663765748ad351c6aadb3
 https://kool.ws/vavoo-iptv/play/3124431103898180a5f0f6
 
 
-#EXTINF:0 tvg-chno="70" tvg-logo="https://i.ibb.co/HV0x9JZ/fashion-one.png" group-title="Estilo de Vida" tvg-name="70 - Fashion One" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",70 - Fashion One
+#EXTINF:0 tvg-id="fashionone.tr" tvg-chno="70" tvg-logo="https://i.ibb.co/HV0x9JZ/fashion-one.png" group-title="Estilo de Vida" tvg-name="70 - Fashion One" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",70 - Fashion One
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -701,7 +701,7 @@ https://kool.ws/vavoo-iptv/play/3124431103898180a5f0f6
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/playlist_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="71" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mor-tv.svg" group-title="Entretenimento" tvg-name="71 - MOR TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",71 - MOR TV
+#EXTINF:0 tvg-id="mortv.tr" tvg-chno="71" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mor-tv.svg" group-title="Entretenimento" tvg-name="71 - MOR TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",71 - MOR TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -758,7 +758,7 @@ https://kool.ws/vavoo-iptv/play/1495761327668bcd5072dc
 https://live.artidijitalmedya.com/artidijital_cine1/cine1/playlist.m3u8
 
 
-#EXTINF:0 tvg-chno="77" tvg-logo="https://www.lyngsat.com/logo/tv/gg/grand-cinema.png" group-title="Filmes" tvg-name="77 - Grand Cinema" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",77 - Grand Cinema
+#EXTINF:0 tvg-id="grandcinema.tr" tvg-chno="77" tvg-logo="https://www.lyngsat.com/logo/tv/gg/grand-cinema.png" group-title="Filmes" tvg-name="77 - Grand Cinema" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",77 - Grand Cinema
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -768,7 +768,7 @@ https://live.artidijitalmedya.com/artidijital_cine1/cine1/playlist.m3u8
 https://gcinemahls.wns.live/hls/stream.m3u8
 
 
-#EXTINF:0 tvg-chno="78" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/arzu-film.svg" group-title="Filmes" tvg-name="78 - Arzu Film" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",78 - Arzu Film
+#EXTINF:0 tvg-id="arzufilm.tr" tvg-chno="78" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/arzu-film.svg" group-title="Filmes" tvg-name="78 - Arzu Film" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",78 - Arzu Film
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -778,7 +778,7 @@ https://gcinemahls.wns.live/hls/stream.m3u8
 https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796029881/ei/WekMa4KtB9PBsfIPv_K_uQ4/ip/3.42.157.118/id/GQ6t0cq2n2c.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr14---sn-qja5m5-5g.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/siu/1/bui/AZFAFb_HMPFvqgrAUB9Ea00olfy16mm-CmFPGQC3gR5Yh0nkLc_aFyN-VdnQ2nyyrVpVCBf3aA/spc/nfZ8ZulKqGOhmwTXlmXdDnQZf838Oc6yE-6LtdpVNRK_QMsqlhCkCL8TZkLy3p-DVQqtXUDUGVUL/vprv/1/ns/DUEN6k9Bdou4UCd_Qxe9_U8a/reg/0/playlist_type/DVR/met/1796008282,/mh/hw/mm/44/mn/sn-qja5m5-5g/ms/lva/mv/u/mvi/14/pl/17/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52338434/n/zY1ZlAF3qV0mXg/mt/1796007921/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,siu,bui,spc,vprv,ns,reg,playlist_type/sig/AE0s2JYwRAIgAlRF9kOiOdyORLVScGFd37zk6ekktzM2lLm56lyegvkCIE18NZZh84aNLfwHRSR9NvUD1Bla1t2mDYB6zlnVY89c/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgEyETyuqp3fO2gqUp7dXFcvKwiUYqmqi5vdgqrALKMeACIQCXL_P5mgXQDpjAXAF8jj-Lq9te0eAxh4ty9Jdur3HxLg%3D%3D/playlist/index.m3u8
 
 
-#EXTINF:0 tvg-chno="79" tvg-logo="https://logo.huhu.to/logo?c=2593800839.png" group-title="Documentários" tvg-name="79 - Love Nature" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",79 - Love Nature
+#EXTINF:0 tvg-id="lovenature.tr" tvg-chno="79" tvg-logo="https://logo.huhu.to/logo?c=2593800839.png" group-title="Documentários" tvg-name="79 - Love Nature" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",79 - Love Nature
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -788,7 +788,7 @@ https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796029881/ei/
 https://kool.ws/vavoo-iptv/play/259380083927b83aced3e1
 
 
-#EXTINF:0 tvg-chno="80" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/1mus.svg" group-title="Música" tvg-name="80 - 1Mus" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",80 - 1Mus
+#EXTINF:0 tvg-id="1mus.tr" tvg-chno="80" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/1mus.svg" group-title="Música" tvg-name="80 - 1Mus" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",80 - 1Mus
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -798,7 +798,7 @@ https://kool.ws/vavoo-iptv/play/259380083927b83aced3e1
 http://hz1.teleport.cc/HLS/HD_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="81" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/30a-music.svg" group-title="Música" tvg-name="81 - 30A Music" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",81 - 30A Music
+#EXTINF:0 tvg-id="30amusic.tr" tvg-chno="81" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/30a-music.svg" group-title="Música" tvg-name="81 - 30A Music" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",81 - 30A Music
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -838,7 +838,7 @@ https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-
 http://54.36.110.140/live3/live3.m3u8
 
 
-#EXTINF:0 tvg-chno="85" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/play-tv.svg" group-title="Música" tvg-name="85 - Play TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",85 - Play TV
+#EXTINF:0 tvg-id="playtv.tr" tvg-chno="85" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/play-tv.svg" group-title="Música" tvg-name="85 - Play TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",85 - Play TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -888,7 +888,7 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
 
 
-#EXTINF:0 tvg-chno="90" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_40.png" group-title="Música" tvg-name="90 - Power Dance TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",90 - Power Dance TV
+#EXTINF:0 tvg-id="powerdancetv.tr" tvg-chno="90" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_40.png" group-title="Música" tvg-name="90 - Power Dance TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",90 - Power Dance TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -898,7 +898,7 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8?checkedby:iptvcat.net
 
 
-#EXTINF:0 tvg-chno="91" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2559.png" group-title="Música" tvg-name="91 - Power Love TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",91 - Power Love TV
+#EXTINF:0 tvg-id="powerlovetv.tr" tvg-chno="91" tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2559.png" group-title="Música" tvg-name="91 - Power Love TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",91 - Power Love TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -938,7 +938,7 @@ https://kool.ws/vavoo-iptv/play/23327896342ed3e26f9f31
 http://dygvideo.dygdigital.com/live/hls/kralpop
 
 
-#EXTINF:0 tvg-chno="95" tvg-logo="https://i.ibb.co/HV0x9JZ/fashion-one.png" group-title="Música" tvg-name="95 - NR1 Fashion One" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",95 - NR1 Fashion One
+#EXTINF:0 tvg-id="nr1fashionone.tr" tvg-chno="95" tvg-logo="https://i.ibb.co/HV0x9JZ/fashion-one.png" group-title="Música" tvg-name="95 - NR1 Fashion One" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",95 - NR1 Fashion One
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -968,7 +968,7 @@ https://powerturk.blutv.com/blutv_powerturk/powerturk_sd.smil/playlist.m3u8
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 
 
-#EXTINF:0 tvg-chno="98" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/dost.svg" group-title="Música" tvg-name="98 - Dost" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",98 - Dost
+#EXTINF:0 tvg-id="dost.tr" tvg-chno="98" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/dost.svg" group-title="Música" tvg-name="98 - Dost" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",98 - Dost
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -978,7 +978,7 @@ https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 https://yayin.santraltr.com/hls/dost_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="99" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/company-tv.svg" group-title="Música" tvg-name="99 - Company TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",99 - Company TV
+#EXTINF:0 tvg-id="companytv.tr" tvg-chno="99" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/company-tv.svg" group-title="Música" tvg-name="99 - Company TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",99 - Company TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -988,7 +988,7 @@ https://yayin.santraltr.com/hls/dost_480p.m3u8
 https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/chunklist_w1608519565_b878000_slita_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="100" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/guclu-tv.svg" group-title="Música" tvg-name="100 - Güçlü TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",100 - Güçlü TV
+#EXTINF:0 tvg-id="guclutv.tr" tvg-chno="100" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/guclu-tv.svg" group-title="Música" tvg-name="100 - Güçlü TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",100 - Güçlü TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -998,7 +998,7 @@ https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/chunklist_w16
 https://yayin.santraltr.com/hls/zeynotv_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="101" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/now-70-s.svg" group-title="Música" tvg-name="101 - Now 70 s" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",101 - Now 70 s
+#EXTINF:0 tvg-id="now70s.tr" tvg-chno="101" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/now-70-s.svg" group-title="Música" tvg-name="101 - Now 70 s" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",101 - Now 70 s
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1008,7 +1008,7 @@ https://yayin.santraltr.com/hls/zeynotv_480p.m3u8
 https://lightning-now70s-samsungnz.amagi.tv/playlist480p.m3u8
 
 
-#EXTINF:0 tvg-chno="102" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/now-80-s.svg" group-title="Música" tvg-name="102 - Now 80 s" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",102 - Now 80 s
+#EXTINF:0 tvg-id="now80s.tr" tvg-chno="102" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/now-80-s.svg" group-title="Música" tvg-name="102 - Now 80 s" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",102 - Now 80 s
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1018,7 +1018,7 @@ https://lightning-now70s-samsungnz.amagi.tv/playlist480p.m3u8
 https://lightning-now80s-samsungnz.amagi.tv/playlist480p.m3u8
 
 
-#EXTINF:0 tvg-chno="103" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/now-rock.svg" group-title="Música" tvg-name="103 - NOW ROCK" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",103 - NOW ROCK
+#EXTINF:0 tvg-id="nowrock.tr" tvg-chno="103" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/now-rock.svg" group-title="Música" tvg-name="103 - NOW ROCK" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",103 - NOW ROCK
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1028,7 +1028,7 @@ https://lightning-now80s-samsungnz.amagi.tv/playlist480p.m3u8
 https://lightning-now90s-samsungnz.amagi.tv/playlist480p.m3u8
 
 
-#EXTINF:0 tvg-chno="104" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/iq-channel.svg" group-title="Música" tvg-name="104 - IQ Channel" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",104 - IQ Channel
+#EXTINF:0 tvg-id="iqchannel.tr" tvg-chno="104" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/iq-channel.svg" group-title="Música" tvg-name="104 - IQ Channel" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",104 - IQ Channel
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1038,7 +1038,7 @@ https://lightning-now90s-samsungnz.amagi.tv/playlist480p.m3u8
 https://rtmp.info/iqtv/envivo/playlist_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="105" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/toppop.svg" group-title="Música" tvg-name="105 - TopPop" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",105 - TopPop
+#EXTINF:0 tvg-id="toppop.tr" tvg-chno="105" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/toppop.svg" group-title="Música" tvg-name="105 - TopPop" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",105 - TopPop
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1048,7 +1048,7 @@ https://rtmp.info/iqtv/envivo/playlist_480p.m3u8
 https://yayin.santraltr.com/hls/toppop_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="106" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/retro-music-television.svg" group-title="Música" tvg-name="106 - Retro Music Television" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",106 - Retro Music Television
+#EXTINF:0 tvg-id="retromusictelevision.tr" tvg-chno="106" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/retro-music-television.svg" group-title="Música" tvg-name="106 - Retro Music Television" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",106 - Retro Music Television
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1088,7 +1088,7 @@ https://kool.ws/vavoo-iptv/play/81927269637ef82886825
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 
 
-#EXTINF:0 tvg-chno="110" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Esporte" tvg-name="110 - HT Spor TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",110 - HT Spor TV
+#EXTINF:0 tvg-id="htsportv.tr" tvg-chno="110" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Esporte" tvg-name="110 - HT Spor TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",110 - HT Spor TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1098,7 +1098,7 @@ https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 https://ciner.daioncdn.net/ht-spor/ht-spor_480p.m3u8?ex=0&sid=8wn2p2rpc61m&app=d5539841-018b-48b4-80fe-8bac2ffc3d5e&ce=2
 
 
-#EXTINF:0 tvg-chno="111" tvg-logo="https://tr.canlitv.watch/channels/tay-tv-izle.webp" group-title="Esporte" tvg-name="111 - TAY TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",111 - TAY TV
+#EXTINF:0 tvg-id="taytv.tr" tvg-chno="111" tvg-logo="https://tr.canlitv.watch/channels/tay-tv-izle.webp" group-title="Esporte" tvg-name="111 - TAY TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",111 - TAY TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1207,7 +1207,7 @@ https://kool.ws/vavoo-iptv/play/134482489061cbfbcb263a
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist/2_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="122" tvg-logo="https://logo.huhu.to/logo?c=4239242367.png" group-title="Religiosos" tvg-name="122 - Rehber TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",122 - Rehber TV
+#EXTINF:0 tvg-id="rehbertv.tr" tvg-chno="122" tvg-logo="https://logo.huhu.to/logo?c=4239242367.png" group-title="Religiosos" tvg-name="122 - Rehber TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",122 - Rehber TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1217,7 +1217,7 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist/2_
 https://kool.ws/vavoo-iptv/play/1959665596c53ccefb734a
 
 
-#EXTINF:0 tvg-chno="123" tvg-logo="https://logo.huhu.to/logo?c=4228046562.png" group-title="Religiosos" tvg-name="123 - Sat7 Türk" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",123 - Sat7 Türk
+#EXTINF:0 tvg-id="sat7turk.tr" tvg-chno="123" tvg-logo="https://logo.huhu.to/logo?c=4228046562.png" group-title="Religiosos" tvg-name="123 - Sat7 Türk" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",123 - Sat7 Türk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1257,7 +1257,7 @@ https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
 
 
-#EXTINF:0 tvg-chno="127" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/madinah-tv.svg" group-title="Religiosos" tvg-name="127 - MADINAH TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",127 - MADINAH TV
+#EXTINF:0 tvg-id="madinahtv.tr" tvg-chno="127" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/madinah-tv.svg" group-title="Religiosos" tvg-name="127 - MADINAH TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",127 - MADINAH TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1267,7 +1267,7 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-avc1_600000=2-mp4a_145600_ara=3_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="128" tvg-logo="https://i.ibb.co/ChhQT8b/Abn.png" group-title="Religiosos" tvg-name="128 - ABN TURKEY" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",128 - ABN TURKEY
+#EXTINF:0 tvg-id="abnturkey.tr" tvg-chno="128" tvg-logo="https://i.ibb.co/ChhQT8b/Abn.png" group-title="Religiosos" tvg-name="128 - ABN TURKEY" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",128 - ABN TURKEY
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1277,7 +1277,7 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-
 https://mediaserver.abnvideos.com/streams/turkish__discipleship_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="129" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/makkah-tv.svg" group-title="Religiosos" tvg-name="129 - Makkah TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",129 - Makkah TV
+#EXTINF:0 tvg-id="makkahtv.tr" tvg-chno="129" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/makkah-tv.svg" group-title="Religiosos" tvg-name="129 - Makkah TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",129 - Makkah TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1296,7 +1296,7 @@ https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist_480p.
 #EXTVLCOPT:adaptive-maxheight=360
 https://kool.ws/vavoo-iptv/play/1736962708902f1c3b6ce3
 
-#EXTINF:0 tvg-logo="https://i.imgur.com/SIaI6Sj.png" tvg-chno="131" group-title="Regionais" tvg-name="131 - Kanal 34" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",131 - Kanal 34
+#EXTINF:0 tvg-logo="https://i.imgur.com/SIaI6Sj.png" tvg-id="kanal34.tr" tvg-chno="131" group-title="Regionais" tvg-name="131 - Kanal 34" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",131 - Kanal 34
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1901,7 +1901,7 @@ https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/i
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 
 
-#EXTINF:0 tvg-chno="198" tvg-logo="https://i.imgur.com/GgEeTNr.png" group-title="Canais Internacionais" tvg-name="198 - Almahriah TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",198 - Almahriah TV
+#EXTINF:0 tvg-id="almahriahtv.tr" tvg-chno="198" tvg-logo="https://i.imgur.com/GgEeTNr.png" group-title="Canais Internacionais" tvg-name="198 - Almahriah TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",198 - Almahriah TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1911,7 +1911,7 @@ https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 https://starmenajo.com/hls/almahriah/index.m3u8
 
 
-#EXTINF:0 tvg-chno="199" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="Canais Internacionais" tvg-name="199 - Elsharq TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",199 - Elsharq TV
+#EXTINF:0 tvg-id="elsharqtv.tr" tvg-chno="199" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="Canais Internacionais" tvg-name="199 - Elsharq TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",199 - Elsharq TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1941,7 +1941,7 @@ https://kool.ws/vavoo-iptv/play/1096791444308425496108
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_480p/chunks_dvr.m3u8
 
 
-#EXTINF:0 tvg-chno="202" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/balkan-turk.svg" group-title="Canais Internacionais" tvg-name="202 - Balkan Türk" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",202 - Balkan Türk
+#EXTINF:0 tvg-id="balkanturk.tr" tvg-chno="202" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/balkan-turk.svg" group-title="Canais Internacionais" tvg-name="202 - Balkan Türk" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",202 - Balkan Türk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1961,7 +1961,7 @@ https://live.euromediacenter.com/balkanturktv/index_480p.m3u8
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8#all
 
 
-#EXTINF:0 tvg-chno="204" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/rtg-international.svg" group-title="Canais Internacionais" tvg-name="204 - RTG International" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",204 - RTG International
+#EXTINF:0 tvg-id="rtginternational.tr" tvg-chno="204" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/rtg-international.svg" group-title="Canais Internacionais" tvg-name="204 - RTG International" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",204 - RTG International
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1971,7 +1971,7 @@ http://62.60.207.173:8080/hls/thaqalayn/index.m3u8#all
 http://213.91.179.28:8000/play/a0bw
 
 
-#EXTINF:0 tvg-chno="205" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mc-eu-tv.svg" group-title="Canais Internacionais" tvg-name="205 - MC EU TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",205 - MC EU TV
+#EXTINF:0 tvg-id="mceutv.tr" tvg-chno="205" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mc-eu-tv.svg" group-title="Canais Internacionais" tvg-name="205 - MC EU TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",205 - MC EU TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1981,7 +1981,7 @@ http://213.91.179.28:8000/play/a0bw
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8
 
 
-#EXTINF:0 tvg-chno="206" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/persiana-turkiye.svg" group-title="Canais Internacionais" tvg-name="206 - Persiana Türkiye" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",206 - Persiana Türkiye
+#EXTINF:0 tvg-id="persianaturkiye.tr" tvg-chno="206" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/persiana-turkiye.svg" group-title="Canais Internacionais" tvg-name="206 - Persiana Türkiye" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",206 - Persiana Türkiye
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1991,7 +1991,7 @@ https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protoc
 https://turkhls.persiana.live/hls/stream.m3u8
 
 
-#EXTINF:0 tvg-chno="207" tvg-logo="https://i.imgur.com/1nJl0Pv.png" group-title="Canais Internacionais" tvg-name="207 - INTV Australia" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",207 - INTV Australia
+#EXTINF:0 tvg-id="intvaustralia.tr" tvg-chno="207" tvg-logo="https://i.imgur.com/1nJl0Pv.png" group-title="Canais Internacionais" tvg-name="207 - INTV Australia" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",207 - INTV Australia
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -2011,7 +2011,7 @@ http://tv1.intv.mk:1935/live/intv/index_480p.m3u8
 https://i41.ozelip.com:3269/hybrid/play_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="209" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/jin-tv.svg" group-title="Canais Internacionais" tvg-name="209 - JÎN TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",209 - JÎN TV
+#EXTINF:0 tvg-id="jintv.tr" tvg-chno="209" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/jin-tv.svg" group-title="Canais Internacionais" tvg-name="209 - JÎN TV" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",209 - JÎN TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -2021,7 +2021,7 @@ https://i41.ozelip.com:3269/hybrid/play_480p.m3u8
 https://live.jintv.org/medialive/jintv_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="210" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/4u-family-persa.svg" group-title="Canais Internacionais" tvg-name="210 - 4U Family (persa)" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",210 - 4U Family (persa)
+#EXTINF:0 tvg-id="4ufamilypersa.tr" tvg-chno="210" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/4u-family-persa.svg" group-title="Canais Internacionais" tvg-name="210 - 4U Family (persa)" tvg-url="https://epg.tvcdn.net/guide/tr-guide.xml" tvg-country="TR",210 - 4U Family (persa)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
