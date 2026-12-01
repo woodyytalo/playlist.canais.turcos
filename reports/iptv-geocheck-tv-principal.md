@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-01 03:48 UTC
+- Executado em: 2026-12-01 04:52 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **215**
 - URLs únicas: **215**
@@ -9,13 +9,14 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| ACESSÍVEL NO AMBIENTE DO TESTE | 108 |
-| LINK NÃO ENCONTRADO (404) | 66 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 107 |
+| LINK NÃO ENCONTRADO (404) | 68 |
 | FALHA DE CONEXÃO (URLError) | 27 |
 | ACESSO NEGADO — possível restrição regional ou autorização | 5 |
-| ERRO HTTP 500 | 5 |
+| ERRO HTTP 500 | 3 |
 | ERRO HTTP 400 | 1 |
 | ERRO HTTP 410 | 1 |
+| ERRO HTTP 502 | 1 |
 | ERRO HTTP 503 | 1 |
 | HTTP 204 | 1 |
 
@@ -28,8 +29,8 @@
 | 3 - Minika Çocuk | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 4 - Minika GO | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 10 - BabyFirst TV | \`cdn.fast.jwp.services\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -66,7 +67,7 @@
 | 41 - TYT TÜRK | \`tytturk-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 42 - Life TV | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 43 - KRT | \`raw.githubusercontent.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 44 - 360 TV | \`turkmedya-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 44 - 360 TV | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 45 - 4U TV | \`hls.4utv.live\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 46 - A2 | \`trkvz-live.daioncdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 47 - ATV | \`trkvz-live.daioncdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -104,7 +105,7 @@
 | 79 - Love Nature | \`mumbai-edge.smartplaytv.in\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 80 - 1Mus | \`hz1.teleport.cc\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 81 - 30A Music | \`30a-tv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 82 - Dream Türk | \`live.duhnet.tv\` | ERRO HTTP 500 | 500 |
+| 82 - Dream Türk | \`live.duhnet.tv\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 83 - TMB TV | \`str.yodacdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 84 - Med Müzik | \`54.36.110.140\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 85 - Play TV | \`web.onair-radio.eu\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -133,7 +134,7 @@
 | 108 - A Spor | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 109 - FB TV | \`1hskrdto.rocketcdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 110 - HT Spor TV | \`ciner.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 111 - TAY TV | \`duhnet.hipodrom.com\` | ERRO HTTP 500 | 500 |
+| 111 - TAY TV | \`duhnet.hipodrom.com\` | ERRO HTTP 502 | 502 |
 | 112 - TJK TV | \`tjktv-live.tjk.org\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 113 - Ekol Sports | \`ekoltv-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 114 - Eurosport 1 | \`vavoo.alwaysdata.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
@@ -144,7 +145,7 @@
 | 119 - Lalegül TV | \`lbl.netmedya.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 120 - Meltem TV | \`vhxyrsly.rocketcdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 121 - MUKABELE TV | \`playlist.fasttvcdn.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 122 - Rehber TV | \`cdn4.yayin.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| 122 - Rehber TV | \`cdn4.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 123 - Sat7 Türk | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 124 - Semerkand TV | \`b01c02nl.mediatriple.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 125 - Sercem TV | \`canli.sercemtv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -159,7 +160,7 @@
 | 134 - Altas TV | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 135 - Anadolu Net TV | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 136 - Aras TV | \`1.rtmp.org\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 137 - ATV Alanya | \`cdn-alanyatv.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 137 - ATV Alanya | \`cdn-alanyatv.yayin.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 138 - Bir TV | \`edge.taksimbilisim.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 139 - BRTV | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 140 - Bursa TV | \`win1.yayin.com.tr\` | FALHA DE CONEXÃO (URLError) | - |
@@ -234,8 +235,8 @@
 | 209 - JÎN TV | \`live.jintv.org\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 210 - 4U Family (persa) | \`familyhls.4utv.live\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 211 - Spacetoon Turkey | \`live-tr-next.spacetoongo.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 212 - TRT Arabi | \`tv-trtarabi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 213 - TRT Avaz | \`tv-trtavaz.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 212 - TRT Arabi | \`tv-trtarabi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 213 - TRT Avaz | \`tv-trtavaz.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 214 - TRT Kurdî | \`tv-trtkurdi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 215 - TRT Türk | \`tv-trtturk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 
