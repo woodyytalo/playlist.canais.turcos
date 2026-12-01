@@ -341,7 +341,7 @@ https://edge1.socialsmart.tv/turkhaber/bant1/playlist_480p.m3u8
 https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
 
 
-#EXTINF:0 tvg-chno="35" tvg-logo="https://tr.canlitv.watch/channels/tv5.webp" group-title="Notícias" tvg-name="35 - TV5" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",35 - TV5
+#EXTINF:0 tvg-id="TV5.tr" tvg-chno="35" tvg-logo="https://tr.canlitv.watch/channels/tv5.webp" group-title="Notícias" tvg-name="35 - TV5" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",35 - TV5
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -441,7 +441,7 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/k
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 
 
-#EXTINF:0 tvg-chno="45" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/4UTV.tr.png" group-title="Entretenimento" tvg-name="45 - 4U TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",45 - 4U TV
+#EXTINF:0 tvg-id="4UTV.tr@SD" tvg-chno="45" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/4UTV.tr.png" group-title="Entretenimento" tvg-name="45 - 4U TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",45 - 4U TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -531,7 +531,7 @@ https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist_480p.m3u8
 https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
 
 
-#EXTINF:0 tvg-chno="54" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="Entretenimento" tvg-name="54 - Kanal D Drama" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",54 - Kanal D Drama
+#EXTINF:0 tvg-id="KanalDDrama.tr@SD" tvg-chno="54" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="Entretenimento" tvg-name="54 - Kanal D Drama" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",54 - Kanal D Drama
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -641,7 +641,7 @@ https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_480p.m3u8?sid=yoAHas4-h0yTN6NtBHZwp
 http://88.212.7.14/live/bbc_first/index_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="65" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/d/d5/Dizi_TV_logosu.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Entretenimento" tvg-name="65 - Dizi TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",65 - Dizi TV
+#EXTINF:0 tvg-id="Dizi.tr" tvg-chno="65" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/d/d5/Dizi_TV_logosu.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Entretenimento" tvg-name="65 - Dizi TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",65 - Dizi TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -818,7 +818,7 @@ https://30a-tv.com/music_480p.m3u8
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="83" tvg-logo="https://tr.canlitv.watch/channels/tmb-tv.webp" group-title="Música" tvg-name="83 - TMB TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",83 - TMB TV
+#EXTINF:0 tvg-id="TMB.tr@SD" tvg-chno="83" tvg-logo="https://tr.canlitv.watch/channels/tmb-tv.webp" group-title="Música" tvg-name="83 - TMB TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",83 - TMB TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -958,7 +958,7 @@ http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8?checkedby:iptvcat.net
 
 
-#EXTINF:0 tvg-chno="97" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Música" tvg-name="97 - KN Music TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",97 - KN Music TV
+#EXTINF:0 tvg-id="KNMusicTV.az@SD" tvg-chno="97" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Música" tvg-name="97 - KN Music TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",97 - KN Music TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1118,7 +1118,7 @@ https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist_480p.m3u8
 https://tjktv-live.tjk.org/tjktv_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="113" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ekoturk-tr.png" group-title="Esporte" tvg-name="113 - Ekol Sports" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",113 - Ekol Sports
+#EXTINF:0 tvg-id="EkolSports.tr@HD" tvg-chno="113" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ekoturk-tr.png" group-title="Esporte" tvg-name="113 - Ekol Sports" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",113 - Ekol Sports
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1197,7 +1197,7 @@ https://lbl.netmedya.net/hls/lalegultv_480p.m3u8
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="121" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mukabele-tv.svg" group-title="Religiosos" tvg-name="121 - MUKABELE TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",121 - MUKABELE TV
+#EXTINF:0 tvg-id="Mukabele.tr" tvg-chno="121" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mukabele-tv.svg" group-title="Religiosos" tvg-name="121 - MUKABELE TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",121 - MUKABELE TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1881,7 +1881,7 @@ https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_vizyon58/vizyon58/playlist.m3u8
 
-#EXTINF:0 tvg-chno="196" tvg-logo="https://i.imgur.com/kb165Ot.png" group-title="Canais Internacionais" tvg-name="196 - Euro Star TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",196 - Euro Star TV
+#EXTINF:0 tvg-id="EuroStar.tr@SD" tvg-chno="196" tvg-logo="https://i.imgur.com/kb165Ot.png" group-title="Canais Internacionais" tvg-name="196 - Euro Star TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",196 - Euro Star TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1891,7 +1891,7 @@ https://live.artidijitalmedya.com/artidijital_vizyon58/vizyon58/playlist.m3u8
 https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/index.m3u8?st=HCg4SD7b4VrSUb9N5j54CQ&e=1796094669
 
 
-#EXTINF:0 tvg-chno="197" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mekameleen-tv.svg" group-title="Canais Internacionais" tvg-name="197 - Mekameleen TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",197 - Mekameleen TV
+#EXTINF:0 tvg-id="MekameleenTV.tr@SD" tvg-chno="197" tvg-logo="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mekameleen-tv.svg" group-title="Canais Internacionais" tvg-name="197 - Mekameleen TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",197 - Mekameleen TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1931,7 +1931,7 @@ https://mn-nl.mncdn.com/elsharq_live/live/playlist_480p.m3u8
 http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v3a1/mono_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="201" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="Canais Internacionais" tvg-name="201 - Syria TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",201 - Syria TV
+#EXTINF:0 tvg-id="SyriaTV.tr" tvg-chno="201" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="Canais Internacionais" tvg-name="201 - Syria TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",201 - Syria TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -2001,7 +2001,7 @@ https://turkhls.persiana.live/hls/stream_480p.m3u8
 http://tv1.intv.mk:1935/live/intv/index_480p.m3u8
 
 
-#EXTINF:0 tvg-chno="208" tvg-logo="https://isvicretv.com/upload/tema/20150623__1150018573.jpg" group-title="Canais Internacionais" tvg-name="208 - İSVİÇRE TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",208 - İSVİÇRE TV
+#EXTINF:0 tvg-id="Isvicre.tr" tvg-chno="208" tvg-logo="https://isvicretv.com/upload/tema/20150623__1150018573.jpg" group-title="Canais Internacionais" tvg-name="208 - İSVİÇRE TV" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",208 - İSVİÇRE TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
