@@ -30,6 +30,7 @@ def main() -> int:
     root = ET.Element("tv")
     channels: dict[str, ET.Element] = {}
     programmes: dict[str, list[ET.Element]] = defaultdict(list)
+    all_programmes: list[ET.Element] = []
     seen_programmes: set[tuple[str, str, str, str]] = set()
 
     for xml_path in source_files:
@@ -44,7 +45,6 @@ def main() -> int:
             if channel_id and channel_id not in channels:
                 channel_copy = copy.deepcopy(channel)
                 channels[channel_id] = channel_copy
-                root.append(channel_copy)
 
         for programme in source_root.findall("programme"):
             channel_id = programme.get("channel")
@@ -56,9 +56,11 @@ def main() -> int:
                 continue
             seen_programmes.add(key)
             programme_copy = copy.deepcopy(programme)
-            root.append(programme_copy)
+            all_programmes.append(programme_copy)
             programmes[channel_id].append(programme_copy)
 
+    root.extend(channels.values())
+    root.extend(all_programmes)
     channel_elements = root.findall("channel")
     programme_elements = root.findall("programme")
     if not channel_elements or not programme_elements:
