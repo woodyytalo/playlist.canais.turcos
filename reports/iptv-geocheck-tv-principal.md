@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-01 00:24 UTC
+- Executado em: 2026-12-01 00:31 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **216**
 - URLs únicas: **216**
@@ -9,11 +9,11 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| LINK NÃO ENCONTRADO (404) | 99 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 86 |
-| FALHA DE CONEXÃO (URLError) | 20 |
-| ERRO HTTP 500 | 5 |
-| ACESSO NEGADO — possível restrição regional ou autorização | 4 |
+| LINK NÃO ENCONTRADO (404) | 101 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 87 |
+| FALHA DE CONEXÃO (URLError) | 19 |
+| ERRO HTTP 500 | 4 |
+| ACESSO NEGADO — possível restrição regional ou autorização | 3 |
 | ERRO HTTP 400 | 1 |
 | ERRO HTTP 503 | 1 |
 
@@ -27,7 +27,7 @@
 | 4 - Minika GO | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 7 - TRT Diyanet Çocuk | \`tv-trtdiyanetcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 10 - BabyFirst TV | \`cdn.fast.jwp.services\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -88,7 +88,7 @@
 | 65 - Dizi TV | \`playlist.fasttvcdn.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 66 - TLC | \`dogus-live.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 67 - TRT EBA Ortaokul | \`tv-e-okul01.medya.trt.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 68 - Finest TV | \`media.finest.tv\` | FALHA DE CONEXÃO (URLError) | - |
+| 68 - Finest TV | \`media.finest.tv\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 69 - Çiftçi TV | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 70 - Fashion One | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 71 - MOR TV | \`live.euromediacenter.com\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -102,7 +102,7 @@
 | 79 - Love Nature | \`mumbai-edge.smartplaytv.in\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 80 - 1Mus | \`hz1.teleport.cc\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 81 - 30A Music | \`30a-tv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 82 - Dream Türk | \`live.duhnet.tv\` | ERRO HTTP 500 | 500 |
+| 82 - Dream Türk | \`live.duhnet.tv\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 83 - TMB TV | \`str.yodacdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 84 - Med Müzik | \`54.36.110.140\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 85 - Play TV | \`web.onair-radio.eu\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -218,7 +218,7 @@
 | 195 - TV Karadeniz | \`live.artidijitalmedya.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 196 - Line TV | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 197 - Euro Star TV | \`dogusdyg-eurostar.lg.mncdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 198 - Mekameleen TV | \`mn-nl.mncdn.com\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| 198 - Mekameleen TV | \`mn-nl.mncdn.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 199 - Almahriah TV | \`starmenajo.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 200 - Elsharq TV | \`mn-nl.mncdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 201 - Kanal Avrupa | \`cdn-kanalavrupa.yayin.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -232,9 +232,9 @@
 | 209 - İSVİÇRE TV | \`i41.ozelip.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 210 - JÎN TV | \`live.jintv.org\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 211 - 4U Family (persa) | \`familyhls.4utv.live\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 212 - Luys TV | \`b01c02nl.mediatriple.net\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 212 - Cartoon Network | \`176.65.153.40\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 213 - TRT Arabi | \`tv-trtarabi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 214 - TRT Avaz | \`tv-trtavaz.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 214 - TRT Avaz | \`tv-trtavaz.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 215 - TRT Kurdî | \`tv-trtkurdi.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 216 - TRT Türk | \`tv-trtturk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 
