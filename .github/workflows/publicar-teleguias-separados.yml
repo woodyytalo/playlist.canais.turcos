@@ -1,0 +1,70 @@
+name: Publicar vários teleguias online
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - "github/workflows/atualizar-logos.yml"
+    paths:
+      - "Tv.m3u"
+      - "scripts/sincronizar_teleguia_tempo_real.py"
+      - "scripts/publicar_teleguias_separados.py"
+      - ".github/workflows/publicar-teleguias-separados.yml"
+  schedule:
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: write
+concurrency:
+  group: publicar-teleguias-separados
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+        with:
+          ref: \${{ github.ref_name }}
+          persist-credentials: true
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Gerar guias separados por fonte
+        run: python scripts/publicar_teleguias_separados.py
+      - name: Validar arquivos XMLTV gerados
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import glob
+          import xml.etree.ElementTree as ET
+          files = sorted(glob.glob("epg/guia-*.xml"))
+          if not files:
+              raise SystemExit("Nenhum guia XMLTV foi gerado; nada será publicado.")
+          for path in files:
+              root = ET.parse(path).getroot()
+              channels = root.findall("channel")
+              programmes = root.findall("programme")
+              ids = {c.get("id") for c in channels}
+              if root.tag != "tv" or not channels or not programmes:
+                  raise SystemExit(f"{path}: XMLTV vazio ou inválido.")
+              if any(p.get("channel") not in ids for p in programmes):
+                  raise SystemExit(f"{path}: programa aponta para canal inexistente.")
+              scheduled = {p.get("channel") for p in programmes}
+              print(f"{path}: {len(channels)} canais; {len(scheduled)} com programação; {len(programmes)} programas.")
+          PY
+      - name: Publicar guias e relatórios
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add epg/guia-*.xml epg/cobertura-*.txt
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração nos teleguias."
+          else
+            git commit -m "Publica vários teleguias XMLTV por fonte"
+            git push
+          fi
