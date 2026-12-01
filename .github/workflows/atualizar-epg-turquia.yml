@@ -1,0 +1,68 @@
+name: Atualizar EPG Turquia
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-epg-turquia
+  cancel-in-progress: false
+
+jobs:
+  gerar-epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Baixar o repositório da playlist
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: ""
+
+      - name: Baixar o gerador iptv-org/epg
+        run: git clone --depth 1 https://github.com/iptv-org/epg.git /tmp/iptv-org-epg
+
+      - name: Instalar dependências do gerador
+        working-directory: /tmp/iptv-org-epg
+        run: npm ci
+
+      - name: Coletar programação das fontes turcas
+        working-directory: /tmp/iptv-org-epg
+        run: >
+          npm run grab --- 
+          --sites=digiturk.com.tr,dsmart.com.tr,tvplus.com.tr,turksatkablo.com.tr
+          --output=/tmp/iptv-org-source-guide.xml
+          --days=7
+          --maxConnections=5
+
+      - name: Validar XMLTV e cruzar IDs da playlist
+        run: |
+          python scripts/preparar_epg_iptv_org.py
+          /tmp/iptv-org-source-guide.xml
+          Tv.m3u
+          epg/guide.xml
+          epg/cobertura.json
+
+      - name: Publicar guia atualizado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg/guide.xml epg/cobertura.json
+          if git diff --cached --quiet; then
+            echo "O guia não mudou; nenhum commit necessário."
+          else
+            git commit -m "Atualiza guia EPG turco"
+            git push
+          fi
