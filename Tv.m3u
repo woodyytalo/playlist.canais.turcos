@@ -2108,14 +2108,15 @@ https://live.jintv.org/medialive/jintv_480p.m3u8
 https://familyhls.4utv.live/hls/stream_480p.m3u8
 
 
-#EXTINF:0 tvg-id="CARTOON.NETWORK.tr" tvg-country="TR" tvg-language="Turkish" tvg-chno="212" tvg-logo="https://www.cartoonnetwork.com.tr/static/img/cn-logo.png" group-title="Infantis" tvg-name="212 - Cartoon Network",212 - Cartoon Network
+#EXTINF:0 tvg-id="SpacetoonTurkey.tr@SD" tvg-country="TR" tvg-language="Turkish" tvg-chno="212" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Infantis" tvg-name="212 - Spacetoon Turkey" http-referrer="https://spacetoon.com.tr/",212 - Spacetoon Turkey
+#EXTVLCOPT:http-referrer=https://spacetoon.com.tr/
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
-http://176.65.153.40:6002/play/a013/index.m3u8#top50
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 
 
 #EXTINF:0 tvg-id="TRTArabi.tr" tvg-country="TR" tvg-language="Turkish" tvg-chno="213" tvg-logo="https://i.imgur.com/dEfI2M9.png" group-title="Canais Internacionais" tvg-name="145 - TRT Arabi",213 - TRT Arabi
