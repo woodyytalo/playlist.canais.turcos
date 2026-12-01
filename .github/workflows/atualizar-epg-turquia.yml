@@ -49,11 +49,11 @@ jobs:
 
       - name: Validar XMLTV e cruzar IDs da playlist
         run: |
-          python scripts/preparar_epg_iptv_org.py
-          /tmp/iptv-org-source-guide.xml
-          Tv.m3u
-          epg/guide.xml
-          epg/cobertura.json
+          python scripts/preparar_epg_iptv_org.py \
+            /tmp/iptv-org-source-guide.xml \
+            Tv.m3u \
+            epg/guide.xml \
+            epg/cobertura.json
 
       - name: Publicar guia atualizado
         run: |
