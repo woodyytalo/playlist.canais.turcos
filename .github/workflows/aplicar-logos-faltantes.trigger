@@ -4,3 +4,5 @@ Alterar somente os atributos tvg-logo e os arquivos em logos-turcas-catalogo/log
 Preservar ordem, nomes, categorias, streams, metadados EPG e todas as outras playlists.
 
 Nova execução após correção da validação, mantendo o mesmo escopo: somente preencher tvg-logo vazios em Tv.m3u.
+
+Nova execução: regex de validação corrigida.
