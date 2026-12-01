@@ -156,9 +156,12 @@ def main() -> None:
     if len(manifest) != changed:
         raise RuntimeError("Falha na contagem de logos preenchidas.")
     # Confirma que nenhuma informação além de tvg-logo foi alterada.
-    before = re.sub(r'\btvg-logo="[^"]*"', 'tvg-logo="__LOGO__"', original)
-    after = re.sub(r'\btvg-logo="[^"]*"', 'tvg-logo="__LOGO__"', "\n".join(updated))
-    if before != after:
+    before_lines = original.splitlines()
+    if len(before_lines) != len(updated) or any(
+        re.sub(r'\\btvg-logo="[^"]*"', 'tvg-logo="__LOGO__"', before_line) !=
+        re.sub(r'\\btvg-logo="[^"]*"', 'tvg-logo="__LOGO__"', after_line)
+        for before_line, after_line in zip(before_lines, updated)
+    ):
         raise RuntimeError("A validação detectou alteração fora de tvg-logo.")
 
     PLAYLIST.write_text("\n".join(updated) + "\n", encoding="utf-8")
