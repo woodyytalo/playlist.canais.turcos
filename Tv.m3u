@@ -1136,9 +1136,7 @@ https://ekoltv-live.ercdn.net/ekolsport/ekolsport_480p.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
--1 tvg-chno="115" tvg-name="Eurosport 1 Turkiye" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Esporte" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",115 - [646] 0605 - Eurosport 1 Turkiye
-#EXTVLCOPT:network-caching=1000
-https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85#all
+
 #EXTINF:0 tvg-chno="116" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Esporte" tvg-name="108 - Eurosport 1 Turkiye" tvg-url="https://raw.githubusercontent.com/tecotv2025/Epg/main/tr-guide.xml",116 - Eurosport 1 Turkiye
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
