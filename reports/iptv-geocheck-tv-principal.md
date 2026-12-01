@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-01 13:59 UTC
+- Executado em: 2026-12-01 14:04 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **215**
 - URLs únicas: **212**
@@ -9,8 +9,8 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| LINK NÃO ENCONTRADO (404) | 128 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 62 |
+| LINK NÃO ENCONTRADO (404) | 129 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 61 |
 | FALHA DE CONEXÃO (URLError) | 17 |
 | ACESSO NEGADO — possível restrição regional ou autorização | 3 |
 | FALHA DE CONEXÃO (ConnectionResetError) | 2 |
@@ -27,7 +27,7 @@
 | 3 - Minika Çocuk | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 4 - Minika GO | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 7 - TRT Diyanet Çocuk | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -50,7 +50,7 @@
 | 26 - Halk TV | \`halktv.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 27 - İlke TV | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 28 - NTV | \`dogus-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 29 - TELE1 | \`tele1-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 29 - TELE1 | \`tele1-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 30 - TGRT Haber | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 31 - TRT Haber | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 32 - TRT World | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
