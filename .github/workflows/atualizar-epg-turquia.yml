@@ -41,7 +41,7 @@ jobs:
         working-directory: /tmp/iptv-org-epg
         run: |
           mkdir -p /tmp/iptv-org-sources
-          npm run grab --- --sites=digiturk.com.tr,dsmart.com.tr,tvplus.com.tr,turksatkablo.com.tr --output=/tmp/iptv-org-sources/{site}.xml --days=7 --maxConnections=5
+          npm run grab --- --sites=digiturk.com.tr,dsmart.com.tr,tvplus.com.tr,turksatkablo.com.tr --output=/tmp/iptv-org-sources/{site}-{lang}.xml --days=7 --maxConnections=5
 
       - name: Validar XMLTV e cruzar IDs da playlist
         run: |
