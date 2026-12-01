@@ -158,8 +158,8 @@ def main() -> None:
     # Confirma que nenhuma informação além de tvg-logo foi alterada.
     before_lines = original.splitlines()
     if len(before_lines) != len(updated) or any(
-        re.sub(r'\\btvg-logo="[^"]*"', 'tvg-logo="__LOGO__"', before_line) !=
-        re.sub(r'\\btvg-logo="[^"]*"', 'tvg-logo="__LOGO__"', after_line)
+        re.sub(r'\btvg-logo="[^"]*"', 'tvg-logo="__LOGO__"', before_line) !=
+        re.sub(r'\btvg-logo="[^"]*"', 'tvg-logo="__LOGO__"', after_line)
         for before_line, after_line in zip(before_lines, updated)
     ):
         raise RuntimeError("A validação detectou alteração fora de tvg-logo.")
