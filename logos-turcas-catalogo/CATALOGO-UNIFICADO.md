@@ -1350,3 +1350,227 @@ Foi criado `INVENTARIO-LOGOS-BACKUPS.csv` com todas as URLs `tvg-logo` HTTP/HTTP
 - Inventário consolidado: 972 URLs únicas.
 - **Importante:** a presença de uma URL em um backup não comprova que a imagem seja oficial nem que tenha transparência real. Esses dois campos ficam marcados como pendentes até baixar e inspecionar cada imagem.
 - As imagens não foram substituídas nem os backups foram alterados. A transparência deve ser confirmada pelo canal alfa do PNG; colocar uma imagem sobre um canvas transparente não remove automaticamente o fundo opaco original.
+
+---
+
+## 7. Logos da playlist principal (`Tv.m3u`)
+
+Inventário das logos atualmente declaradas na playlist principal. Total: 215 canais; 215 com `tvg-logo`; 0 sem URL de logo.
+
+| Nº | Canal | tvg-id | Logo (`tvg-logo`) |
+|---:|---|---|---|
+| 1 | 1 - BabyTV | — | [Abrir logo](https://logo.huhu.to/logo?c=3820420855.png) |
+| 2 | 2 - Cartoon Network Türkiye | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/cartoon-network-turkiye.svg) |
+| 3 | 3 - Minika Çocuk | MinikaCocuk.tr@SD | [Abrir logo](https://logo.huhu.to/logo?c=1127812993.png) |
+| 4 | 4 - Minika GO | MinikaGo.tr@SD | [Abrir logo](https://logo.huhu.to/logo?c=2831274809.png) |
+| 5 | 5 - Spacetoon Türkiye | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/spacetoon-turkiye.svg) |
+| 6 | 6 - TRT Çocuk | TRTCocuk.tr | [Abrir logo](https://i.ibb.co/mbvwYMB/trt-cocuk.png) |
+| 7 | 7 - TRT Diyanet Çocuk | TRTDiyanetCocuk.tr@SD | [Abrir logo](https://logo.huhu.to/logo?c=1101849390.png) |
+| 8 | 8 - Zarok TV Kurmanji | — | [Abrir logo](https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/zarok-tv-tr.png) |
+| 9 | 9 - Zarok TV Sorani | — | [Abrir logo](https://i.postimg.cc/g0fvZH6Q/Zarok-200.jpg) |
+| 10 | 10 - BabyFirst TV | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/babyfirst-tv.svg) |
+| 11 | 11 - 24 TV | 24TV.tr | [Abrir logo](https://logo.huhu.to/logo?c=3822901239.png) |
+| 12 | 12 - Lider Haber | LiderHaber.tr | [Abrir logo](https://tr.canlitv.watch/channels/lider-haber.webp) |
+| 13 | 13 - A Haber | AHaber.tr | [Abrir logo](https://logo.huhu.to/logo?c=1596095882.png) |
+| 14 | 14 - A Para | APara.tr | [Abrir logo](https://logo.huhu.to/logo?c=3892017014.png) |
+| 15 | 15 - Bengü Türk | BenguturkTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=3030241554.png) |
+| 16 | 16 - Bloomberg HT | BloombergHT.tr | [Abrir logo](https://logo.huhu.to/logo?c=223866535.png) |
+| 17 | 17 - Bloomberg HT 2 | — | [Abrir logo](https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/bloomberg-ht-tr.png) |
+| 18 | 18 - CNBC e | CNBCe.tr | [Abrir logo](https://i.ibb.co/5FjLh2Z/cnbc-e.png) |
+| 19 | 19 - CNN Türk | CNNTurk.tr | [Abrir logo](https://logo.huhu.to/logo?c=413381526.png) |
+| 20 | 20 - DHA | DHA.tr | [Abrir logo](https://i.imgur.com/VZhag2x.png) |
+| 21 | 21 - Ekotürk | Ekoturk.tr | [Abrir logo](https://logo.huhu.to/logo?c=2999246297.png) |
+| 22 | 22 - Flash Haber TV | FlashHaberTV.tr@SD | [Abrir logo](https://logo.huhu.to/logo?c=3806979011.png) |
+| 23 | 23 - Haber Global | HaberGlobal.tr | [Abrir logo](https://logo.huhu.to/logo?c=652210082.png) |
+| 24 | 24 - Haber61 TV | Haber61TV.tr | [Abrir logo](https://i.imgur.com/2a2XUKl.png) |
+| 25 | 25 - Habertürk | HaberTurkTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=2402772380.png) |
+| 26 | 26 - Halk TV | HalkTV.tr | [Abrir logo](https://i.ibb.co/DYhmg6k/halk-tv.png) |
+| 27 | 27 - İlke TV | IlkeTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=1743510188.png) |
+| 28 | 28 - NTV | NTV.tr | [Abrir logo](https://i.ibb.co/gRR1zpm/ntv.png) |
+| 29 | 29 - TELE1 | Tele1.tr | [Abrir logo](https://logo.huhu.to/logo?c=1357624643.png) |
+| 30 | 30 - TGRT Haber | TGRTHaber.tr | [Abrir logo](https://logo.huhu.to/logo?c=1718429323.png) |
+| 31 | 31 - TRT Haber | TRTHaber.tr | [Abrir logo](https://logo.huhu.to/logo?c=2003703357.png) |
+| 32 | 32 - TRT World | TRTWorld.tr | [Abrir logo](https://logo.huhu.to/logo?c=3203147403.png) |
+| 33 | 33 - TürkHaber | TurkHaberTV.tr | [Abrir logo](https://i.ibb.co/ySv65wg/turk-haber.png) |
+| 34 | 34 - TV100 | tv100.tr | [Abrir logo](https://i.ibb.co/bLpTdYZ/tv100.png) |
+| 35 | 35 - TV5 | TV5.tr | [Abrir logo](https://tr.canlitv.watch/channels/tv5.webp) |
+| 36 | 36 - TVNET | TVNET.tr | [Abrir logo](https://i.ibb.co/1RWhvy4/tvnet.png) |
+| 37 | 37 - Ülke TV | UlkeTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=3053206623.png) |
+| 38 | 38 - Sözcü TV | SozcuTV.tr | [Abrir logo](https://i.imgur.com/BxpdvsG.png) |
+| 39 | 39 - Ekol TV | EkolTv.tr | [Abrir logo](https://logo.huhu.to/logo?c=414950309.png) |
+| 40 | 40 - GZT | GztTv.tr | [Abrir logo](https://tr.canlitv.watch/channels/gzt-tv.webp) |
+| 41 | 41 - TYT TÜRK | TYTTurk.tr | [Abrir logo](https://tytturk.com/upload/tyt-logo.png) |
+| 42 | 42 - Life TV | LifeTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=3572490349.png) |
+| 43 | 43 - KRT | KRT.tr | [Abrir logo](https://i.imgur.com/9ZKqdQJ.png) |
+| 44 | 44 - 360 TV | 360TV.tr | [Abrir logo](https://i.ibb.co/RCYWMyN/360.png) |
+| 45 | 45 - 4U TV | 4UTV.tr@SD | [Abrir logo](https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/4UTV.tr.png) |
+| 46 | 46 - A2 | A2TV.tr | [Abrir logo](https://i.ibb.co/Y2fyvM7/a2.png) |
+| 47 | 47 - ATV | ATV.tr | [Abrir logo](https://i.ibb.co/DwFJ0vn/atv.png) |
+| 48 | 48 - Beyaz TV | BeyazTV.tr | [Abrir logo](https://i.ibb.co/1mftzTP/beyaz-tv.png) |
+| 49 | 49 - Bi Kanal | — | [Abrir logo](https://www.bikanal.com/frontend/img/logo.webp) |
+| 50 | 50 - Bir TV | BirTV.tr@SD | [Abrir logo](https://i.ibb.co/dDdPMWq/birtv.png) |
+| 51 | 51 - EURO D | EuroD.tr | [Abrir logo](https://logo.huhu.to/logo?c=1290434890.png) |
+| 52 | 52 - Kanal 7 Avrupa | Kanal7Avrupa.tr | [Abrir logo](https://logo.huhu.to/logo?c=916532487.png) |
+| 53 | 53 - Kanal D | KanalD.tr | [Abrir logo](https://logo.huhu.to/logo?c=387232860.png) |
+| 54 | 54 - Kanal D Drama | KanalDDrama.tr@SD | [Abrir logo](https://i.imgur.com/WIeZMKT.png) |
+| 55 | 55 - NOW | NOWTV.tr@SD | [Abrir logo](https://i.ibb.co/QvTPfhs/now.png) |
+| 56 | 56 - Show TV | ShowTv.tr | [Abrir logo](https://i.ibb.co/Rv0rWhZ/show.png) |
+| 57 | 57 - Star TV | StarTV.tr | [Abrir logo](https://i.ibb.co/DYyDzGV/star22tv.png) |
+| 58 | 58 - teve2 | Teve2.tr | [Abrir logo](https://logo.huhu.to/logo?c=4197507696.png) |
+| 59 | 59 - TRT 1 | TRT1.tr | [Abrir logo](https://i.ibb.co/sgsTmb7/trt1.png) |
+| 60 | 60 - TV8 | TV8.tr | [Abrir logo](https://logo.huhu.to/logo?c=4292306921.png) |
+| 61 | 61 - TV4 | TV4.tr | [Abrir logo](https://logo.huhu.to/logo?c=975669992.png) |
+| 62 | 62 - TRT Genç | TRTGenc.tr@SD | [Abrir logo](https://i.imgur.com/fCHQYWS.png) |
+| 63 | 63 - Tabii | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/tabii.svg) |
+| 64 | 64 - BBC First Türkiye | — | [Abrir logo](https://i.imgur.com/UBoBYUI.png) |
+| 65 | 65 - Dizi TV | Dizi.tr | [Abrir logo](https://upload.wikimedia.org/wikipedia/tr/d/d5/Dizi_TV_logosu.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original) |
+| 66 | 66 - TLC | TLC.tr | [Abrir logo](https://i.ibb.co/Z1vHy41/tlc.png) |
+| 67 | 67 - TRT EBA Ortaokul | — | [Abrir logo](https://i.imgur.com/CRBfZi4.png) |
+| 68 | 68 - Finest TV | — | [Abrir logo](https://i.imgur.com/1uoP10V.png) |
+| 69 | 69 - Çiftçi TV | CiftciTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=3124431103.png) |
+| 70 | 70 - Fashion One | — | [Abrir logo](https://i.ibb.co/HV0x9JZ/fashion-one.png) |
+| 71 | 71 - MOR TV | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mor-tv.svg) |
+| 72 | 72 - Fortuna TV | FortunaTV.tr@SD | [Abrir logo](https://i.imgur.com/ZbUSlOC.png) |
+| 73 | 73 - Natural TV | NaturalTV.tr | [Abrir logo](https://i.imgur.com/rfcJ674.png) |
+| 74 | 74 - TBMM TV | TBMMTV.tr@SD | [Abrir logo](https://logo.huhu.to/logo?c=1770699644.png) |
+| 75 | 75 - Show Max | ShowMax.tr@HD | [Abrir logo](https://i.imgur.com/456FWA7.png) |
+| 76 | 76 - CİNE1 | Cine1.tr | [Abrir logo](https://cine1.com.tr/img/cine1loogo.png) |
+| 77 | 77 - Grand Cinema | — | [Abrir logo](https://www.lyngsat.com/logo/tv/gg/grand-cinema.png) |
+| 78 | 78 - Arzu Film | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/arzu-film.svg) |
+| 79 | 79 - Love Nature | — | [Abrir logo](https://logo.huhu.to/logo?c=2593800839.png) |
+| 80 | 80 - 1Mus | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/1mus.svg) |
+| 81 | 81 - 30A Music | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/30a-music.svg) |
+| 82 | 82 - Dream Türk | DreamTurk.tr@SD | [Abrir logo](https://logo.huhu.to/logo?c=678794615.png) |
+| 83 | 83 - TMB TV | TMB.tr@SD | [Abrir logo](https://tr.canlitv.watch/channels/tmb-tv.webp) |
+| 84 | 84 - Med Müzik | MedMuzik.tr | [Abrir logo](https://i.imgur.com/gtUFmCD.png) |
+| 85 | 85 - Play TV | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/play-tv.svg) |
+| 86 | 86 - NR1 Aşk | Number1Ask.tr | [Abrir logo](https://i.ibb.co/5cJ0KtQ/nr1-ask.png) |
+| 87 | 87 - NR1 Damar | Number1Damar.tr | [Abrir logo](https://i.ibb.co/2yCF7ms/nr1-damar.png) |
+| 88 | 88 - NR1 Dance | Number1Dance.tr | [Abrir logo](https://i.ibb.co/kXFSFTN/nr1-dance.png) |
+| 89 | 89 - Number 1 TV | Number1TV.tr@SD | [Abrir logo](https://i.imgur.com/02cDIBi.png) |
+| 90 | 90 - Power Dance TV | — | [Abrir logo](https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_40.png) |
+| 91 | 91 - Power Love TV | — | [Abrir logo](https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2559.png) |
+| 92 | 92 - PowerTürk Taptaze | PowerTurkTaptaze.tr@SD | [Abrir logo](https://i.ibb.co/F5K5xs9/powerturk-taptaze.png) |
+| 93 | 93 - TRT Müzik | TrtMuzik.tr | [Abrir logo](https://logo.huhu.to/logo?c=2332789634.png) |
+| 94 | 94 - Kral Pop | KralPopTV.tr@SD | [Abrir logo](https://i.ibb.co/vk0bKz0/kral-pop.png) |
+| 95 | 95 - NR1 Fashion One | — | [Abrir logo](https://i.ibb.co/HV0x9JZ/fashion-one.png) |
+| 96 | 96 - PowerTürk TV | PowerTurkTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=176662368.png) |
+| 97 | 97 - KN Music TV | KNMusicTV.az@SD | [Abrir logo](https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png) |
+| 98 | 98 - Dost | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/dost.svg) |
+| 99 | 99 - Company TV | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/company-tv.svg) |
+| 100 | 100 - Güçlü TV | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/guclu-tv.svg) |
+| 101 | 101 - Now 70 s | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/now-70-s.svg) |
+| 102 | 102 - Now 80 s | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/now-80-s.svg) |
+| 103 | 103 - NOW ROCK | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/now-rock.svg) |
+| 104 | 104 - IQ Channel | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/iq-channel.svg) |
+| 105 | 105 - TopPop | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/toppop.svg) |
+| 106 | 106 - Retro Music Television | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/retro-music-television.svg) |
+| 107 | 107 - Power TV (480p) | PowerTV.tr | [Abrir logo](https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/power-tv-tr.png) |
+| 108 | 108 - A Spor | ASpor.tr | [Abrir logo](https://logo.huhu.to/logo?c=819272696.png) |
+| 109 | 109 - FB TV | FBTV.tr | [Abrir logo](https://i.ibb.co/315SYpK/fb-tv.png) |
+| 110 | 110 - HT Spor TV | — | [Abrir logo](https://www.htspor.com/images/manifest/social-share-logo.png) |
+| 111 | 111 - TAY TV | — | [Abrir logo](https://tr.canlitv.watch/channels/tay-tv-izle.webp) |
+| 112 | 112 - TJK TV | TJKTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=3887658051.png) |
+| 113 | 113 - Ekol Sports | EkolSports.tr@HD | [Abrir logo](https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ekoturk-tr.png) |
+| 114 | 114 - Eurosport 1 | EuroSport1.tr | [Abrir logo](https://logo.huhu.to/logo?c=3458631461.png) |
+| 115 | 115 - Al Zahra TV Turkic | AlZahraTVTurkic.tr | [Abrir logo](https://i.imgur.com/QEHKGnG.png) |
+| 116 | 116 - Diyanet TV | DiyanetTV.tr@SD | [Abrir logo](https://logo.huhu.to/logo?c=2131958841.png) |
+| 117 | 117 - Diyar TV | DiyarTV.tr@SD | [Abrir logo](https://i.imgur.com/qWkHjRA.png) |
+| 118 | 118 - Dost TV | DostTV.tr@SD | [Abrir logo](https://i.ibb.co/LrDzHxW/dost.png) |
+| 119 | 119 - Lalegül TV | LalegulTV.tr | [Abrir logo](https://i.ibb.co/HXMLHcS/lalegul.jpg) |
+| 120 | 120 - Meltem TV | MeltemTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=1344824890.png) |
+| 121 | 121 - MUKABELE TV | Mukabele.tr | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mukabele-tv.svg) |
+| 122 | 122 - Rehber TV | — | [Abrir logo](https://logo.huhu.to/logo?c=4239242367.png) |
+| 123 | 123 - Sat7 Türk | — | [Abrir logo](https://logo.huhu.to/logo?c=4228046562.png) |
+| 124 | 124 - Semerkand TV | SemerkandTV.tr | [Abrir logo](https://logo.huhu.to/logo?c=786317112.png) |
+| 125 | 125 - Sercem TV | SercemTV.tr@HD | [Abrir logo](https://sercemtv.com.tr/sercemlogo.jpg) |
+| 126 | 126 - Vav TV | VavTV.tr@SD | [Abrir logo](https://i.imgur.com/jw0gB8L.png) |
+| 127 | 127 - MADINAH TV | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/madinah-tv.svg) |
+| 128 | 128 - ABN TURKEY | — | [Abrir logo](https://i.ibb.co/ChhQT8b/Abn.png) |
+| 129 | 129 - Makkah TV | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/makkah-tv.svg) |
+| 130 | 130 - Erzurum Web TV | ErzurumWebTV.tr@SD | [Abrir logo](https://i.imgur.com/HF7N4Li.png) |
+| 131 | 131 - Kanal 34 | — | [Abrir logo](https://i.imgur.com/SIaI6Sj.png) |
+| 132 | 132 - Aksu TV | AksuTV.tr | [Abrir logo](https://i.imgur.com/mgDCKiy.png) |
+| 133 | 133 - Alanya Posta TV | AlanyaPostaTV.tr | [Abrir logo](https://i.imgur.com/a3w9eFe.png) |
+| 134 | 134 - Altas TV | AltasTV.tr@SD | [Abrir logo](https://i.imgur.com/XaJ7fp6.png) |
+| 135 | 135 - Anadolu Net TV | AnadoluNetTV.tr@SD | [Abrir logo](https://www.anadolunettv.com/d/r/logo.png) |
+| 136 | 136 - Aras TV | ArasTV.tr@SD | [Abrir logo](https://i.imgur.com/JsDCyWG.png) |
+| 137 | 137 - ATV Alanya | ATVAlanya.tr@SD | [Abrir logo](https://i.imgur.com/bUwarR0.png) |
+| 138 | 138 - Bir TV | BirTV.tr@SD | [Abrir logo](https://birtv.tv/assets/upload/637f83951df60.png) |
+| 139 | 139 - BRTV | BRTV.tr@SD | [Abrir logo](https://i.imgur.com/U3qlEAp.png) |
+| 140 | 140 - Bursa TV | BursaTV.tr | [Abrir logo](https://i.imgur.com/9cl1MR8.png) |
+| 141 | 141 - Cay TV | CayTV.tr@SD | [Abrir logo](https://i.imgur.com/ndupxwu.png) |
+| 142 | 142 - Cekmekoy TV | CekmekoyTV.tr | [Abrir logo](https://i.imgur.com/sjAGFWu.png) |
+| 143 | 143 - Deniz Postasi TV | DenizPostasiTV.tr@SD | [Abrir logo](https://i.imgur.com/Mm8hdfx.png) |
+| 144 | 144 - Edessa TV | EdessaTV.tr@SD | [Abrir logo](https://i.imgur.com/rhU6j9I.png) |
+| 145 | 145 - ERTV | ERTV.tr@SD | [Abrir logo](https://i.imgur.com/VDGEPrD.png) |
+| 146 | 146 - ES TV | ESTV.tr@SD | [Abrir logo](https://i.imgur.com/epAEBrp.png) |
+| 147 | 147 - ETV Kayseri | ETVKayseri.tr@SD | [Abrir logo](https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj) |
+| 148 | 148 - ETV Manisa | ETVManisa.tr@SD | [Abrir logo](https://i.ibb.co/QKXtdkz/sOd3INg.png) |
+| 149 | 149 - Gonca TV | GoncaTV.tr | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/gonca-tv.svg) |
+| 150 | 150 - GRT | GRT.tr | [Abrir logo](https://commons.wikimedia.org/wiki/Special:FilePath/Grt-tv-tr.png) |
+| 151 | 151 - Hunat TV | HunatTV.tr | [Abrir logo](https://i.imgur.com/NrxHGnb.png) |
+| 152 | 152 - Icel TV | IcelTV.tr | [Abrir logo](https://i.imgur.com/CGwImKv.png) |
+| 153 | 153 - Kanal 3 | Kanal3.tr@SD | [Abrir logo](https://i.imgur.com/eXErSv0.png) |
+| 154 | 154 - Kanal 12 | Kanal12.tr@SD | [Abrir logo](https://i.imgur.com/51xCkXG.png) |
+| 155 | 155 - Kanal 15 | Kanal15.tr@SD | [Abrir logo](https://i.imgur.com/wb1Cdc9.png) |
+| 156 | 156 - Kanal 23 | Kanal23.tr@SD | [Abrir logo](https://i.imgur.com/3br8RCq.png) |
+| 157 | 157 - Kanal 26 | Kanal26.tr@SD | [Abrir logo](https://i.imgur.com/Mr7XPii.png) |
+| 158 | 158 - Kanal 32 | Kanal32.tr@SD | [Abrir logo](https://tr.canlitv.watch/channels/kanal-32.webp) |
+| 159 | 159 - Kanal 33 | Kanal33.tr@SD | [Abrir logo](https://i.imgur.com/5WYaoFZ.png) |
+| 160 | 160 - Kanal 58 | Kanal58.tr@SD | [Abrir logo](https://i.imgur.com/Rgc66sv.png) |
+| 161 | 161 - Kanal 68 | Kanal68.tr | [Abrir logo](https://i.imgur.com/gx7m6Fz.jpg) |
+| 162 | 162 - Kanal Firat | KanalFirat.tr@SD | [Abrir logo](https://i.imgur.com/3o8Rokp.png) |
+| 163 | 163 - Kanal Hayat | KanalHayat.tr@SD | [Abrir logo](https://i.imgur.com/eikZj19.png) |
+| 164 | 164 - Kanal Urfa | KanalUrfa.tr | [Abrir logo](https://tr.canlitv.watch/channels/kanal-urfa.webp) |
+| 165 | 165 - Kanal V | KanalV.tr@SD | [Abrir logo](https://i.imgur.com/7RNjTno.png) |
+| 166 | 166 - Kanal Z | KanalZ.tr | [Abrir logo](https://i.imgur.com/elAlSno.png) |
+| 167 | 167 - Kardelen TV | KardelenTV.tr | [Abrir logo](https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/kardelen-tv-tr.png) |
+| 168 | 168 - Kay TV | KayTV.tr@SD | [Abrir logo](https://i.imgur.com/MymuDJ1.png) |
+| 169 | 169 - Kent Turk | KentTurk.tr@SD | [Abrir logo](https://i.imgur.com/FQKPjsm.png) |
+| 170 | 170 - Kocaeli TV | KocaeliTV.tr@SD | [Abrir logo](https://i.imgur.com/LeTP4zq.png) |
+| 171 | 171 - Konya Olay TV | KonyaOlayTV.tr@SD | [Abrir logo](https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg) |
+| 172 | 172 - Line TV | LineTV.tr@SD | [Abrir logo](https://i.imgur.com/6GNp7f8.png) |
+| 173 | 173 - MaviKaradeniz TV | MaviKaradenizTV.tr@SD | [Abrir logo](https://i.imgur.com/wyWappU.png) |
+| 174 | 174 - Meltem TV | MeltemTV.tr | [Abrir logo](https://i.imgur.com/C3m6w5S.png) |
+| 175 | 175 - Mercan TV | MercanTV.tr@SD | [Abrir logo](https://i.imgur.com/3CWV8bS.png) |
+| 176 | 176 - MTurk TV | MTurkTV.tr@SD | [Abrir logo](https://i.imgur.com/xj1gvrq.png) |
+| 177 | 177 - On 6 | On6.tr | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/on-6.svg) |
+| 178 | 178 - On4 TV | On4TV.tr | [Abrir logo](https://i.imgur.com/qGRa1KI.png) |
+| 179 | 179 - Oncu TV | OncuTV.tr | [Abrir logo](https://i.imgur.com/TGPNYrD.jpg) |
+| 180 | 180 - Qaf TV | QafTV.tr | [Abrir logo](https://i.imgur.com/hrk7Uce.png) |
+| 181 | 181 - Sun RTV | SunRTV.tr@SD | [Abrir logo](https://i.imgur.com/64tph9N.png) |
+| 182 | 182 - Tempo TV | TempoTV.tr@SD | [Abrir logo](https://i.imgur.com/tZpx32y.png) |
+| 183 | 183 - Ton TV | TonTV.tr@SD | [Abrir logo](https://i.imgur.com/f0Soeob.png) |
+| 184 | 184 - Trakya Turk | TrakyaTurk.tr | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/trakya-turk.svg) |
+| 185 | 185 - TV 1 | TV1.tr | [Abrir logo](https://i.imgur.com/8CtrYVb.png) |
+| 186 | 186 - TV 41 | TV41.tr | [Abrir logo](https://i.imgur.com/6T472LM.png) |
+| 187 | 187 - TV 42 | TV42.tr | [Abrir logo](https://www.tv42.com.tr/logo.png) |
+| 188 | 188 - TV 52 | TV52.tr | [Abrir logo](https://i.imgur.com/k4R5CzO.png) |
+| 189 | 189 - TV 264 | TV264.tr | [Abrir logo](https://i.imgur.com/tudXdOZ.png) |
+| 190 | 190 - TV Den | TVDen.tr@SD | [Abrir logo](https://i.imgur.com/Uhg95Ze.png) |
+| 191 | 191 - TYT Turk | TYTTurk.tr | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/tyt-turk.svg) |
+| 192 | 192 - Urfa Natik TV | UrfaNatikTV.tr@SD | [Abrir logo](https://i.imgur.com/8KO0uxn.png) |
+| 193 | 193 - UU TV 2 | UUTV2.tr | [Abrir logo](https://i.imgur.com/FjFjdY5.png) |
+| 194 | 194 - Van 65 TV | Van65TV.tr@SD | [Abrir logo](https://van65tv.com/assets/images/logo/logo.png) |
+| 195 | 195 - Vizyon 58 TV | Vizyon58TV.tr | [Abrir logo](https://i.imgur.com/tITBc59.png) |
+| 196 | 196 - Euro Star TV | EuroStar.tr@SD | [Abrir logo](https://i.imgur.com/kb165Ot.png) |
+| 197 | 197 - Mekameleen TV | MekameleenTV.tr@SD | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mekameleen-tv.svg) |
+| 198 | 198 - Almahriah TV | — | [Abrir logo](https://i.imgur.com/GgEeTNr.png) |
+| 199 | 199 - Elsharq TV | — | [Abrir logo](https://i.imgur.com/8vmfZb5.png) |
+| 200 | 200 - Kanal Avrupa | KanalAvrupa.tr | [Abrir logo](https://i.imgur.com/bIGk6RN.png) |
+| 201 | 201 - Syria TV | SyriaTV.tr | [Abrir logo](https://i.imgur.com/FjuVuXF.jpeg) |
+| 202 | 202 - Balkan Türk | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/balkan-turk.svg) |
+| 203 | 203 - Thaqalayn TV | ThaqalaynTV.tr | [Abrir logo](https://i.imgur.com/u02FSgI.png) |
+| 204 | 204 - RTG International | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/rtg-international.svg) |
+| 205 | 205 - MC EU TV | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/mc-eu-tv.svg) |
+| 206 | 206 - Persiana Türkiye | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/persiana-turkiye.svg) |
+| 207 | 207 - INTV Australia | — | [Abrir logo](https://i.imgur.com/1nJl0Pv.png) |
+| 208 | 208 - İSVİÇRE TV | Isvicre.tr | [Abrir logo](https://isvicretv.com/upload/tema/20150623__1150018573.jpg) |
+| 209 | 209 - JÎN TV | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/jin-tv.svg) |
+| 210 | 210 - 4U Family (persa) | — | [Abrir logo](https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/logos-turcas-catalogo/logos-fallback/4u-family-persa.svg) |
+| 211 | 211 - Spacetoon Turkey | SpacetoonTurkey.tr@SD | [Abrir logo](https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png) |
+| 212 | 212 - TRT Arabi | TRTArabi.tr | [Abrir logo](https://i.imgur.com/dEfI2M9.png) |
+| 213 | 213 - TRT Avaz | TRTAvaz.tr | [Abrir logo](https://logo.huhu.to/logo?c=691149597.png) |
+| 214 | 214 - TRT Kurdî | TRTKurdi.tr | [Abrir logo](https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-kurdi-tr.png) |
+| 215 | 215 - TRT Türk | TRTTurk.tr | [Abrir logo](https://logo.huhu.to/logo?c=4098093256.png) |
