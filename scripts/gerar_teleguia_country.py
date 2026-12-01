@@ -32,7 +32,7 @@ def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "TeleguiaCountry/1.0"})
     with urllib.request.urlopen(req, timeout=90) as response:
         data = response.read()
-    if data[:2] == b"\\x1f\\x8b":
+    if data[:2] == b"\x1f\x8b":
         data = gzip.decompress(data)
     return data
 
@@ -43,7 +43,7 @@ def parse_playlist(text):
         line = line.strip()
         if line.startswith("#EXTINF"):
             def attr(key):
-                m = re.search(r'\\b' + re.escape(key) + r'="([^"]*)"', line)
+                m = re.search(r'\b' + re.escape(key) + r'="([^"]*)"', line)
                 return m.group(1) if m else ""
             name = line.rsplit(",", 1)[-1].strip()
             current = {
@@ -102,10 +102,10 @@ def main():
     if len(channels) < 200:
         raise RuntimeError(f"Esperados pelo menos 200 IDs únicos; encontrados {len(channels)}.")
     with open("teleguia-report.txt", "w", encoding="utf-8") as report:
-        report.write(f"Canais únicos: {len(channels)}\\nProgramas: {len(programmes)}\\nCanais com programas: {len(matched)}\\n")
-        report.write("Fontes consultadas:\\n")
+        report.write(f"Canais únicos: {len(channels)}\nProgramas: {len(programmes)}\nCanais com programas: {len(matched)}\n")
+        report.write("Fontes consultadas:\n")
         for label, status, count in source_stats:
-            report.write(f"- {label}: {status}, {count} programas compatíveis\\n")
+            report.write(f"- {label}: {status}, {count} programas compatíveis\n")
 
 if __name__ == "__main__":
     main()
