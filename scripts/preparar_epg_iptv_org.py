@@ -23,26 +23,46 @@ def main() -> int:
         return 2
 
     source_path, playlist_path, output_path, report_path = map(Path, sys.argv[1:])
-    if not source_path.is_file() or source_path.stat().st_size == 0:
-        raise SystemExit("ERRO: o XMLTV de origem não existe ou está vazio.")
+    source_files = sorted(source_path.glob("*.xml")) if source_path.is_dir() else [source_path]
+    if not source_files or any(not path.is_file() or path.stat().st_size == 0 for path in source_files):
+        raise SystemExit("ERRO: não foram encontrados XMLTVs de origem válidos.")
 
-    tree = ET.parse(source_path)
-    root = tree.getroot()
+    root = ET.Element("tv")
+    channels: dict[str, ET.Element] = {}
+    programmes: dict[str, list[ET.Element]] = defaultdict(list)
+    seen_programmes: set[tuple[str, str, str, str]] = set()
+
+    for xml_path in source_files:
+        source_root = ET.parse(xml_path).getroot()
+        if source_root.tag != "tv":
+            raise SystemExit(f"ERRO: {xml_path} não tem raiz XMLTV <tv>.")
+        if not root.attrib:
+            root.attrib.update(source_root.attrib)
+
+        for channel in source_root.findall("channel"):
+            channel_id = channel.get("id")
+            if channel_id and channel_id not in channels:
+                channel_copy = copy.deepcopy(channel)
+                channels[channel_id] = channel_copy
+                root.append(channel_copy)
+
+        for programme in source_root.findall("programme"):
+            channel_id = programme.get("channel")
+            if not channel_id:
+                continue
+            title = programme.findtext("title", default="")
+            key = (channel_id, programme.get("start", ""), programme.get("stop", ""), title)
+            if key in seen_programmes:
+                continue
+            seen_programmes.add(key)
+            programme_copy = copy.deepcopy(programme)
+            root.append(programme_copy)
+            programmes[channel_id].append(programme_copy)
+
     channel_elements = root.findall("channel")
     programme_elements = root.findall("programme")
     if not channel_elements or not programme_elements:
-        raise SystemExit("ERRO: a origem não contém canais e programas XMLTV; publicação cancelada.")
-
-    channels: dict[str, ET.Element] = {}
-    programmes: dict[str, list[ET.Element]] = defaultdict(list)
-    for channel in channel_elements:
-        channel_id = channel.get("id")
-        if channel_id:
-            channels.setdefault(channel_id, channel)
-    for programme in programme_elements:
-        channel_id = programme.get("channel")
-        if channel_id:
-            programmes[channel_id].append(programme)
+        raise SystemExit("ERRO: as origens não contêm canais e programas XMLTV; publicação cancelada.")
 
     # Só considera candidatos que realmente tenham programação no XML recebido.
     by_base: dict[str, set[str]] = defaultdict(set)
