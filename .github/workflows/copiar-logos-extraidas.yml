@@ -1,0 +1,51 @@
+name: Copiar logos extraídas para pasta independente
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - "github/workflows/atualizar-logos.yml"
+    paths:
+      - "copiar-logos-extraidas.trigger"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: copiar-logos-extraidas
+  cancel-in-progress: false
+
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout da branch
+        uses: actions/checkout@v4
+        with:
+          ref: "github/workflows/atualizar-logos.yml"
+      - name: Copiar a pasta completa preservando os arquivos
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_dir="logos-turcas-catalogo/LOGOS-EXTRAIDAS-DAS-PLAYLISTS"
+          target_dir="logos-extraidas"
+          test -d "$source_dir"
+          mkdir -p "$target_dir"
+          cp -a "$source_dir/." "$target_dir/"
+          source_count=$(find "$source_dir" -type f | wc -l)
+          target_count=$(find "$target_dir" -type f | wc -l)
+          echo "Arquivos na origem: $source_count"
+          echo "Arquivos na cópia: $target_count"
+          test "$source_count" -eq "$target_count"
+      - name: Publicar cópia independente
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add logos-extraidas
+          if git diff --cached --quiet; then
+            echo "A cópia já está sincronizada."
+            exit 0
+          fi
+          git commit -m "Copiar logos extraídas para pasta independente"
+          git push origin HEAD:github/workflows/atualizar-logos.yml
