@@ -1,8 +1,8 @@
 {
-  "total": 216,
-  "validos": 113,
-  "falhas": 103,
-  "lentos": 2,
+  "total": 215,
+  "validos": 110,
+  "falhas": 105,
+  "lentos": 4,
   "canais": [
     {
       "canal": "1 - BabyTV",
@@ -11,7 +11,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 261,
+        "ms": 205,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -23,7 +23,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 319,
+        "ms": 560,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -35,7 +35,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1053,
+        "ms": 891,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -47,7 +47,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1450,
+        "ms": 889,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -59,7 +59,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 2550,
+        "ms": 2859,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -71,7 +71,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 290,
+        "ms": 386,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -83,7 +83,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 605,
+        "ms": 791,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -95,7 +95,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 526,
+        "ms": 558,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -107,7 +107,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 523,
+        "ms": 540,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -119,7 +119,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 273,
+        "ms": 203,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -131,7 +131,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 740,
+        "ms": 594,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -143,7 +143,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 499,
+        "ms": 427,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -155,7 +155,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 996,
+        "ms": 1332,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -167,7 +167,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 914,
+        "ms": 956,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -179,7 +179,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 733,
+        "ms": 689,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -191,7 +191,7 @@
       "teste": {
         "status": "FALHA",
         "http": 500,
-        "ms": 833,
+        "ms": 745,
         "tipo": "HTTP",
         "detalhe": "Internal Server Error"
       }
@@ -203,7 +203,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1045,
+        "ms": 935,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -215,7 +215,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1352,
+        "ms": 941,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -227,7 +227,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 426,
+        "ms": 328,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -237,11 +237,11 @@
       "categoria": "Notícias",
       "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist_480p.m3u8",
       "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 910,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
+        "status": "FALHA",
+        "http": null,
+        "ms": 5185,
+        "tipo": "rede",
+        "detalhe": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
       }
     },
     {
@@ -251,7 +251,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 677,
+        "ms": 525,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -263,7 +263,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1261,
+        "ms": 940,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -275,7 +275,7 @@
       "teste": {
         "status": "FALHA",
         "http": 500,
-        "ms": 208,
+        "ms": 184,
         "tipo": "HTTP",
         "detalhe": "Internal Server Error"
       }
@@ -287,7 +287,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 843,
+        "ms": 552,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -299,7 +299,7 @@
       "teste": {
         "status": "FALHA",
         "http": 403,
-        "ms": 609,
+        "ms": 628,
         "tipo": "HTTP",
         "detalhe": "Forbidden"
       }
@@ -311,7 +311,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1380,
+        "ms": 1214,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -323,7 +323,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 676,
+        "ms": 534,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -335,7 +335,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 747,
+        "ms": 751,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -347,7 +347,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1220,
+        "ms": 1056,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -359,7 +359,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 595,
+        "ms": 424,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -371,7 +371,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 577,
+        "ms": 580,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -383,7 +383,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1572,
+        "ms": 274,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -395,7 +395,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 477,
+        "ms": 267,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -407,7 +407,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 153,
+        "ms": 123,
         "tipo": "rede",
         "detalhe": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -419,7 +419,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 836,
+        "ms": 641,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -431,7 +431,7 @@
       "teste": {
         "status": "FALHA",
         "http": 500,
-        "ms": 373,
+        "ms": 571,
         "tipo": "HTTP",
         "detalhe": "Internal Server Error"
       }
@@ -443,7 +443,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 581,
+        "ms": 504,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -455,7 +455,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 93,
+        "ms": 125,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -467,7 +467,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 984,
+        "ms": 857,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -479,7 +479,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 419,
+        "ms": 387,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -491,7 +491,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1154,
+        "ms": 1026,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -503,7 +503,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1325,
+        "ms": 1864,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -515,7 +515,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 81,
+        "ms": 93,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -527,7 +527,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 578,
+        "ms": 582,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -539,7 +539,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 559,
+        "ms": 426,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -551,7 +551,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 659,
+        "ms": 612,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -563,7 +563,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 577,
+        "ms": 599,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -575,7 +575,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 705,
+        "ms": 613,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -587,7 +587,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1201,
+        "ms": 1038,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -599,7 +599,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 799,
+        "ms": 515,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -611,7 +611,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 908,
+        "ms": 916,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -623,7 +623,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 545,
+        "ms": 494,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -635,7 +635,7 @@
       "teste": {
         "status": "FALHA",
         "http": 403,
-        "ms": 705,
+        "ms": 625,
         "tipo": "HTTP",
         "detalhe": "Forbidden"
       }
@@ -647,7 +647,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 234,
+        "ms": 598,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -659,7 +659,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1140,
+        "ms": 1826,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -671,7 +671,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 775,
+        "ms": 742,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -683,7 +683,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1121,
+        "ms": 922,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -695,7 +695,7 @@
       "teste": {
         "status": "FALHA",
         "http": 403,
-        "ms": 578,
+        "ms": 594,
         "tipo": "HTTP",
         "detalhe": "Forbidden"
       }
@@ -706,8 +706,8 @@
       "url": "https://tv-trt1.medya.trt.com.tr/master_480.m3u8",
       "teste": {
         "status": "OK",
-        "http": 206,
-        "ms": 265,
+        "http": 200,
+        "ms": 1110,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -719,7 +719,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1048,
+        "ms": 1388,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -731,7 +731,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1066,
+        "ms": 1060,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -743,7 +743,7 @@
       "teste": {
         "status": "FALHA",
         "http": 403,
-        "ms": 140,
+        "ms": 374,
         "tipo": "HTTP",
         "detalhe": "Forbidden"
       }
@@ -755,7 +755,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 893,
+        "ms": 992,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -767,7 +767,7 @@
       "teste": {
         "status": "FALHA",
         "http": 503,
-        "ms": 400,
+        "ms": 267,
         "tipo": "HTTP",
         "detalhe": "Service Unavailable"
       }
@@ -779,7 +779,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 637,
+        "ms": 483,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -791,7 +791,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 578,
+        "ms": 722,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -803,7 +803,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 2148,
+        "ms": 2184,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -814,10 +814,10 @@
       "url": "https://media.finest.tv/hls/live_480p.m3u8",
       "teste": {
         "status": "FALHA",
-        "http": 404,
-        "ms": 753,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
+        "http": null,
+        "ms": 5266,
+        "tipo": "rede",
+        "detalhe": "<urlopen error timed out>"
       }
     },
     {
@@ -827,7 +827,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 921,
+        "ms": 1282,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -839,7 +839,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 735,
+        "ms": 579,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -851,7 +851,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 677,
+        "ms": 486,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -863,7 +863,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 461,
+        "ms": 265,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -875,7 +875,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 461,
+        "ms": 266,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -887,7 +887,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 898,
+        "ms": 754,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -899,7 +899,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1154,
+        "ms": 848,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -911,7 +911,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 703,
+        "ms": 578,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -923,7 +923,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 476,
+        "ms": 471,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -935,7 +935,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 157,
+        "ms": 101,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -947,7 +947,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1007,
+        "ms": 955,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -959,7 +959,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 407,
+        "ms": 377,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -971,7 +971,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 3937,
+        "ms": 3034,
         "tipo": "HTTP",
         "detalhe": "Resposta recebida"
       }
@@ -983,7 +983,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 4562,
+        "ms": 3461,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -995,7 +995,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1058,
+        "ms": 1114,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1007,7 +1007,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 346,
+        "ms": 241,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1019,7 +1019,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 968,
+        "ms": 764,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1031,7 +1031,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 506,
+        "ms": 725,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1043,7 +1043,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 536,
+        "ms": 420,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1055,7 +1055,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 536,
+        "ms": 709,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1067,7 +1067,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 536,
+        "ms": 608,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1079,7 +1079,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1179,
+        "ms": 1568,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1091,7 +1091,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1322,
+        "ms": 1307,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1103,7 +1103,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 361,
+        "ms": 714,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1115,7 +1115,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1092,
+        "ms": 938,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1127,7 +1127,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 703,
+        "ms": 693,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1139,7 +1139,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 638,
+        "ms": 581,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1151,7 +1151,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 894,
+        "ms": 1536,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1163,7 +1163,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 674,
+        "ms": 627,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1175,7 +1175,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 419,
+        "ms": 312,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1187,7 +1187,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 524,
+        "ms": 413,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1199,7 +1199,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 197,
+        "ms": 294,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1211,7 +1211,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 499,
+        "ms": 224,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1223,7 +1223,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 497,
+        "ms": 774,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1235,7 +1235,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 283,
+        "ms": 202,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1247,7 +1247,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 333,
+        "ms": 665,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1259,7 +1259,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 346,
+        "ms": 161,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1271,7 +1271,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 477,
+        "ms": 492,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1283,7 +1283,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 948,
+        "ms": 1151,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1295,7 +1295,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1152,
+        "ms": 924,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1307,7 +1307,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 568,
+        "ms": 590,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1319,7 +1319,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 834,
+        "ms": 908,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1330,10 +1330,10 @@
       "url": "https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist_480p.m3u8",
       "teste": {
         "status": "FALHA",
-        "http": 500,
-        "ms": 5243,
-        "tipo": "HTTP",
-        "detalhe": "Internal Server Error"
+        "http": null,
+        "ms": 5581,
+        "tipo": "rede",
+        "detalhe": "The read operation timed out"
       }
     },
     {
@@ -1343,7 +1343,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 803,
+        "ms": 926,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1355,7 +1355,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1039,
+        "ms": 838,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1367,1231 +1367,1219 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1634,
+        "ms": 1522,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "115 - Eurosport 1 Turkiye",
-      "categoria": "Esporte",
-      "url": "https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85#all",
-      "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 1413,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "116 - Al Zahra TV Turkic",
+      "canal": "115 - Al Zahra TV Turkic",
       "categoria": "Religiosos",
       "url": "https://ak.imamhussein.live/alzahratvlive/alzahra.smil/alzahrapublish/alzahra_480p/chunks.m3u8",
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 680,
+        "ms": 491,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "117 - Diyanet TV",
+      "canal": "116 - Diyanet TV",
       "categoria": "Religiosos",
       "url": "http://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 646,
+        "ms": 565,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "118 - Diyar TV",
+      "canal": "117 - Diyar TV",
       "categoria": "Religiosos",
       "url": "https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1933,
+        "ms": 1352,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "119 - Dost TV",
+      "canal": "118 - Dost TV",
       "categoria": "Religiosos",
       "url": "https://dost.stream.emsal.im/tv/live_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 839,
+        "ms": 625,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "120 - Lalegül TV",
+      "canal": "119 - Lalegül TV",
       "categoria": "Religiosos",
       "url": "https://lbl.netmedya.net/hls/lalegultv_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 392,
+        "ms": 304,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "121 - Meltem TV",
+      "canal": "120 - Meltem TV",
       "categoria": "Religiosos",
       "url": "https://vhxyrsly.rocketcdn.com/meltemtv/playlist_480p.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 930,
+        "ms": 926,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "122 - MUKABELE TV",
+      "canal": "121 - MUKABELE TV",
       "categoria": "Religiosos",
       "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist/2_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 473,
+        "ms": 480,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "123 - Rehber TV",
+      "canal": "122 - Rehber TV",
       "categoria": "Religiosos",
       "url": "https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono_480p.m3u8",
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 626,
+        "ms": 394,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "124 - Sat7 Türk",
+      "canal": "123 - Sat7 Türk",
       "categoria": "Religiosos",
       "url": "https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 905,
+        "ms": 741,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "125 - Semerkand TV",
+      "canal": "124 - Semerkand TV",
       "categoria": "Religiosos",
       "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/mt_2_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 742,
+        "ms": 811,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "126 - Sercem TV",
+      "canal": "125 - Sercem TV",
       "categoria": "Religiosos",
       "url": "https://canli.sercemtv.com.tr/hls/0/stream_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 530,
+        "ms": 531,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "127 - Vav TV",
+      "canal": "126 - Vav TV",
       "categoria": "Religiosos",
       "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 450,
+        "ms": 488,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "128 - MADINAH TV",
+      "canal": "127 - MADINAH TV",
       "categoria": "Religiosos",
       "url": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/saudi_sunnah-avc1_600000=2-mp4a_145600_ara=3_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 400,
-        "ms": 628,
+        "ms": 544,
         "tipo": "HTTP",
         "detalhe": "Bad Request"
       }
     },
     {
-      "canal": "129 - ABN TURKEY",
+      "canal": "128 - ABN TURKEY",
       "categoria": "Religiosos",
       "url": "https://mediaserver.abnvideos.com/streams/turkish__discipleship_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 270,
+        "ms": 159,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "130 - Makkah TV",
+      "canal": "129 - Makkah TV",
       "categoria": "Religiosos",
       "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist_480p.m3u8#all",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 717,
+        "ms": 533,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "131 - Erzurum Web TV",
+      "canal": "130 - Erzurum Web TV",
       "categoria": "Regionais",
       "url": "https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/playlist.m3u8",
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 506,
+        "ms": 467,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "132 - Kanal 34",
+      "canal": "131 - Kanal 34",
       "categoria": "Regionais",
       "url": "https://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 646,
+        "ms": 529,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "133 - Aksu TV",
+      "canal": "132 - Aksu TV",
       "categoria": "Regionais",
       "url": "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 919,
+        "ms": 1296,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "134 - Alanya Posta TV",
+      "canal": "133 - Alanya Posta TV",
       "categoria": "Regionais",
       "url": "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8",
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 219,
+        "ms": 26,
         "tipo": "rede",
         "detalhe": "<urlopen error [Errno -5] No address associated with hostname>"
       }
     },
     {
-      "canal": "135 - Altas TV",
+      "canal": "134 - Altas TV",
       "categoria": "Regionais",
       "url": "https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8",
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 461,
+        "ms": 285,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
     },
     {
-      "canal": "136 - Anadolu Net TV",
+      "canal": "135 - Anadolu Net TV",
       "categoria": "Regionais",
       "url": "https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 935,
+        "ms": 740,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "137 - Aras TV",
+      "canal": "136 - Aras TV",
       "categoria": "Regionais",
       "url": "http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8",
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 503,
+        "ms": 347,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "138 - ATV Alanya",
+      "canal": "137 - ATV Alanya",
       "categoria": "Regionais",
       "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 488,
+        "ms": 356,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "139 - Bir TV",
+      "canal": "138 - Bir TV",
       "categoria": "Regionais",
       "url": "https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 808,
+        "ms": 488,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "140 - BRTV",
+      "canal": "139 - BRTV",
       "categoria": "Regionais",
       "url": "https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 899,
+        "ms": 1289,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "141 - Bursa TV",
+      "canal": "140 - Bursa TV",
       "categoria": "Regionais",
       "url": "https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8",
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 14,
+        "ms": 133,
         "tipo": "rede",
         "detalhe": "<urlopen error [Errno -5] No address associated with hostname>"
       }
     },
     {
-      "canal": "142 - Cay TV",
+      "canal": "141 - Cay TV",
       "categoria": "Regionais",
       "url": "https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8",
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 460,
+        "ms": 271,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
     },
     {
-      "canal": "143 - Cekmekoy TV",
+      "canal": "142 - Cekmekoy TV",
       "categoria": "Regionais",
       "url": "https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8",
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 350,
+        "ms": 371,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cdn-cekmekoybeltv.yayin.com.tr'. (_ssl.c:1018)>"
       }
     },
     {
-      "canal": "144 - Deniz Postasi TV",
+      "canal": "143 - Deniz Postasi TV",
       "categoria": "Regionais",
       "url": "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 906,
+        "ms": 1377,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "145 - Edessa TV",
+      "canal": "144 - Edessa TV",
       "categoria": "Regionais",
       "url": "https://canli.edessatv.com/hls/stream.m3u8",
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 531,
+        "ms": 409,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "146 - ERTV",
+      "canal": "145 - ERTV",
       "categoria": "Regionais",
       "url": "https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 912,
+        "ms": 702,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "147 - ES TV",
+      "canal": "146 - ES TV",
       "categoria": "Regionais",
       "url": "https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 899,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "148 - ETV Kayseri",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 921,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "149 - ETV Manisa",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 462,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "150 - Gonca TV",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/goncatv/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 462,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "151 - GRT",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_grt/grt1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 921,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
-      }
-    },
-    {
-      "canal": "152 - Hunat TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 897,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "153 - Icel TV",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 460,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "154 - Kanal 3",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 917,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "155 - Kanal 12",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 918,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "156 - Kanal 15",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 895,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "157 - Kanal 23",
-      "categoria": "Regionais",
-      "url": "https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 530,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "158 - Kanal 26",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 924,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "159 - Kanal 32",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 460,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "160 - Kanal 33",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 466,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "161 - Kanal 58",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 920,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "162 - Kanal 68",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanal68/kanal68/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 917,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
-      }
-    },
-    {
-      "canal": "163 - Kanal Firat",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 923,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "164 - Kanal Hayat",
-      "categoria": "Regionais",
-      "url": "https://tbn02a.ltnschedule.com/hls/nx21i.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 34,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [Errno -5] No address associated with hostname>"
-      }
-    },
-    {
-      "canal": "165 - Kanal Urfa",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 461,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "166 - Kanal V",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 913,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "167 - Kanal Z",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanalz/kanalz/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 920,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
-      }
-    },
-    {
-      "canal": "168 - Kardelen TV",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 463,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "169 - Kay TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 918,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "170 - Kent Turk",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 904,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "171 - Kocaeli TV",
-      "categoria": "Regionais",
-      "url": "https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 767,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "172 - Konya Olay TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 930,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "173 - Line TV",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 462,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "174 - MaviKaradeniz TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 917,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "175 - Meltem TV",
-      "categoria": "Regionais",
-      "url": "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 745,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "176 - Mercan TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 912,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "177 - MTurk TV",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 459,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "178 - On 6",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanal16/kanal16/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 918,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
-      }
-    },
-    {
-      "canal": "179 - On4 TV",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 464,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "180 - Oncu TV",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/oncurtv/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 461,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "181 - Qaf TV",
-      "categoria": "Regionais",
-      "url": "https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 204,
-        "ms": 212,
-        "tipo": "HTTP",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "182 - Sun RTV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 895,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "183 - Tempo TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 947,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "184 - Ton TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 899,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "185 - Trakya Turk",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_trakyaturk/trakyaturk/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 902,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
-      }
-    },
-    {
-      "canal": "186 - TV 1",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 465,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "187 - TV 41",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 923,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "188 - TV 42",
-      "categoria": "Regionais",
-      "url": "https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 5183,
-        "tipo": "rede",
-        "detalhe": "<urlopen error timed out>"
-      }
-    },
-    {
-      "canal": "189 - TV 52",
-      "categoria": "Regionais",
-      "url": "https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 463,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
-      }
-    },
-    {
-      "canal": "190 - TV 264",
-      "categoria": "Regionais",
-      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 747,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "191 - TV Den",
-      "categoria": "Regionais",
-      "url": "http://canli.tvden.com.tr/hls/live.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 942,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "192 - TYT Turk",
-      "categoria": "Regionais",
-      "url": "https://cdn-tytturk.yayin.com.tr/tytturk/index.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 14,
-        "tipo": "rede",
-        "detalhe": "<urlopen error [Errno -5] No address associated with hostname>"
-      }
-    },
-    {
-      "canal": "193 - Urfa Natik TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 911,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "194 - UU TV 2",
-      "categoria": "Regionais",
-      "url": "https://uskudarunv.mediatriple.net/uskudarunv/uskudar2/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 1118,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
-      }
-    },
-    {
-      "canal": "195 - Van 65 TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 904,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "196 - Vizyon 58 TV",
-      "categoria": "Regionais",
-      "url": "https://live.artidijitalmedya.com/artidijital_vizyon58/vizyon58/playlist.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 922,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
-      }
-    },
-    {
-      "canal": "197 - Euro Star TV",
-      "categoria": "Canais Internacionais",
-      "url": "https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/index.m3u8?st=HCg4SD7b4VrSUb9N5j54CQ&e=1796094669",
-      "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 384,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "198 - Mekameleen TV",
-      "categoria": "Canais Internacionais",
-      "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000_480p.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 515,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "199 - Almahriah TV",
-      "categoria": "Canais Internacionais",
-      "url": "https://starmenajo.com/hls/almahriah/index.m3u8?checkedby:iptvcat.net",
-      "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 555,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "200 - Elsharq TV",
-      "categoria": "Canais Internacionais",
-      "url": "https://mn-nl.mncdn.com/elsharq_live/live/playlist_480p.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 676,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "201 - Kanal Avrupa",
-      "categoria": "Canais Internacionais",
-      "url": "http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v3a1/mono_480p.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 346,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
-      }
-    },
-    {
-      "canal": "202 - Syria TV",
-      "categoria": "Canais Internacionais",
-      "url": "https://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_480p/chunks_dvr.m3u8",
-      "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 836,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "203 - Balkan Türk",
-      "categoria": "Canais Internacionais",
-      "url": "https://live.euromediacenter.com/balkanturktv/index_480p.m3u8",
-      "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 643,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
-      }
-    },
-    {
-      "canal": "204 - Thaqalayn TV",
-      "categoria": "Canais Internacionais",
-      "url": "http://62.60.207.173:8080/hls/thaqalayn/1_2/index_480p.m3u8?tkn=751218219",
-      "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 802,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "205 - RTG International",
-      "categoria": "Canais Internacionais",
-      "url": "http://213.91.179.28:8000/play/a0bw",
-      "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 919,
-        "tipo": "HTTP",
-        "detalhe": "Resposta recebida"
-      }
-    },
-    {
-      "canal": "206 - MC EU TV",
-      "categoria": "Canais Internacionais",
-      "url": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live",
-      "teste": {
-        "status": "OK",
-        "http": 200,
         "ms": 1070,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "207 - Persiana Türkiye",
+      "canal": "147 - ETV Kayseri",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 756,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "148 - ETV Manisa",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 279,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "149 - Gonca TV",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/goncatv/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 254,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "150 - GRT",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_grt/grt1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": 404,
+        "ms": 740,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
+      }
+    },
+    {
+      "canal": "151 - Hunat TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 1207,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "152 - Icel TV",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 255,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "153 - Kanal 3",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 898,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "154 - Kanal 12",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 1452,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "155 - Kanal 15",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 700,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "156 - Kanal 23",
+      "categoria": "Regionais",
+      "url": "https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 396,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "157 - Kanal 26",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 740,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "158 - Kanal 32",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 265,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "159 - Kanal 33",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 259,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "160 - Kanal 58",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 748,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "161 - Kanal 68",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal68/kanal68/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": 404,
+        "ms": 1089,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
+      }
+    },
+    {
+      "canal": "162 - Kanal Firat",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 1467,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "163 - Kanal Hayat",
+      "categoria": "Regionais",
+      "url": "https://tbn02a.ltnschedule.com/hls/nx21i.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 72,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [Errno -5] No address associated with hostname>"
+      }
+    },
+    {
+      "canal": "164 - Kanal Urfa",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 245,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "165 - Kanal V",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 1159,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "166 - Kanal Z",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanalz/kanalz/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": 404,
+        "ms": 1071,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
+      }
+    },
+    {
+      "canal": "167 - Kardelen TV",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 242,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "168 - Kay TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 749,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "169 - Kent Turk",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 753,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "170 - Kocaeli TV",
+      "categoria": "Regionais",
+      "url": "https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 506,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "171 - Konya Olay TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 735,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "172 - Line TV",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 275,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "173 - MaviKaradeniz TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 1102,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "174 - Meltem TV",
+      "categoria": "Regionais",
+      "url": "https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 812,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "175 - Mercan TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 758,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "176 - MTurk TV",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 264,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "177 - On 6",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal16/kanal16/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": 404,
+        "ms": 704,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
+      }
+    },
+    {
+      "canal": "178 - On4 TV",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 270,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "179 - Oncu TV",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/oncurtv/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 270,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "180 - Qaf TV",
+      "categoria": "Regionais",
+      "url": "https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 204,
+        "ms": 618,
+        "tipo": "HTTP",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "181 - Sun RTV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 1197,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "182 - Tempo TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 738,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "183 - Ton TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 698,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "184 - Trakya Turk",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_trakyaturk/trakyaturk/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": 404,
+        "ms": 752,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
+      }
+    },
+    {
+      "canal": "185 - TV 1",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 238,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "186 - TV 41",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 1253,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "187 - TV 42",
+      "categoria": "Regionais",
+      "url": "https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 5274,
+        "tipo": "rede",
+        "detalhe": "<urlopen error timed out>"
+      }
+    },
+    {
+      "canal": "188 - TV 52",
+      "categoria": "Regionais",
+      "url": "https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 246,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
+      }
+    },
+    {
+      "canal": "189 - TV 264",
+      "categoria": "Regionais",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 654,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "190 - TV Den",
+      "categoria": "Regionais",
+      "url": "http://canli.tvden.com.tr/hls/live.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 999,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "191 - TYT Turk",
+      "categoria": "Regionais",
+      "url": "https://cdn-tytturk.yayin.com.tr/tytturk/index.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": null,
+        "ms": 37,
+        "tipo": "rede",
+        "detalhe": "<urlopen error [Errno -5] No address associated with hostname>"
+      }
+    },
+    {
+      "canal": "192 - Urfa Natik TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 740,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "193 - UU TV 2",
+      "categoria": "Regionais",
+      "url": "https://uskudarunv.mediatriple.net/uskudarunv/uskudar2/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": 404,
+        "ms": 939,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
+      }
+    },
+    {
+      "canal": "194 - Van 65 TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 740,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "195 - Vizyon 58 TV",
+      "categoria": "Regionais",
+      "url": "https://live.artidijitalmedya.com/artidijital_vizyon58/vizyon58/playlist.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": 404,
+        "ms": 702,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
+      }
+    },
+    {
+      "canal": "196 - Euro Star TV",
+      "categoria": "Canais Internacionais",
+      "url": "https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/index.m3u8?st=HCg4SD7b4VrSUb9N5j54CQ&e=1796094669",
+      "teste": {
+        "status": "FALHA",
+        "http": 410,
+        "ms": 181,
+        "tipo": "HTTP",
+        "detalhe": "Gone"
+      }
+    },
+    {
+      "canal": "197 - Mekameleen TV",
+      "categoria": "Canais Internacionais",
+      "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000_480p.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 200,
+        "ms": 433,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "198 - Almahriah TV",
+      "categoria": "Canais Internacionais",
+      "url": "https://starmenajo.com/hls/almahriah/index.m3u8?checkedby:iptvcat.net",
+      "teste": {
+        "status": "OK",
+        "http": 206,
+        "ms": 469,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "199 - Elsharq TV",
+      "categoria": "Canais Internacionais",
+      "url": "https://mn-nl.mncdn.com/elsharq_live/live/playlist_480p.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 200,
+        "ms": 565,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "200 - Kanal Avrupa",
+      "categoria": "Canais Internacionais",
+      "url": "http://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v3a1/mono_480p.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": 404,
+        "ms": 259,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
+      }
+    },
+    {
+      "canal": "201 - Syria TV",
+      "categoria": "Canais Internacionais",
+      "url": "https://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_480p/chunks_dvr.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 200,
+        "ms": 826,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "202 - Balkan Türk",
+      "categoria": "Canais Internacionais",
+      "url": "https://live.euromediacenter.com/balkanturktv/index_480p.m3u8",
+      "teste": {
+        "status": "FALHA",
+        "http": 404,
+        "ms": 511,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
+      }
+    },
+    {
+      "canal": "203 - Thaqalayn TV",
+      "categoria": "Canais Internacionais",
+      "url": "http://62.60.207.173:8080/hls/thaqalayn/1_2/index_480p.m3u8?tkn=751218219",
+      "teste": {
+        "status": "OK",
+        "http": 200,
+        "ms": 764,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "204 - RTG International",
+      "categoria": "Canais Internacionais",
+      "url": "http://213.91.179.28:8000/play/a0bw",
+      "teste": {
+        "status": "OK",
+        "http": 200,
+        "ms": 824,
+        "tipo": "HTTP",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "205 - MC EU TV",
+      "categoria": "Canais Internacionais",
+      "url": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live",
+      "teste": {
+        "status": "OK",
+        "http": 200,
+        "ms": 1296,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "206 - Persiana Türkiye",
       "categoria": "Canais Internacionais",
       "url": "https://turkhls.persiana.live/hls/stream_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 520,
+        "ms": 366,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "208 - INTV Australia",
+      "canal": "207 - INTV Australia",
       "categoria": "Canais Internacionais",
       "url": "http://tv1.intv.mk:1935/live/intv/index_480p.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 571,
+        "ms": 591,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "209 - İSVİÇRE TV",
+      "canal": "208 - İSVİÇRE TV",
       "categoria": "Canais Internacionais",
       "url": "https://i41.ozelip.com:3269/hybrid/play_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 712,
+        "ms": 528,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "210 - JÎN TV",
+      "canal": "209 - JÎN TV",
       "categoria": "Canais Internacionais",
       "url": "https://live.jintv.org/medialive/jintv_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 855,
+        "ms": 802,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "211 - 4U Family (persa)",
+      "canal": "210 - 4U Family (persa)",
       "categoria": "Canais Internacionais",
       "url": "https://familyhls.4utv.live/hls/stream_480p.m3u8",
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 501,
+        "ms": 403,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
     },
     {
-      "canal": "212 - Spacetoon Turkey",
+      "canal": "211 - Spacetoon Turkey",
       "categoria": "Infantis",
       "url": "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1056,
+        "ms": 1017,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "213 - TRT Arabi",
+      "canal": "212 - TRT Arabi",
       "categoria": "Canais Internacionais",
       "url": "https://tv-trtarabi.medya.trt.com.tr/master_480.m3u8",
       "teste": {
         "status": "OK",
-        "http": 200,
-        "ms": 239,
+        "http": 206,
+        "ms": 636,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "214 - TRT Avaz",
+      "canal": "213 - TRT Avaz",
       "categoria": "Canais Internacionais",
       "url": "https://tv-trtavaz.medya.trt.com.tr/master_480.m3u8",
       "teste": {
         "status": "OK",
-        "http": 206,
-        "ms": 417,
+        "http": 200,
+        "ms": 759,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "215 - TRT Kurdî",
+      "canal": "214 - TRT Kurdî",
       "categoria": "Canais Internacionais",
       "url": "https://tv-trtkurdi.medya.trt.com.tr/master_480.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 551,
+        "ms": 556,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
     },
     {
-      "canal": "216 - TRT Türk",
+      "canal": "215 - TRT Türk",
       "categoria": "Canais Internacionais",
       "url": "https://tv-trtturk.medya.trt.com.tr/master_480.m3u8",
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 590,
+        "ms": 580,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
