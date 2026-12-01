@@ -29,7 +29,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-          cache: ""
 
       - name: Baixar o gerador iptv-org/epg
         run: git clone --depth 1 https://github.com/iptv-org/epg.git /tmp/iptv-org-epg
