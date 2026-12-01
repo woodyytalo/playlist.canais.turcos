@@ -1338,3 +1338,15 @@ As URLs abaixo substituem referências locais antigas que retornavam 404. Foram 
 | TRT EBA Ortaokul | https://upload.wikimedia.org/wikipedia/commons/4/41/TRT_EBA_TV_Ortaokul_logo.svg | Fonte candidata identificada na pesquisa; validar disponibilidade e identidade visual na conversão. |
 
 Pendente: Dost (canal musical). A imagem de Dost TV é de uma emissora religiosa distinta e não foi associada. O endereço anterior permanece sem substituição até surgir uma fonte inequívoca. A playlist não deve receber a logo religiosa por engano.
+
+---
+
+## 6. Inventário das logos encontradas nos dois backups
+
+Foi criado `INVENTARIO-LOGOS-BACKUPS.csv` com todas as URLs `tvg-logo` HTTP/HTTPS encontradas em `Backup 1.m3u` e `Backup 2.m3u`, deduplicadas por URL e associadas aos nomes de canais e aos arquivos de origem.
+
+- Backup 1: 1 entradas; 1373 referências de logo; 922 URLs únicas.
+- Backup 2: 0 entradas; 1220 referências de logo; 907 URLs únicas.
+- Inventário consolidado: 972 URLs únicas.
+- **Importante:** a presença de uma URL em um backup não comprova que a imagem seja oficial nem que tenha transparência real. Esses dois campos ficam marcados como pendentes até baixar e inspecionar cada imagem.
+- As imagens não foram substituídas nem os backups foram alterados. A transparência deve ser confirmada pelo canal alfa do PNG; colocar uma imagem sobre um canvas transparente não remove automaticamente o fundo opaco original.
