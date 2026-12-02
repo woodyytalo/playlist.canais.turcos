@@ -49,3 +49,16 @@ KRAL FM | KRAL_FM
 PAL NOSTALJİ | PAL_NOSTALJİ
 CANLI 1 | CANLI_1
 CANLI 2 | CANLI_2
+
+# FONTES XMLTV — programação e horários
+# Estas fontes fornecem dados de programação; são arquivos XMLTV compactados (.xml.gz).
+# Digiturk
+https://iptv-org.github.io/epg/guides/tr/digiturk.com.tr.epg.xml.gz
+# D-Smart
+https://iptv-org.github.io/epg/guides/tr/dsmart.com.tr.epg.xml.gz
+# TV+
+https://iptv-org.github.io/epg/guides/tr/tvplus.com.tr.epg.xml.gz
+
+# IMPORTANTE: os feeds são fontes separadas. O player precisa conseguir associar
+# os tvg-id deste arquivo aos IDs de canal existentes em cada XMLTV. A inclusão
+# dos endereços não garante cobertura de todos os 43 canais.
