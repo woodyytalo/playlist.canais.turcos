@@ -5,50 +5,51 @@
 # Canais extraídos: 43
 # IDs únicos: 43
 
+
 # Nome do canal | tvg-id
-TRT 1 | TRT_1
-TRT 2 | TRT_2
-ATV | ATV
-SHOW TV | SHOW_TV
-STAR TV | STAR_TV
-KANAL D | KANAL_D
-KANAL 7 | KANAL_7
-TV 8 | TV_8
-NOW | NOW
-BEYAZ TV | BEYAZ_TV
-360 | 360
-TEVE 2 | TEVE_2
-A2 | A2
-TRT BELGESEL | TRT_BELGESEL
-DMAX | DMAX
-TLC | TLC
-TGRT BELGESEL | TGRT_BELGESEL
-TRT HABER | TRT_HABER
-NTV | NTV
-HABERTURK | HABERTURK
-CNNTURK | CNNTURK
-TGRT HABER | TGRT_HABER
-TV100 | TV100
-HABER GLOBAL | HABER_GLOBAL
-A HABER | A_HABER
 24 TV | 24_TV
-ULKE TV | ULKE_TV
-TVNET | TVNET
-BLOOMBERGHT | BLOOMBERGHT
-EKOTURK | EKOTURK
-CNBC-E | CNBC_E
-TRT SPOR | TRT_SPOR
-TRT SPOR YILDIZ | TRT_SPOR_YILDIZ
+360 | 360
+A HABER | A_HABER
 A SPOR | A_SPOR
+A2 | A2
+ATV | ATV
 BEIN SPORT HABER | BEIN_SPORT_HABER
-SPORTSTV | SPORTSTV
-TIVIBU SPOR | TIVIBU_SPOR
-FB TV | FB _TV
-RADYO 7 | RADYO_7
-KRAL FM | KRAL_FM
-PAL NOSTALJİ | PAL_NOSTALJİ
+BEYAZ TV | BEYAZ_TV
+BLOOMBERGHT | BLOOMBERGHT
 CANLI 1 | CANLI_1
 CANLI 2 | CANLI_2
+CNBC-E | CNBC_E
+CNNTURK | CNNTURK
+DMAX | DMAX
+EKOTURK | EKOTURK
+FB TV | FB _TV
+HABER GLOBAL | HABER_GLOBAL
+HABERTURK | HABERTURK
+KANAL 7 | KANAL_7
+KANAL D | KANAL_D
+KRAL FM | KRAL_FM
+NOW | NOW
+NTV | NTV
+PAL NOSTALJİ | PAL_NOSTALJİ
+RADYO 7 | RADYO_7
+SHOW TV | SHOW_TV
+SPORTSTV | SPORTSTV
+STAR TV | STAR_TV
+TEVE 2 | TEVE_2
+TGRT BELGESEL | TGRT_BELGESEL
+TGRT HABER | TGRT_HABER
+TIVIBU SPOR | TIVIBU_SPOR
+TLC | TLC
+TRT 1 | TRT_1
+TRT 2 | TRT_2
+TRT BELGESEL | TRT_BELGESEL
+TRT HABER | TRT_HABER
+TRT SPOR | TRT_SPOR
+TRT SPOR YILDIZ | TRT_SPOR_YILDIZ
+TV 8 | TV_8
+TV100 | TV100
+TVNET | TVNET
+ULKE TV | ULKE_TV
 
 # FONTES XMLTV — programação e horários
 # Estas fontes fornecem dados de programação; são arquivos XMLTV compactados (.xml.gz).
@@ -58,7 +59,6 @@ https://iptv-org.github.io/epg/guides/tr/digiturk.com.tr.epg.xml.gz
 https://iptv-org.github.io/epg/guides/tr/dsmart.com.tr.epg.xml.gz
 # TV+
 https://iptv-org.github.io/epg/guides/tr/tvplus.com.tr.epg.xml.gz
-
 # IMPORTANTE: os feeds são fontes separadas. O player precisa conseguir associar
 # os tvg-id deste arquivo aos IDs de canal existentes em cada XMLTV. A inclusão
 # dos endereços não garante cobertura de todos os 43 canais.
