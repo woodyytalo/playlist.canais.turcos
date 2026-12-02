@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-01 14:06 UTC
+- Executado em: 2026-12-02 19:15 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **215**
 - URLs únicas: **212**
@@ -9,10 +9,10 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| LINK NÃO ENCONTRADO (404) | 130 |
-| ACESSÍVEL NO AMBIENTE DO TESTE | 60 |
+| LINK NÃO ENCONTRADO (404) | 128 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 63 |
 | FALHA DE CONEXÃO (URLError) | 17 |
-| ACESSO NEGADO — possível restrição regional ou autorização | 3 |
+| ACESSO NEGADO — possível restrição regional ou autorização | 2 |
 | FALHA DE CONEXÃO (ConnectionResetError) | 2 |
 | ERRO HTTP 400 | 1 |
 | ERRO HTTP 410 | 1 |
@@ -29,8 +29,8 @@
 | 5 - Spacetoon Türkiye | \`live-tr-next.spacetoongo.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 6 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 7 - TRT Diyanet Çocuk | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 8 - Zarok TV Kurmanji | \`zindikurmanci.zaroktv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 9 - Zarok TV Sorani | \`zindisorani.zaroktv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 10 - BabyFirst TV | \`cdn.fast.jwp.services\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 11 - 24 TV | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 12 - Lider Haber | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -45,12 +45,12 @@
 | 21 - Ekotürk | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 22 - Flash Haber TV | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 23 - Haber Global | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 24 - Haber61 TV | \`cdn-haber61tv.yayin.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 24 - Haber61 TV | \`cdn-haber61tv.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 25 - Habertürk | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 26 - Halk TV | \`halktv.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 27 - İlke TV | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 28 - NTV | \`dogus-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
-| 29 - TELE1 | \`tele1-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 29 - TELE1 | \`tele1-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 30 - TGRT Haber | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 31 - TRT Haber | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 32 - TRT World | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -65,7 +65,7 @@
 | 41 - TYT TÜRK | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 42 - Life TV | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 43 - KRT | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 44 - 360 TV | \`turkmedya-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 44 - 360 TV | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 45 - 4U TV | \`hls.4utv.live\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 46 - A2 | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 47 - ATV | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -82,7 +82,7 @@
 | 58 - teve2 | \`demiroren.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 59 - TRT 1 | \`blutv-test-live.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
 | 60 - TV8 | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 61 - TV4 | \`turkmedya-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 61 - TV4 | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 62 - TRT Genç | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 63 - Tabii | \`ceokzokgtd.erbvr.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 64 - BBC First Türkiye | \`88.212.15.29\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
@@ -112,13 +112,13 @@
 | 88 - NR1 Dance | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 89 - Number 1 TV | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 90 - Power Dance TV | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 91 - Power Love TV | \`listen.powerapp.com.tr\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 91 - Power Love TV | \`livetv.powerapp.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 92 - PowerTürk Taptaze | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 93 - TRT Müzik | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 94 - Kral Pop | \`dygvideo.dygdigital.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 95 - NR1 Fashion One | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 96 - PowerTürk TV | \`powerturk.blutv.com\` | FALHA DE CONEXÃO (URLError) | - |
-| 97 - KN Music TV | \`cdn4.yayin.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| 97 - KN Music TV | \`cdn4.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 98 - Dost | \`yayin.santraltr.com\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 99 - Company TV | \`5929b138b139d.streamlock.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 100 - Güçlü TV | \`yayin.santraltr.com\` | LINK NÃO ENCONTRADO (404) | 404 |
@@ -131,7 +131,7 @@
 | 107 - Power TV (480p) | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 108 - A Spor | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 109 - FB TV | \`1hskrdto.rocketcdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 110 - HT Spor TV | \`ciner.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 110 - HT Spor TV | \`ciner.daioncdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 111 - TAY TV | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 112 - TJK TV | \`kool.ws\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 113 - Ekol Sports | \`ekoltv-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
