@@ -102,6 +102,10 @@ https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest/1_480p.m3u
 
 
 #EXTINF:0 tvg-id="24TV.tr" tvg-chno="11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="11 - 24 TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",11 - 24 TV
+#EXTINF:0 tvg-id="24TV.tr" tvg-chno="11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="11 - 24 TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",11 - 24 TV [720p]
+https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8
+#EXTINF:0 tvg-id="24TV.tr" tvg-chno="11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="11 - 24 TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",11 - 24 TV [1080p]
+https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -122,6 +126,8 @@ https://kool.ws/vavoo-iptv/play/70369886837bb68700663
 
 
 #EXTINF:0 tvg-id="AHaber.tr" tvg-chno="13" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="13 - A Haber" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",13 - A Haber
+#EXTINF:0 tvg-id="AHaber.tr" tvg-chno="13" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="13 - A Haber" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",13 - A Haber [1080p]
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -142,6 +148,8 @@ https://kool.ws/vavoo-iptv/play/389201701482a8da622d92
 
 
 #EXTINF:0 tvg-id="BenguturkTV.tr" tvg-chno="15" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="15 - Bengü Türk" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",15 - Bengü Türk
+#EXTINF:0 tvg-id="BenguturkTV.tr" tvg-chno="15" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="15 - Bengü Türk" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",15 - Bengü Türk [720p]
+https://tv.ensonhaber.com/benguturk/benguturk_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -152,6 +160,8 @@ https://kool.ws/vavoo-iptv/play/3030241554f63b28d76ab2
 
 
 #EXTINF:0 tvg-id="BloombergHT.tr" tvg-chno="16" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="16 - Bloomberg HT" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",16 - Bloomberg HT
+#EXTINF:0 tvg-id="BloombergHT.tr" tvg-chno="16" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="16 - Bloomberg HT" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",16 - Bloomberg HT [720p]
+https://ciner-live.daioncdn.net/bloomberght/bloomberght_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -202,6 +212,8 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 
 
 #EXTINF:0 tvg-id="Ekoturk.tr" tvg-chno="21" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="21 - Ekotürk" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",21 - Ekotürk
+#EXTINF:0 tvg-id="Ekoturk.tr" tvg-chno="21" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="21 - Ekotürk" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",21 - Ekotürk [720p]
+https://ekoturk.blutv.com/blutv_ekoturk2/live_720p2000000kbps/index.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -222,6 +234,8 @@ https://kool.ws/vavoo-iptv/play/3806979011e0d72cfb10fc
 
 
 #EXTINF:0 tvg-id="HaberGlobal.tr" tvg-chno="23" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="23 - Haber Global" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",23 - Haber Global
+#EXTINF:0 tvg-id="HaberGlobal.tr" tvg-chno="23" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="23 - Haber Global" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",23 - Haber Global [720p]
+https://tv.ensonhaber.com/haberglobal/haberglobal_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -242,6 +256,10 @@ https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 
 
 #EXTINF:0 tvg-id="HaberTurkTV.tr" tvg-chno="25" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="25 - Habertürk" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",25 - Habertürk
+#EXTINF:0 tvg-id="HaberTurkTV.tr" tvg-chno="25" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="25 - Habertürk" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",25 - Habertürk [720p]
+https://ciner-live.daioncdn.net/haberturktv/haberturktv_720p.m3u8
+#EXTINF:0 tvg-id="HaberTurkTV.tr" tvg-chno="25" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="25 - Habertürk" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",25 - Habertürk [1080p]
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -252,6 +270,8 @@ https://kool.ws/vavoo-iptv/play/24027723806f7d250c32c3
 
 
 #EXTINF:0 tvg-id="HalkTV.tr" tvg-chno="26" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="26 - Halk TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",26 - Halk TV
+#EXTINF:0 tvg-id="HalkTV.tr" tvg-chno="26" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="26 - Halk TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",26 - Halk TV [720p]
+https://halktv-live.daioncdn.net/halktv/halktv_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -272,6 +292,8 @@ https://kool.ws/vavoo-iptv/play/174351018825b7f2625f46
 
 
 #EXTINF:0 tvg-id="NTV.tr" tvg-chno="28" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="28 - NTV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",28 - NTV
+#EXTINF:0 tvg-id="NTV.tr" tvg-chno="28" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="28 - NTV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",28 - NTV [720p]
+https://dogus-live.daioncdn.net/ntv/ntv_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -282,6 +304,8 @@ https://dogus-live.daioncdn.net/ntv/ntv.m3u8
 
 
 #EXTINF:0 tvg-id="Tele1.tr" tvg-chno="29" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="29 - TELE1" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",29 - TELE1
+#EXTINF:0 tvg-id="Tele1.tr" tvg-chno="29" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="29 - TELE1" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",29 - TELE1 [720p]
+https://mn-nl.mncdn.com/blutv_tele1_dvr/live_720p2000000/index.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -292,6 +316,8 @@ https://tele1-live.ercdn.net/tele1/tele1.m3u8#all
 
 
 #EXTINF:0 tvg-id="TGRTHaber.tr" tvg-chno="30" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="30 - TGRT Haber" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",30 - TGRT Haber
+#EXTINF:0 tvg-id="TGRTHaber.tr" tvg-chno="30" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="30 - TGRT Haber" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",30 - TGRT Haber [720p]
+https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -332,6 +358,8 @@ https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 
 
 #EXTINF:0 tvg-id="tv100.tr" tvg-chno="34" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="34 - TV100" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",34 - TV100
+#EXTINF:0 tvg-id="tv100.tr" tvg-chno="34" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="34 - TV100" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",34 - TV100 [1080p]
+https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -362,6 +390,8 @@ https://mn-nl.mncdn.com/tvnet/tvnet/chunklist.m3u8
 
 
 #EXTINF:0 tvg-id="UlkeTV.tr" tvg-chno="37" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="37 - Ülke TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",37 - Ülke TV
+#EXTINF:0 tvg-id="UlkeTV.tr" tvg-chno="37" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="37 - Ülke TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",37 - Ülke TV [720p]
+https://ulketv.blutv.com/blutv_ulketv2/live_720p2000000kbps/index.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -372,6 +402,8 @@ https://kool.ws/vavoo-iptv/play/216740557e70566075e32
 
 
 #EXTINF:0 tvg-id="SozcuTV.tr" tvg-chno="38" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="38 - Sözcü TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",38 - Sözcü TV
+#EXTINF:0 tvg-id="SozcuTV.tr" tvg-chno="38" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="38 - Sözcü TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",38 - Sözcü TV [720p]
+https://szctvdvr.blutv.com/blutv_szctv_dvr/live_720p4350000kbps/index.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -382,6 +414,8 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/s
 
 
 #EXTINF:0 tvg-id="EkolTv.tr" tvg-chno="39" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="39 - Ekol TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",39 - Ekol TV
+#EXTINF:0 tvg-id="EkolTv.tr" tvg-chno="39" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="39 - Ekol TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",39 - Ekol TV [1080p]
+https://ekoltv-live.ercdn.net/ekoltv/ekoltv_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -422,6 +456,8 @@ https://kool.ws/vavoo-iptv/play/3572490349f5368e3d7944
 
 
 #EXTINF:0 tvg-id="KRT.tr" tvg-chno="43" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="43 - KRT" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",43 - KRT
+#EXTINF:0 tvg-id="KRT.tr" tvg-chno="43" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Notícias" tvg-name="43 - KRT" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",43 - KRT [720p]
+https://krtdvr.blutv.com/blutv_krt_live_dvr/live_720p4350000kbps/index.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -432,6 +468,8 @@ https://kool.ws/vavoo-iptv/play/331685130407411552595
 
 
 #EXTINF:0 tvg-id="360TV.tr" tvg-chno="44" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="44 - 360 TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",44 - 360 TV
+#EXTINF:0 tvg-id="360TV.tr" tvg-chno="44" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="44 - 360 TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",44 - 360 TV [1080p]
+https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -452,6 +490,8 @@ https://hls.4utv.live/hls/stream.m3u8
 
 
 #EXTINF:0 tvg-id="A2TV.tr" tvg-chno="46" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="46 - A2" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",46 - A2
+#EXTINF:0 tvg-id="A2TV.tr" tvg-chno="46" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="46 - A2" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",46 - A2 [720p]
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -462,6 +502,10 @@ https://kool.ws/vavoo-iptv/play/201905527745e40d41f657
 
 
 #EXTINF:0 tvg-id="ATV.tr" tvg-chno="47" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="47 - ATV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",47 - ATV
+#EXTINF:0 tvg-id="ATV.tr" tvg-chno="47" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="47 - ATV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",47 - ATV [480p]
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_480p.m3u8
+#EXTINF:0 tvg-id="ATV.tr" tvg-chno="47" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="47 - ATV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",47 - ATV [1080p]
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -472,6 +516,10 @@ https://kool.ws/vavoo-iptv/play/4559304258567c5d6cd2a
 
 
 #EXTINF:0 tvg-id="BeyazTV.tr" tvg-chno="48" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="48 - Beyaz TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",48 - Beyaz TV
+#EXTINF:0 tvg-id="BeyazTV.tr" tvg-chno="48" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="48 - Beyaz TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",48 - Beyaz TV [720p]
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
+#EXTINF:0 tvg-id="BeyazTV.tr" tvg-chno="48" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="48 - Beyaz TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",48 - Beyaz TV [1080p]
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -522,6 +570,10 @@ https://kool.ws/vavoo-iptv/play/916532487174bf814970d
 
 
 #EXTINF:0 tvg-id="KanalD.tr" tvg-chno="53" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="53 - Kanal D" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",53 - Kanal D
+#EXTINF:0 tvg-id="KanalD.tr" tvg-chno="53" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="53 - Kanal D" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",53 - Kanal D [720p]
+https://demiroren-live.daioncdn.net/kanald/kanald_720p.m3u8?app=kanald_web&ce=3
+#EXTINF:0 tvg-id="KanalD.tr" tvg-chno="53" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="53 - Kanal D" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",53 - Kanal D [1080p]
+https://demiroren-live.daioncdn.net/kanald/kanald_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -542,6 +594,10 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-sams
 
 
 #EXTINF:0 tvg-id="NOWTV.tr@SD" tvg-chno="55" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="55 - NOW" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",55 - NOW
+#EXTINF:0 tvg-id="NOWTV.tr@SD" tvg-chno="55" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="55 - NOW" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",55 - NOW [480p]
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8
+#EXTINF:0 tvg-id="NOWTV.tr@SD" tvg-chno="55" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="55 - NOW" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",55 - NOW [720p]
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -552,6 +608,10 @@ https://kool.ws/vavoo-iptv/play/31051840561fc5d2fb58a5
 
 
 #EXTINF:0 tvg-id="ShowTv.tr" tvg-chno="56" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="56 - Show TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",56 - Show TV
+#EXTINF:0 tvg-id="ShowTv.tr" tvg-chno="56" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="56 - Show TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",56 - Show TV [720p]
+https://ciner-live.daioncdn.net/showtv/showtv_720p.m3u8
+#EXTINF:0 tvg-id="ShowTv.tr" tvg-chno="56" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="56 - Show TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",56 - Show TV [1080p]
+https://ciner-live.daioncdn.net/showtv/showtv_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -562,6 +622,8 @@ https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-3
 
 
 #EXTINF:0 tvg-id="StarTV.tr" tvg-chno="57" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="57 - Star TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",57 - Star TV
+#EXTINF:0 tvg-id="StarTV.tr" tvg-chno="57" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="57 - Star TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",57 - Star TV [720p]
+https://dogus-live.daioncdn.net/startv/startv_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -572,6 +634,8 @@ https://dogus-yayin-gurubu.koprulu2.workers.dev/startv.m3u8
 
 
 #EXTINF:0 tvg-id="Teve2.tr" tvg-chno="58" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="58 - teve2" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",58 - teve2
+#EXTINF:0 tvg-id="Teve2.tr" tvg-chno="58" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="58 - teve2" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",58 - teve2 [720p]
+https://demiroren-live.daioncdn.net/teve2/teve2_720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -582,6 +646,8 @@ https://demiroren.daioncdn.net/teve2/teve2_1080p.m3u8?&sid=8a5c11fnaetz&app=6aab
 
 
 #EXTINF:0 tvg-id="TRT1.tr" tvg-chno="59" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="59 - TRT 1" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",59 - TRT 1
+#EXTINF:0 tvg-id="TRT1.tr" tvg-chno="59" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="59 - TRT 1" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",59 - TRT 1 [720p]
+https://trt.daioncdn.net/trt-1/master_720p.m3u8?app=web
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -592,6 +658,10 @@ https://blutv-test-live.ercdn.net/test/trt1_1080p.m3u8
 
 
 #EXTINF:0 tvg-id="TV8.tr" tvg-chno="60" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="60 - TV8" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",60 - TV8
+#EXTINF:0 tvg-id="TV8.tr" tvg-chno="60" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="60 - TV8" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",60 - TV8 [720p]
+https://tv8-live.daioncdn.net/tv8/tv8_720p.m3u8
+#EXTINF:0 tvg-id="TV8.tr" tvg-chno="60" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="60 - TV8" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",60 - TV8 [1080p]
+https://tv8-live.daioncdn.net/tv8/tv8_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -602,6 +672,10 @@ https://kool.ws/vavoo-iptv/play/2693299013444c726b1ee4
 
 
 #EXTINF:0 tvg-id="TV4.tr" tvg-chno="61" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="61 - TV4" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",61 - TV4
+#EXTINF:0 tvg-id="TV4.tr" tvg-chno="61" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="61 - TV4" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",61 - TV4 [720p]
+https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8
+#EXTINF:0 tvg-id="TV4.tr" tvg-chno="61" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Entretenimento" tvg-name="61 - TV4" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",61 - TV4 [1080p]
+https://turkmedya-live.ercdn.net/tv4/tv4_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -742,6 +816,8 @@ https://kool.ws/vavoo-iptv/play/17706996443661c5809131
 
 
 #EXTINF:-1 tvg-id="ShowMax.tr@HD" tvg-chno="75" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" tvg-name="75 - Show Max" group-title="Entretenimento" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",75 - Show Max
+#EXTINF:-1 tvg-id="ShowMax.tr@HD" tvg-chno="75" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" tvg-name="75 - Show Max" group-title="Entretenimento" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",75 - Show Max [1080p]
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_1080p.m3u8
 #EXTVLCOPT:network-caching=1000
 #EXTVLCOPT:adaptive-maxheight=1080
 #EXTVLCOPT:adaptive-maxheight=480
@@ -1019,6 +1095,8 @@ https://lightning-now80s-samsungnz.amagi.tv/playlist480p.m3u8
 
 
 #EXTINF:0 tvg-id="nowrock.tr" tvg-chno="103" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Música" tvg-name="103 - NOW ROCK" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",103 - NOW ROCK
+#EXTINF:0 tvg-id="nowrock.tr" tvg-chno="103" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Música" tvg-name="103 - NOW ROCK" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",103 - NOW ROCK [720p]
+https://lightning-now90s-samsungnz.amagi.tv/playlist720p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1109,6 +1187,8 @@ https://kool.ws/vavoo-iptv/play/1534287048d3b84ea2e278
 
 
 #EXTINF:0 tvg-id="TJKTV.tr" tvg-chno="112" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Esporte" tvg-name="112 - TJK TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",112 - TJK TV
+#EXTINF:0 tvg-id="TJKTV.tr" tvg-chno="112" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Television_icon.svg" group-title="Esporte" tvg-name="112 - TJK TV" tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/refs/heads/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR",112 - TJK TV [1080p]
+https://tjktv-live.tjk.org/tjktv_1080p.m3u8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
