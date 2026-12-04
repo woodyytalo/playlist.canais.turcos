@@ -5,6 +5,26 @@ https://kool.ws/vavoo-iptv/play/34167439548d49014dff91
 #EXTVLCOPT:http-origin=https://kool.ws
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="1TV GEO",1TV GEO
 https://tv.cdn.xsg.ge/gpb-1tv/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-name="24 RAW" group-title="24",24 RAW
+https://kool.ws/vavoo-iptv/play/536029186d3e964e7e9db
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://kool.ws/
+#EXTVLCOPT:http-origin=https://kool.ws
+#EXTINF:-1 tvg-name="4K TR: 24 HD" group-title="24",4K TR: 24 HD
+https://kool.ws/vavoo-iptv/play/19981681222fca08eb4e83
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://kool.ws/
+#EXTVLCOPT:http-origin=https://kool.ws
+#EXTINF:-1 tvg-name="24 KITCHEN" tvg-logo="https://logo.huhu.to/logo?c=3295699287.png" group-title="24 KITCHEN",24 KITCHEN
+https://kool.ws/vavoo-iptv/play/329569928726734a4497dc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://kool.ws/
+#EXTVLCOPT:http-origin=https://kool.ws
+#EXTINF:-1 tvg-name="24 KITCHEN HD" group-title="24 KITCHEN",24 KITCHEN HD
+https://kool.ws/vavoo-iptv/play/42853502477bb17264f322
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://kool.ws/
+#EXTVLCOPT:http-origin=https://kool.ws
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="24 TV",24 TV HD
 https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="24 HABER HD+ SD" group-title="24 TV",24 HABER HD+ SD
@@ -17,28 +37,8 @@ https://kool.ws/vavoo-iptv/play/38229012391e140a7f75ba
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-name="24 KITCHEN" tvg-logo="https://logo.huhu.to/logo?c=3295699287.png" group-title="24 TV",24 KITCHEN
-https://kool.ws/vavoo-iptv/play/329569928726734a4497dc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://kool.ws/
-#EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-name="24 KITCHEN HD" group-title="24 TV",24 KITCHEN HD
-https://kool.ws/vavoo-iptv/play/42853502477bb17264f322
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://kool.ws/
-#EXTVLCOPT:http-origin=https://kool.ws
 #EXTINF:-1 tvg-name="24" group-title="24 TV",24
 https://kool.ws/vavoo-iptv/play/17029379329ed4b84db05f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://kool.ws/
-#EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-name="24 RAW" group-title="24 TV",24 RAW
-https://kool.ws/vavoo-iptv/play/536029186d3e964e7e9db
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://kool.ws/
-#EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-name="4K TR: 24 HD" group-title="24 TV",4K TR: 24 HD
-https://kool.ws/vavoo-iptv/play/19981681222fca08eb4e83
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
@@ -286,7 +286,7 @@ https://kool.ws/vavoo-iptv/play/9558066722545d9635261
 #EXTVLCOPT:http-origin=https://kool.ws
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Aksu TV",Aksu TV (720p)
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-name="AKSU TV" tvg-logo="https://logo.huhu.to/logo?c=2170702658.png" group-title="AKSU TV",AKSU TV
+#EXTINF:-1 tvg-name="AKSU TV" tvg-logo="https://logo.huhu.to/logo?c=2170702658.png" group-title="Aksu TV",AKSU TV
 https://kool.ws/vavoo-iptv/play/2170702658173e1813ae19
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
@@ -308,7 +308,7 @@ https://kool.ws/vavoo-iptv/play/208882947efd1028551d8
 #EXTVLCOPT:http-origin=https://kool.ws
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Alanya Posta TV",Alanya Posta TV (1080p)
 https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-name="ALANYA POSTA TV" group-title="ALANYA POSTA TV",ALANYA POSTA TV
+#EXTINF:-1 tvg-name="ALANYA POSTA TV" group-title="Alanya Posta TV",ALANYA POSTA TV
 https://kool.ws/vavoo-iptv/play/287303002844eef20b99c6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
@@ -327,7 +327,7 @@ https://kool.ws/vavoo-iptv/play/809445873afba8a319cea
 https://starmenajo.com/hls/almahriah/index.m3u8?checkedby:iptvcat.net
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Altas TV",Altas TV (1080p)
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-name="ALTAS TV" tvg-logo="https://logo.huhu.to/logo?c=769414837.png" group-title="ALTAS TV",ALTAS TV
+#EXTINF:-1 tvg-name="ALTAS TV" tvg-logo="https://logo.huhu.to/logo?c=769414837.png" group-title="Altas TV",ALTAS TV
 https://kool.ws/vavoo-iptv/play/76941483786c9c7e5bf21
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
@@ -550,7 +550,7 @@ https://kool.ws/vavoo-iptv/play/22284968562a623d1b95b4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-id="BBCEARTH.tr" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="BBC Earth", BBC Earth
+#EXTINF:-1 tvg-id="BBCEARTH.tr" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="BBC EARTH", BBC Earth
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TR:BBC EARTH UHD" tvg-logo="https://i0.wp.com/resim.yayins.com/belgesel/bbcearth.png" group-title="BBC EARTH",TR:BBC EARTH UHD
@@ -1261,6 +1261,9 @@ https://kool.ws/vavoo-iptv/play/3124431103898180a5f0f6
 #EXTINF:-1 tvg-name="TR:CIFTCI TV HD" tvg-logo="https://i0.wp.com/resim.yayins.com/belgesel/ciftcitv.png" group-title="CIFTCI TV",TR:CIFTCI TV HD
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/2e09378d-9a30-4c6a-909c-c41b585ec495.m3u
 
+#EXTINF:-1 tvg-id="ÇİFTÇİ TV" tvg-name="ÇİFTÇİ TV" tvg-logo="https://i.ibb.co/vHwMgx0/ciftci.png" group-title="CIFTCI TV",ÇİFTÇİ TV
+https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
+
 #EXTINF:-1 tvg-name="CINE 1" group-title="CINE 1",CINE 1
 https://kool.ws/vavoo-iptv/play/8310527316ed669cb8b77
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -1573,13 +1576,13 @@ https://kool.ws/vavoo-iptv/play/1971533218d98819b6b508
 #EXTVLCOPT:http-origin=https://kool.ws
 #EXTINF:0 tvg-country="TR" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/cnbc-e-buyuk.png?rkt=DfS6Tgv6Hjr93k3" group-title="CNBC-e",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-id="cnbc-e.tr" tvg-name="CNBC-E" tvg-logo="https://i.ibb.co/kcpSwmK/cnbce.png"group-title="CNBC-E", CNBC-E
+#EXTINF:-1 tvg-id="cnbc-e.tr" tvg-name="CNBC-E" tvg-logo="https://i.ibb.co/kcpSwmK/cnbce.png"group-title="CNBC-e", CNBC-E
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 
-#EXTINF:-1 tvg-name="TR:CNBC-Ê UHD" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/cnbce.png" group-title="CNBC-Ê",TR:CNBC-Ê UHD
+#EXTINF:-1 tvg-name="TR:CNBC-Ê UHD" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/cnbce.png" group-title="CNBC-e",TR:CNBC-Ê UHD
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/ee56ff09-a6a5-4052-9539-d318528b5d0d.m3u
 
-#EXTINF:-1 tvg-name="TR:CNBC-Ê HD" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/cnbce.png" group-title="CNBC-Ê",TR:CNBC-Ê HD
+#EXTINF:-1 tvg-name="TR:CNBC-Ê HD" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/cnbce.png" group-title="CNBC-e",TR:CNBC-Ê HD
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/6545eef1-e9e1-4aad-90c8-087eebbcede4.m3u
 
 #EXTINF:-1 tvg-name="4K TR: CNN T RK HD" group-title="CNN T RK",4K TR: CNN T RK HD
@@ -1639,17 +1642,14 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/b39e156a-aa7c-4995-a739-3953c3b
 #EXTINF:-1 tvg-name="TR:COCUK SMART HD" tvg-logo="https://i0.wp.com/resim.yayins.com/cocuk/smarttv.png" group-title="COCUK SMART",TR:COCUK SMART HD
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/b7eb5a16-1418-4f8f-98e1-ae97670bb3a7.m3u
 
-#EXTINF:-1 tvg-name="TR:COSMO SPORTS HD" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/cosmo-sports.png" group-title="COSMO SPORTS",TR:COSMO SPORTS HD
-http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/58746adb-02b1-4e6e-a622-290066a2a65f.m3u
-
-#EXTINF:-1 tvg-id="ÇİFTÇİ TV" tvg-name="ÇİFTÇİ TV" tvg-logo="https://i.ibb.co/vHwMgx0/ciftci.png" group-title="ÇİFTÇİ TV",ÇİFTÇİ TV
-https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-
-#EXTINF:-1 tvg-name="ÇOCUK SMART" tvg-logo="https://logo.huhu.to/logo?c=1884291733.png" group-title="ÇOCUK SMART",ÇOCUK SMART
+#EXTINF:-1 tvg-name="ÇOCUK SMART" tvg-logo="https://logo.huhu.to/logo?c=1884291733.png" group-title="COCUK SMART",ÇOCUK SMART
 https://kool.ws/vavoo-iptv/play/1884291733f97af60f283a
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
+#EXTINF:-1 tvg-name="TR:COSMO SPORTS HD" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/cosmo-sports.png" group-title="COSMO SPORTS",TR:COSMO SPORTS HD
+http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/58746adb-02b1-4e6e-a622-290066a2a65f.m3u
+
 #EXTINF:-1 tvg-name="D Ğ N TV (GERMANY)" group-title="D Ğ N TV (GERMANY)",D Ğ N TV (GERMANY)
 https://kool.ws/vavoo-iptv/play/2660902091c248c72d0cd6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -2723,7 +2723,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/e3378959-1ba9-4734-9480-b75f33e
 
 #EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/NrxHGnb.png" group-title="Hunat TV",Hunat TV (480p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-name="HUNAT TV" tvg-logo="https://logo.huhu.to/logo?c=1602719314.png" group-title="HUNAT TV",HUNAT TV
+#EXTINF:-1 tvg-name="HUNAT TV" tvg-logo="https://logo.huhu.to/logo?c=1602719314.png" group-title="Hunat TV",HUNAT TV
 https://kool.ws/vavoo-iptv/play/1602719314ed9049107b07
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
@@ -2763,6 +2763,9 @@ https://kool.ws/vavoo-iptv/play/174351018825b7f2625f46
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
+#EXTINF:-1 tvg-id="ILKE TV.tr" tvg-name="ILKE TV.tr" tvg-logo="https://i.ibb.co/gLhpBRK8/ilke.png" group-title="ILKE TV", İLKE TV
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+
 #EXTINF:-1 tvg-name="IZ TV" group-title="IZ TV",IZ TV
 https://kool.ws/vavoo-iptv/play/3847791361fc30e8aeff33
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -2773,9 +2776,6 @@ https://kool.ws/vavoo-iptv/play/666189323a5c95459735b
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-id="ILKE TV.tr" tvg-name="ILKE TV.tr" tvg-logo="https://i.ibb.co/gLhpBRK8/ilke.png" group-title="İLKE TV", İLKE TV
-https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-
 #EXTINF:-1 tvg-name="KADIRGA" group-title="KADIRGA",KADIRGA
 https://kool.ws/vavoo-iptv/play/2717283979bbc89b971f6e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -3041,7 +3041,7 @@ https://kool.ws/vavoo-iptv/play/7046897870b9485f78db8
 #EXTINF:-1 tvg-name="TR:KIBRIS GENC TV" tvg-logo="https://i0.wp.com/resim.yayins.com/ulkeler/kibris.png" group-title="KIBRIS GENC TV",TR:KIBRIS GENC TV
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/8d58bb5c-6c48-4d14-b75d-4d2044e00b58.m3u
 
-#EXTINF:-1 tvg-name="KIBRIS GENÇ TV" tvg-logo="https://logo.huhu.to/logo?c=3115477419.png" group-title="KIBRIS GENÇ TV",KIBRIS GENÇ TV
+#EXTINF:-1 tvg-name="KIBRIS GENÇ TV" tvg-logo="https://logo.huhu.to/logo?c=3115477419.png" group-title="KIBRIS GENC TV",KIBRIS GENÇ TV
 https://kool.ws/vavoo-iptv/play/311547741928e82131a818
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
@@ -4864,7 +4864,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/d4cddc47-b636-4c78-959c-d187ac7
 
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Sun RTV",Sun RTV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-name="SUN RTV" tvg-logo="https://logo.huhu.to/logo?c=2354543811.png" group-title="SUN RTV",SUN RTV
+#EXTINF:-1 tvg-name="SUN RTV" tvg-logo="https://logo.huhu.to/logo?c=2354543811.png" group-title="Sun RTV",SUN RTV
 https://kool.ws/vavoo-iptv/play/235454381152b8bdc405cf
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
@@ -5333,7 +5333,7 @@ https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8?checkedb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-name="TON TV" tvg-logo="https://logo.huhu.to/logo?c=3855597416.png" group-title="TON TV",TON TV
+#EXTINF:-1 tvg-name="TON TV" tvg-logo="https://logo.huhu.to/logo?c=3855597416.png" group-title="Ton TV",TON TV
 https://kool.ws/vavoo-iptv/play/385559741691e8e41971e8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
