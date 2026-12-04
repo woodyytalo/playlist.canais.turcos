@@ -1,8 +1,8 @@
 {
   "total": 215,
-  "validos": 61,
-  "falhas": 154,
-  "lentos": 2,
+  "validos": 63,
+  "falhas": 152,
+  "lentos": 1,
   "canais": [
     {
       "canal": "1 - BabyTV",
@@ -11,7 +11,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 853,
+        "ms": 649,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -23,7 +23,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 224,
+        "ms": 198,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -35,7 +35,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 607,
+        "ms": 514,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -47,7 +47,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 600,
+        "ms": 493,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -59,7 +59,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 2486,
+        "ms": 1889,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -69,11 +69,11 @@
       "categoria": "Infantis",
       "url": "https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8",
       "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 581,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
+        "status": "FALHA",
+        "http": 403,
+        "ms": 102,
+        "tipo": "HTTP",
+        "detalhe": "Forbidden"
       }
     },
     {
@@ -83,7 +83,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 692,
+        "ms": 495,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -95,7 +95,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 515,
+        "ms": 434,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -107,7 +107,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 417,
+        "ms": 436,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -119,7 +119,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 235,
+        "ms": 66,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -131,7 +131,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 654,
+        "ms": 513,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -143,7 +143,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 636,
+        "ms": 513,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -155,7 +155,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 624,
+        "ms": 625,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -167,7 +167,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 617,
+        "ms": 509,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -179,7 +179,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 655,
+        "ms": 629,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -191,7 +191,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 643,
+        "ms": 508,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -203,7 +203,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 957,
+        "ms": 1000,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -215,7 +215,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 128,
+        "ms": 129,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -227,7 +227,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 659,
+        "ms": 504,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -237,11 +237,11 @@
       "categoria": "Notícias",
       "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8",
       "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 5203,
-        "tipo": "rede",
-        "detalhe": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+        "status": "OK",
+        "http": 206,
+        "ms": 686,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
       }
     },
     {
@@ -251,7 +251,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 647,
+        "ms": 629,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -263,7 +263,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 625,
+        "ms": 609,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -275,7 +275,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 631,
+        "ms": 477,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -287,7 +287,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 518,
+        "ms": 405,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -299,7 +299,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 677,
+        "ms": 834,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -311,7 +311,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 997,
+        "ms": 1008,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -323,7 +323,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 561,
+        "ms": 493,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -335,7 +335,7 @@
       "teste": {
         "status": "FALHA",
         "http": 403,
-        "ms": 684,
+        "ms": 364,
         "tipo": "HTTP",
         "detalhe": "Forbidden"
       }
@@ -345,11 +345,11 @@
       "categoria": "Notícias",
       "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8#all",
       "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 870,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
+        "status": "OK",
+        "http": 206,
+        "ms": 903,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
       }
     },
     {
@@ -359,7 +359,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 582,
+        "ms": 1303,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -371,7 +371,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 613,
+        "ms": 628,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -383,7 +383,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 592,
+        "ms": 609,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -395,7 +395,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 286,
+        "ms": 288,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -407,7 +407,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 709,
+        "ms": 457,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -419,7 +419,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 696,
+        "ms": 467,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -431,7 +431,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 576,
+        "ms": 305,
         "tipo": "rede",
         "detalhe": "Remote end closed connection without response"
       }
@@ -443,7 +443,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 626,
+        "ms": 630,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -455,7 +455,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 71,
+        "ms": 61,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -467,7 +467,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 655,
+        "ms": 501,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -479,7 +479,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 286,
+        "ms": 157,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -491,7 +491,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 609,
+        "ms": 491,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -503,7 +503,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 623,
+        "ms": 630,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -515,7 +515,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 606,
+        "ms": 501,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -527,7 +527,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 712,
+        "ms": 480,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -539,7 +539,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 584,
+        "ms": 350,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -551,7 +551,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 642,
+        "ms": 625,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -563,7 +563,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 649,
+        "ms": 607,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -575,7 +575,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 720,
+        "ms": 577,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -587,7 +587,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 798,
+        "ms": 600,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -599,7 +599,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 275,
+        "ms": 271,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -611,7 +611,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 571,
+        "ms": 604,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -623,7 +623,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 553,
+        "ms": 607,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -635,7 +635,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 538,
+        "ms": 606,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -647,7 +647,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 737,
+        "ms": 185,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -659,7 +659,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 577,
+        "ms": 519,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -671,7 +671,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1018,
+        "ms": 874,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -683,7 +683,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 32,
+        "ms": 16,
         "tipo": "rede",
         "detalhe": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -695,7 +695,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 762,
+        "ms": 700,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -707,7 +707,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 250,
+        "ms": 102,
         "tipo": "rede",
         "detalhe": "<urlopen error [Errno -2] Name or service not known>"
       }
@@ -719,7 +719,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 598,
+        "ms": 609,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -731,7 +731,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 659,
+        "ms": 381,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -743,7 +743,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 579,
+        "ms": 606,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -755,7 +755,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 952,
+        "ms": 596,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -767,7 +767,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 265,
+        "ms": 224,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -779,7 +779,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 566,
+        "ms": 388,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -791,7 +791,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 377,
+        "ms": 285,
         "tipo": "rede",
         "detalhe": "Remote end closed connection without response"
       }
@@ -803,7 +803,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 590,
+        "ms": 608,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -815,7 +815,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 558,
+        "ms": 491,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -827,7 +827,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 543,
+        "ms": 606,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -839,7 +839,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 825,
+        "ms": 512,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -851,7 +851,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 579,
+        "ms": 401,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -863,7 +863,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 571,
+        "ms": 613,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -875,7 +875,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 268,
+        "ms": 278,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -887,7 +887,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 571,
+        "ms": 627,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -899,7 +899,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 577,
+        "ms": 514,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -911,7 +911,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1540,
+        "ms": 982,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -923,7 +923,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 426,
+        "ms": 304,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -935,7 +935,7 @@
       "teste": {
         "status": "FALHA",
         "http": 403,
-        "ms": 103,
+        "ms": 64,
         "tipo": "HTTP",
         "detalhe": "Forbidden"
       }
@@ -947,7 +947,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 605,
+        "ms": 496,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -959,7 +959,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 385,
+        "ms": 237,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -971,7 +971,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 3699,
+        "ms": 3527,
         "tipo": "HTTP",
         "detalhe": "Resposta recebida"
       }
@@ -983,7 +983,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 795,
+        "ms": 511,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -995,7 +995,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 77,
+        "ms": 53,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1007,7 +1007,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 248,
+        "ms": 212,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1019,7 +1019,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 780,
+        "ms": 649,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1031,7 +1031,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 722,
+        "ms": 401,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1043,7 +1043,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 622,
+        "ms": 323,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1055,7 +1055,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 732,
+        "ms": 317,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1067,7 +1067,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 737,
+        "ms": 305,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1079,7 +1079,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1682,
+        "ms": 1121,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1091,7 +1091,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1368,
+        "ms": 645,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1103,7 +1103,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 640,
+        "ms": 490,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1115,7 +1115,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 656,
+        "ms": 601,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1127,7 +1127,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 814,
+        "ms": 398,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1139,7 +1139,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 349,
+        "ms": 302,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1151,7 +1151,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 167,
+        "ms": 34,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'powerturk.blutv.com'. (_ssl.c:1018)>"
       }
@@ -1163,7 +1163,7 @@
       "teste": {
         "status": "FALHA",
         "http": 403,
-        "ms": 568,
+        "ms": 412,
         "tipo": "HTTP",
         "detalhe": "Forbidden"
       }
@@ -1175,7 +1175,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 331,
+        "ms": 298,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1187,7 +1187,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 451,
+        "ms": 337,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1199,7 +1199,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 285,
+        "ms": 209,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1211,7 +1211,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 763,
+        "ms": 699,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1223,7 +1223,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 785,
+        "ms": 685,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1235,7 +1235,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 857,
+        "ms": 22,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1247,7 +1247,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 300,
+        "ms": 299,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1259,7 +1259,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 155,
+        "ms": 223,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1271,7 +1271,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 508,
+        "ms": 429,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1283,7 +1283,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1321,
+        "ms": 633,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1295,7 +1295,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 629,
+        "ms": 493,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1307,7 +1307,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 956,
+        "ms": 821,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1319,7 +1319,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 631,
+        "ms": 508,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1331,7 +1331,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 622,
+        "ms": 510,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1343,7 +1343,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 639,
+        "ms": 494,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1355,7 +1355,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 684,
+        "ms": 405,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1367,7 +1367,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 608,
+        "ms": 624,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1379,7 +1379,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 523,
+        "ms": 375,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1391,7 +1391,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 601,
+        "ms": 602,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1403,7 +1403,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 564,
+        "ms": 515,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1415,7 +1415,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 741,
+        "ms": 492,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1427,7 +1427,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 750,
+        "ms": 618,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1439,7 +1439,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 660,
+        "ms": 495,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1451,7 +1451,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 479,
+        "ms": 295,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1463,7 +1463,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 566,
+        "ms": 601,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1475,7 +1475,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 601,
+        "ms": 604,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1487,7 +1487,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 553,
+        "ms": 516,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1499,7 +1499,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 560,
+        "ms": 420,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1511,7 +1511,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 545,
+        "ms": 294,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1523,7 +1523,7 @@
       "teste": {
         "status": "FALHA",
         "http": 400,
-        "ms": 598,
+        "ms": 464,
         "tipo": "HTTP",
         "detalhe": "Bad Request"
       }
@@ -1535,7 +1535,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 152,
+        "ms": 47,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1547,7 +1547,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 683,
+        "ms": 434,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1559,7 +1559,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 607,
+        "ms": 631,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1571,7 +1571,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 630,
+        "ms": 493,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1583,7 +1583,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 814,
+        "ms": 616,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1595,7 +1595,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 571,
+        "ms": 622,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1607,7 +1607,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 582,
+        "ms": 618,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1619,7 +1619,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1590,
+        "ms": 897,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1631,7 +1631,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 681,
+        "ms": 617,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1643,7 +1643,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 584,
+        "ms": 512,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1655,7 +1655,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 276,
+        "ms": 280,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -1667,7 +1667,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 584,
+        "ms": 506,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1679,7 +1679,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 314,
+        "ms": 190,
         "tipo": "rede",
         "detalhe": "<urlopen error [Errno 111] Connection refused>"
       }
@@ -1691,7 +1691,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 605,
+        "ms": 597,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1703,7 +1703,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 432,
+        "ms": 287,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cdn-cekmekoybeltv.yayin.com.tr'. (_ssl.c:1018)>"
       }
@@ -1715,7 +1715,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1857,
+        "ms": 836,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1727,7 +1727,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 672,
+        "ms": 622,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1739,7 +1739,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 566,
+        "ms": 608,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1751,7 +1751,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 747,
+        "ms": 797,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1763,7 +1763,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 632,
+        "ms": 510,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1775,7 +1775,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 550,
+        "ms": 628,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1787,7 +1787,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 570,
+        "ms": 514,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1799,7 +1799,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1240,
+        "ms": 838,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1811,7 +1811,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 651,
+        "ms": 602,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1823,7 +1823,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 607,
+        "ms": 623,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1835,7 +1835,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 546,
+        "ms": 514,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1847,7 +1847,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 585,
+        "ms": 491,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1859,7 +1859,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 588,
+        "ms": 612,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1871,7 +1871,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 570,
+        "ms": 502,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1883,7 +1883,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 575,
+        "ms": 630,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1895,7 +1895,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 590,
+        "ms": 619,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1907,7 +1907,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 554,
+        "ms": 599,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1919,7 +1919,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 287,
+        "ms": 284,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -1931,7 +1931,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1158,
+        "ms": 825,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1943,7 +1943,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1090,
+        "ms": 832,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1955,7 +1955,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 569,
+        "ms": 627,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1967,7 +1967,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 584,
+        "ms": 480,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1979,7 +1979,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 569,
+        "ms": 482,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1991,7 +1991,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1295,
+        "ms": 606,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2003,7 +2003,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 557,
+        "ms": 499,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2015,7 +2015,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1222,
+        "ms": 482,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2027,7 +2027,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 580,
+        "ms": 623,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2039,7 +2039,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 550,
+        "ms": 479,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2051,7 +2051,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 613,
+        "ms": 483,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2063,7 +2063,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 571,
+        "ms": 491,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2075,7 +2075,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 757,
+        "ms": 653,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2087,7 +2087,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 594,
+        "ms": 601,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2099,7 +2099,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 538,
+        "ms": 483,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2111,7 +2111,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 278,
+        "ms": 271,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -2123,7 +2123,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 626,
+        "ms": 490,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2135,7 +2135,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 276,
+        "ms": 283,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -2147,7 +2147,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 267,
+        "ms": 279,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -2159,7 +2159,7 @@
       "teste": {
         "status": "OK",
         "http": 204,
-        "ms": 525,
+        "ms": 331,
         "tipo": "HTTP",
         "detalhe": "Resposta recebida"
       }
@@ -2171,7 +2171,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 581,
+        "ms": 608,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2183,7 +2183,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 573,
+        "ms": 478,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2195,7 +2195,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 577,
+        "ms": 513,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2207,7 +2207,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 523,
+        "ms": 360,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2219,7 +2219,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 264,
+        "ms": 278,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -2231,7 +2231,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 603,
+        "ms": 604,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2243,7 +2243,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 5297,
+        "ms": 5109,
         "tipo": "rede",
         "detalhe": "<urlopen error timed out>"
       }
@@ -2255,7 +2255,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 252,
+        "ms": 278,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -2267,7 +2267,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 731,
+        "ms": 502,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2279,7 +2279,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 596,
+        "ms": 490,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2291,7 +2291,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 601,
+        "ms": 508,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2303,7 +2303,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1122,
+        "ms": 805,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2315,7 +2315,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1005,
+        "ms": 697,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2327,7 +2327,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1223,
+        "ms": 644,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2339,7 +2339,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1300,
+        "ms": 619,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2351,7 +2351,7 @@
       "teste": {
         "status": "FALHA",
         "http": 410,
-        "ms": 115,
+        "ms": 30,
         "tipo": "HTTP",
         "detalhe": "Gone"
       }
@@ -2363,7 +2363,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 698,
+        "ms": 302,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2375,7 +2375,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 519,
+        "ms": 329,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2385,11 +2385,11 @@
       "categoria": "Canais Internacionais",
       "url": "https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8",
       "teste": {
-        "status": "FALHA",
-        "http": 404,
-        "ms": 372,
-        "tipo": "HTTP",
-        "detalhe": "Not Found"
+        "status": "OK",
+        "http": 200,
+        "ms": 487,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
       }
     },
     {
@@ -2399,7 +2399,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 591,
+        "ms": 595,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2411,7 +2411,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 643,
+        "ms": 451,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2423,7 +2423,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 474,
+        "ms": 365,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2435,7 +2435,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1046,
+        "ms": 1045,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2447,7 +2447,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 858,
+        "ms": 862,
         "tipo": "HTTP",
         "detalhe": "Resposta recebida"
       }
@@ -2459,7 +2459,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1329,
+        "ms": 792,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2471,7 +2471,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 379,
+        "ms": 297,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2483,7 +2483,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 688,
+        "ms": 241,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2495,7 +2495,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 606,
+        "ms": 458,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2507,7 +2507,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 767,
+        "ms": 550,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2519,7 +2519,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 393,
+        "ms": 300,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2531,7 +2531,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1002,
+        "ms": 894,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2543,7 +2543,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 670,
+        "ms": 476,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -2555,7 +2555,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 583,
+        "ms": 494,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2567,7 +2567,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 580,
+        "ms": 504,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -2579,7 +2579,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 559,
+        "ms": 479,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
