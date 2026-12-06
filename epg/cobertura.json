@@ -3,10 +3,10 @@
   "playlist": "Tv.m3u",
   "unique_playlist_ids": 212,
   "matched_exact": 0,
-  "matched_by_verified_base_id": 9,
-  "unmatched": 203,
-  "programmes_in_published_xml": 1164,
-  "channels_in_published_xml": 318,
+  "matched_by_verified_base_id": 7,
+  "unmatched": 205,
+  "programmes_in_published_xml": 890,
+  "channels_in_published_xml": 316,
   "aliases": [
     {
       "playlist_id": "24TV.tr",
@@ -17,20 +17,12 @@
       "source_id": "AHaber.tr@SD"
     },
     {
-      "playlist_id": "APara.tr",
-      "source_id": "APara.tr@SD"
-    },
-    {
       "playlist_id": "BenguturkTV.tr",
       "source_id": "BenguturkTV.tr@SD"
     },
     {
       "playlist_id": "BloombergHT.tr",
       "source_id": "BloombergHT.tr@SD"
-    },
-    {
-      "playlist_id": "A2TV.tr",
-      "source_id": "A2TV.tr@SD"
     },
     {
       "playlist_id": "ATV.tr",
@@ -57,6 +49,7 @@
     "zaroktvsorani.tr",
     "babyfirsttv.tr",
     "LiderHaber.tr",
+    "APara.tr",
     "bloomberght2.tr",
     "CNBCe.tr",
     "CNNTurk.tr",
@@ -86,6 +79,7 @@
     "KRT.tr",
     "360TV.tr",
     "4UTV.tr@SD",
+    "A2TV.tr",
     "bikanal.tr",
     "BirTV.tr@SD",
     "EuroD.tr",
