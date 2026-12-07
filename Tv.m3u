@@ -9,6 +9,15 @@
 #EXTVLCOPT:adaptive-maxheight=360
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 
+-1 tvg-chno="82" tvg-name="TRT Çocuk" group-title="Infantis",82 - TRT Çocuk
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+
 -1 tvg-chno="2" tvg-name="24 TV" group-title="Notícias",2 - 24 TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -307,6 +316,15 @@ https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
+
+-1 tvg-chno="83" tvg-name="TRT Müzik" group-title="Música",83 - TRT Müzik
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
 -1 tvg-chno="33" tvg-name="TJK TV" group-title="Esporte",33 - TJK TV
 #EXTVLCOPT:network-caching=2000
@@ -730,6 +748,33 @@ https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+
+-1 tvg-chno="84" tvg-name="TRT Avaz" group-title="Canais Internacionais",84 - TRT Avaz
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+
+-1 tvg-chno="85" tvg-name="TRT Kurdî" group-title="Canais Internacionais",85 - TRT Kurdî
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+
+-1 tvg-chno="86" tvg-name="TRT TÜRK" group-title="Canais Internacionais",86 - TRT TÜRK
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-chno="1" tvg-name="Kanal Plus" group-title="Canais Internacionais",1 - [939] 0904 - Kanal Plus (984)
 #EXTVLCOPT:network-caching=2000
