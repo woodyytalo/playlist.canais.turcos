@@ -903,3 +903,12 @@ https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
+
+-1 tvg-chno="101" tvg-name="TV 8.5 HD" group-title="Entretenimento",101 - TV 8.5 HD
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
