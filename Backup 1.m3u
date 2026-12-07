@@ -4937,7 +4937,7 @@ https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8?checke
 https://stream.tvcdn.net/yerel/life-tv-kayseri.m3u8
 #EXTINF:-1 tvg-name="LIFE TV KAYSERİ" group-title="IPTV Cat",LIFE TV KAYSERİ
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCEarth.uk@Turkiye" tvg-logo="https://i.imgur.com/nGSsUd4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Canais Internacionais',[172] 0162 - BBC Earth Turkiye",[172] 0162 - BBC Earth Turkiye
+#EXTINF:-1 tvg-id="BBCEarth.uk@Turkiye" tvg-name="BBC Earth Turkiye" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="Canais Internacionais",[172] 0162 - BBC Earth Turkiye
 https://nord.ayakkabiparti.lol/bbc/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.tr@SD" tvg-name="National Geographic (Turkiye)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentários",[1125] 1080 - National Geographic (Turkiye)
 https://nord.ayakkabiparti.lol/natgeo/index.m3u8
@@ -4945,7 +4945,7 @@ https://nord.ayakkabiparti.lol/natgeo/index.m3u8
 https://nord.ayakkabiparti.lol/natgeowild/index.m3u8
 #EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-name="RTG int" tvg-logo="https://i.imgur.com/ZpUNou4.png" group-title="Canais Internacionais",[1283] 1255 - RTG int
 http://213.91.179.28:8000/play/a0bw
-#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-logo="https://i.imgur.com/8FO41es.png" user-agent="Mozilla/5.0 Macintosh; Intel Mac OS X 10_14_5 AppleWebKit/537.36 KHTML,like Gecko Chrome/76.0.3809.25 Safari/537.36" group-title="Notícias",[2930] 24 TV (1080p)
+#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-name="24 TV" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="Notícias",[2930] 24 TV (1080p)
 https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CNBCEurope.uk" tvg-country="EUR" tvg-language="English" tvg-name="CNBC Europe" tvg-logo="https://i.imgur.com/B6sfpDa.png" group-title="Canais Internacionais",[432] 0411 - CNBC Europe
 http://ott-cdn.ucom.am/s65/index.m3u8
