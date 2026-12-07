@@ -711,7 +711,7 @@ https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-chno="80" tvg-name="Kanal Plus" group-title="Canais Internacionais",[939] 0904 - Kanal Plus (984)
+#EXTINF:-1 tvg-chno="1" tvg-name="Kanal Plus" group-title="Canais Internacionais",1 - [939] 0904 - Kanal Plus (984)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -720,7 +720,7 @@ https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="81" tvg-id="RTGint.ru@SD" tvg-name="RTG int" tvg-logo="https://i.imgur.com/ZpUNou4.png" group-title="Canais Internacionais",[1283] 1255 - RTG int (2832)
+#EXTINF:-1 tvg-chno="2" tvg-id="RTGint.ru@SD" tvg-name="RTG int" tvg-logo="https://i.imgur.com/ZpUNou4.png" group-title="Canais Internacionais",2 - [1283] 1255 - RTG int (2832)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
