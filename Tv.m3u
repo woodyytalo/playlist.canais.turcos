@@ -126,6 +126,15 @@ https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTVLCOPT:adaptive-maxheight=360
 https://canli.tgrthaber.com/tgrt.m3u8
 
+-1 tvg-chno="91" tvg-name="CNBC-e" group-title="Notícias",91 - CNBC-e
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+
 -1 tvg-chno="14" tvg-name="360 TV" group-title="Entretenimento",14 - 360 TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
