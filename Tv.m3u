@@ -335,6 +335,15 @@ https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
+-1 tvg-chno="92" tvg-name="DREAM TURK" group-title="Música",92 - DREAM TURK
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+
 -1 tvg-chno="33" tvg-name="TJK TV" group-title="Esporte",33 - TJK TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -721,6 +730,15 @@ https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
+
+-1 tvg-chno="93" tvg-name="Guneydogu TV" group-title="Regionais",93 - Guneydogu TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
 
 -1 tvg-chno="74" tvg-name="Almahriah TV" group-title="Canais Internacionais",74 - Almahriah TV
 #EXTVLCOPT:network-caching=2000
