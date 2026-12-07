@@ -695,6 +695,24 @@ https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=360
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 
+-1 tvg-chno="87" tvg-name="Afroturk TV" group-title="Regionais",87 - Afroturk TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+
+-1 tvg-chno="90" tvg-name="CAY TV" group-title="Regionais",90 - CAY TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
+
 -1 tvg-chno="74" tvg-name="Almahriah TV" group-title="Canais Internacionais",74 - Almahriah TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
