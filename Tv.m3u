@@ -172,6 +172,24 @@ https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 #EXTVLCOPT:adaptive-maxheight=360
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 
+-1 tvg-chno="94" tvg-name="Kanal D" group-title="Entretenimento",94 - Kanal D
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://mn-nl.mncdn.com/blutv_kanald2/live.m3u8
+
+-1 tvg-chno="95" tvg-name="Kanal D Drama" group-title="Entretenimento",95 - Kanal D Drama
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+
 -1 tvg-chno="17" tvg-name="TBMM TV" group-title="Cultura e Educação",17 - TBMM TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
