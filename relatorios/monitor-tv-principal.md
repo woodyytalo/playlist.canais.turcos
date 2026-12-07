@@ -13,8 +13,8 @@ IA externa aguardando o segredo OPENAI_API_KEY. Diagnóstico técnico local exec
 
 | Canal | Categoria | Estado | HTTP | Latência | Tipo | Detalhe |
 |---|---|---|---:|---:|---|---|
-| 1 - [939] 0904 - Kanal Plus (984) | Canais Internacionais | OK | 206 | 1764 ms | HLS | Resposta recebida |
-| 2 - [1283] 1255 - RTG int (2832) | Canais Internacionais | OK | 200 | 818 ms | HTTP | Resposta recebida |
+| 1 - [939] 0904 - Kanal Plus (984) | Canais Internacionais | OK | 206 | 1353 ms | HLS | Resposta recebida |
+| 2 - [1283] 1255 - RTG int (2832) | Canais Internacionais | OK | 200 | 904 ms | HTTP | Resposta recebida |
 
 ## Limites e segurança
 
