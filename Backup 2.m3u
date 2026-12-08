@@ -333,7 +333,7 @@ http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Outras emissoras",FB TV (125)
 #EXTVLCOPT:network-caching=1000
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Outras emissoras",GURBET 24 TV (126)
+#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="IPTV Cat",GURBET 24 TV (126)
 #EXTVLCOPT:network-caching=1000
 http://cdn1-gurbet24.yayin.com.tr/gurbet24/ngrp:gurbet24/playlist.m3u8?checkedby:iptvcat.com
 #EXTINF:0 tvg-country="TR" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="Outras emissoras",HT SPOR (127)
@@ -6552,10 +6552,10 @@ https://kool.ws/vavoo-iptv/play/36148289175cd8b190c841
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Outras emissoras",HEIDI (2356)
 #EXTVLCOPT:network-caching=1000
 https://kool.ws/vavoo-iptv/play/283434169125bc54938165
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Outras emissoras",Helwa TV (2357)
+#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Free IPTV",Helwa TV (2357)
 #EXTVLCOPT:network-caching=1000
 https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/dzflix/helwa.m3u8
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Outras emissoras",Helwa TV (1080p) (2358)
+#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Free IPTV",Helwa TV (1080p) (2358)
 #EXTVLCOPT:network-caching=1000
 https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/dzflix/helwa.m3u8
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Outras emissoras",HISTORY (2359)
@@ -9712,7 +9712,7 @@ https://dogus-yayin-gurubu.koprulu2.workers.dev/startv.m3u8
 #EXTINF:0 tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=699305923.png" group-title="Star TV",Star TV (3480)
 #EXTVLCOPT:network-caching=1000
 https://kool.ws/vavoo-iptv/play/69930592375bf26f3bb25
-#EXTINF:0 tvg-country="TR" tvg-logo="https://i.ibb.co/hY3Z8zx/star-tv.png" group-title="Star TV",Star TV (3481)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.ibb.co/hY3Z8zx/star-tv.png" group-title="Free IPTV",Star TV (3481)
 #EXTVLCOPT:network-caching=1000
 https://raw.githubusercontent.com/ipstreet312/freeiptv/refs/heads/master/ressources/tur/star.m3u8
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Star TV",Star TV (3482)
