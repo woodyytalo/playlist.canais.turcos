@@ -2,7 +2,7 @@
 # Playlist em ordem alfabetica; numeracao exibida junto ao nome; categorias mantidas sem numeracao.
 
 
-#EXTINF:-1 group-title="Free IPTV",E OKUL (1)
+#EXTINF:-1 tvg-name="E OKUL" group-title="Free IPTV",E OKUL (1)
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 
 
@@ -29,7 +29,7 @@ https://tv-trt1.medya.trt.com.tr/master.m3u8
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:-1 tvg-id="TRT.1.HD.tr" tvg-logo="https://cdn.technettv.com/channel/19958/logo_256_1699961525.png" group-title="Free IPTV",TRT 1 (7)
+#EXTINF:-1 tvg-id="TRT.1.HD.tr" tvg-logo="https://cdn.technettv.com/channel/19958/logo_256_1699961525.png" tvg-name="TRT 1" group-title="Free IPTV",TRT 1 (7)
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 
 
@@ -37,7 +37,7 @@ https://tv-trt1.medya.trt.com.tr/master.m3u8
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:-1 tvg-id="TTRT.2.HD.tr" tvg-logo="https://cdn.technettv.com/channel/20315/logo_256_1699961575.png" group-title="Free IPTV",TRT 2 (9)
+#EXTINF:-1 tvg-id="TTRT.2.HD.tr" tvg-logo="https://cdn.technettv.com/channel/20315/logo_256_1699961575.png" tvg-name="TRT 2" group-title="Free IPTV",TRT 2 (9)
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 
 
@@ -83,7 +83,7 @@ https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:-1 group-title="Free IPTV",TRT AVAZ (19)
+#EXTINF:-1 tvg-name="TRT AVAZ" group-title="Free IPTV",TRT AVAZ (19)
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 
 
@@ -157,7 +157,7 @@ https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTp9YQLxlNh3fR8D778pE-vVH97IfnFFtoa_Hf9TTp6g&s=10" group-title="Free IPTV",TRT Spor (35)
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTp9YQLxlNh3fR8D778pE-vVH97IfnFFtoa_Hf9TTp6g&s=10" tvg-name="TRT Spor" group-title="Free IPTV",TRT Spor (35)
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 
 
@@ -202,11 +202,11 @@ https://tv-trtturk.medya.trt.com.tr/master.m3u8
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:-1 group-title="Free IPTV",TRT TÜRK (45)
+#EXTINF:-1 tvg-name="TRT TÜRK" group-title="Free IPTV",TRT TÜRK (45)
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:1800 group-title="IPTV Cat",24 TV HD (46)
+#EXTINF:1800 tvg-name="24 TV HD" group-title="IPTV Cat",24 TV HD (46)
 #EXTVLCOPT:network-caching=1000
 https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8
 
@@ -530,7 +530,7 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/CNBC-e-Logo.png" group-title="IPTV Cat",CNBC-E (114)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/CNBC-e-Logo.png" tvg-name="CNBC-E" group-title="IPTV Cat",CNBC-E (114)
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 
 
@@ -587,7 +587,7 @@ http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 
 
-#EXTINF:0 group-title="IPTV Cat",GURBET 24 TV (126)
+#EXTINF:0 tvg-name="GURBET 24 TV" group-title="IPTV Cat",GURBET 24 TV (126)
 #EXTVLCOPT:network-caching=1000
 http://cdn1-gurbet24.yayin.com.tr/gurbet24/ngrp:gurbet24/playlist.m3u8?checkedby:iptvcat.com
 
@@ -743,7 +743,7 @@ https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
 https://dogus-live.daioncdn.net/startv/startv_720p.m3u8
 
 
-#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/c1zC46V/idYZDje.jpg" group-title="IPTV Cat",TRT Çocuk (720p) (159)
+#EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/c1zC46V/idYZDje.jpg" tvg-name="TRT Çocuk" group-title="IPTV Cat",TRT Çocuk (720p) (159)
 #EXTVLCOPT:network-caching=1000
 https://tv-trtcocuk.live.trt.com.tr/master.m3u8
 
@@ -931,7 +931,7 @@ https://kool.ws/vavoo-iptv/play/2170702658173e1813ae19
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8#all
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="IPTV Hub",AKSU TV (720p) [Geo-blocked] (199)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="AKSU TV" group-title="IPTV Hub",AKSU TV (720p) [Geo-blocked] (199)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/aksutv/bant1/playlist.m3u8
 
@@ -950,7 +950,7 @@ https://kool.ws/vavoo-iptv/play/287303002844eef20b99c6
 https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8#all
 
 
-#EXTINF:-1 tvg-id="AlanyaPostaTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/IgcCGcL.jpeg" group-title="IPTV Hub",Alanya Posta TV (1080p) (203)
+#EXTINF:-1 tvg-id="AlanyaPostaTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/IgcCGcL.jpeg" tvg-name="Alanya Posta TV" group-title="IPTV Hub",Alanya Posta TV (1080p) (203)
 #EXTVLCOPT:network-caching=1000
 http://win4.yayin.com.tr/postatv/postatv/playlist.m3u8
 
@@ -973,12 +973,12 @@ https://kool.ws/vavoo-iptv/play/76941483786c9c7e5bf21
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8#all
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="IPTV Hub",ALTAS TV (720p) [Not 24/7] (208)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="ALTAS TV" group-title="IPTV Hub",ALTAS TV (720p) [Not 24/7] (208)
 #EXTVLCOPT:network-caching=1000
 http://stream.taksimbilisim.com:1935/altastv/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="IPTV Hub",ALTAS TV (720p) [Not 24/7] (209)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="ALTAS TV" group-title="IPTV Hub",ALTAS TV (720p) [Not 24/7] (209)
 #EXTVLCOPT:network-caching=1000
 https://broadcasttr.com:446/altastv/bant1/index.m3u8
 
@@ -1067,7 +1067,7 @@ https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 
 
-#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/6aarbHM.jpg" group-title="IPTV Hub",Bloomberg HT (720p) [Not 24/7] (228)
+#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/6aarbHM.jpg" tvg-name="Bloomberg HT" group-title="IPTV Hub",Bloomberg HT (720p) [Not 24/7] (228)
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/tv/tr/bloomberght/index.m3u8
 
@@ -1109,7 +1109,7 @@ https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8#all
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="CayTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/80d40Qb/e2K5ixJ.png" group-title="IPTV Hub",Cay TV (720p) [Not 24/7] (237)
+#EXTINF:-1 tvg-id="CayTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/80d40Qb/e2K5ixJ.png" tvg-name="Cay TV" group-title="IPTV Hub",Cay TV (720p) [Not 24/7] (237)
 #EXTVLCOPT:network-caching=1000
 http://stream2.taksimbilisim.com:1935/caytv/bant1/CAYTV.m3u8
 
@@ -1244,7 +1244,7 @@ https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/512px-Diyanet_TV_logo.svg.png" group-title="IPTV Hub",DIYANET TV (266)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/512px-Diyanet_TV_logo.svg.png" tvg-name="DIYANET TV" group-title="IPTV Hub",DIYANET TV (266)
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 
 
@@ -1420,7 +1420,7 @@ https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8#all
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
 
 
-#EXTINF:-1 tvg-id="ErzurumWebTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="IPTV Hub",Erzurum Web TV (720p) (303)
+#EXTINF:-1 tvg-id="ErzurumWebTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="Erzurum Web TV" group-title="IPTV Hub",Erzurum Web TV (720p) (303)
 #EXTVLCOPT:network-caching=1000
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/playlist.m3u8
 
@@ -1442,7 +1442,7 @@ https://stream.tvcdn.net/yerel/erzurum-web-tv.m3u8
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/playlist.m3u8
 
 
-#EXTINF:-1 group-title="IPTV Hub",Erzurum Web TV (308)
+#EXTINF:-1 tvg-name="Erzurum Web TV" group-title="IPTV Hub",Erzurum Web TV (308)
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
 
 
@@ -1518,7 +1518,7 @@ https://trs1.aynaott.com/Finans/index.m3u8
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="FinansTurkTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png" group-title="IPTV Hub",Finans Turk TV (720p) (324)
+#EXTINF:-1 tvg-id="FinansTurkTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png" tvg-name="Finans Turk TV" group-title="IPTV Hub",Finans Turk TV (720p) (324)
 #EXTVLCOPT:network-caching=1000
 http://live.arkumedia.com:1935/finansturktv/finansturktv/playlist.m3u8
 
@@ -1537,7 +1537,7 @@ https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="GEM24B.tr@SD" tvg-logo="https://i.imgur.com/8LgdPst.png" group-title="IPTV Hub",GEM 24B (328)
+#EXTINF:-1 tvg-id="GEM24B.tr@SD" tvg-logo="https://i.imgur.com/8LgdPst.png" tvg-name="GEM 24B" group-title="IPTV Hub",GEM 24B (328)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
 
@@ -1546,7 +1546,7 @@ https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMBollywood.tr@SD" tvg-logo="https://i.imgur.com/2XASeBk.png" group-title="IPTV Hub",GEM Bollywood (330)
+#EXTINF:-1 tvg-id="GEMBollywood.tr@SD" tvg-logo="https://i.imgur.com/2XASeBk.png" tvg-name="GEM Bollywood" group-title="IPTV Hub",GEM Bollywood (330)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202
 
@@ -1555,7 +1555,7 @@ https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMComedy.tr@SD" tvg-logo="https://i.imgur.com/FuscfJW.png" group-title="IPTV Hub",GEM Comedy (332)
+#EXTINF:-1 tvg-id="GEMComedy.tr@SD" tvg-logo="https://i.imgur.com/FuscfJW.png" tvg-name="GEM Comedy" group-title="IPTV Hub",GEM Comedy (332)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202
 
@@ -1564,7 +1564,7 @@ https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMDrama.tr@SD" tvg-logo="https://i.imgur.com/k2pGyRH.png" group-title="IPTV Hub",GEM Drama (334)
+#EXTINF:-1 tvg-id="GEMDrama.tr@SD" tvg-logo="https://i.imgur.com/k2pGyRH.png" tvg-name="GEM Drama" group-title="IPTV Hub",GEM Drama (334)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202
 
@@ -1577,7 +1577,7 @@ https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMEntertainment.tr@SD" tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_8.png" group-title="IPTV Hub",GEM Entertainment (337)
+#EXTINF:-1 tvg-id="GEMEntertainment.tr@SD" tvg-logo="https://www.gemgroup.tv/assets/images/channels/icon_8.png" tvg-name="GEM Entertainment" group-title="IPTV Hub",GEM Entertainment (337)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202
 
@@ -1586,7 +1586,7 @@ https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMFilm.tr@SD" tvg-logo="https://i.imgur.com/nrFz3LU.png" group-title="IPTV Hub",GEM Film (339)
+#EXTINF:-1 tvg-id="GEMFilm.tr@SD" tvg-logo="https://i.imgur.com/nrFz3LU.png" tvg-name="GEM Film" group-title="IPTV Hub",GEM Film (339)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202
 
@@ -1595,7 +1595,7 @@ https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMFit.tr@SD" tvg-logo="https://i.imgur.com/7FQxaII.png" group-title="IPTV Hub",GEM Fit (341)
+#EXTINF:-1 tvg-id="GEMFit.tr@SD" tvg-logo="https://i.imgur.com/7FQxaII.png" tvg-name="GEM Fit" group-title="IPTV Hub",GEM Fit (341)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202
 
@@ -1604,7 +1604,7 @@ https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMFood.tr@SD" tvg-logo="https://i.imgur.com/SMtSinK.png" group-title="IPTV Hub",GEM Food (343)
+#EXTINF:-1 tvg-id="GEMFood.tr@SD" tvg-logo="https://i.imgur.com/SMtSinK.png" tvg-name="GEM Food" group-title="IPTV Hub",GEM Food (343)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202
 
@@ -1613,7 +1613,7 @@ https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMJunior.tr@SD" tvg-logo="https://i.imgur.com/jK8yzj2.png" group-title="IPTV Hub",GEM Junior (345)
+#EXTINF:-1 tvg-id="GEMJunior.tr@SD" tvg-logo="https://i.imgur.com/jK8yzj2.png" tvg-name="GEM Junior" group-title="IPTV Hub",GEM Junior (345)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202
 
@@ -1622,7 +1622,7 @@ https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMKids.tr@SD" tvg-logo="https://i.imgur.com/ArkjaFk.png" group-title="IPTV Hub",GEM Kids (347)
+#EXTINF:-1 tvg-id="GEMKids.tr@SD" tvg-logo="https://i.imgur.com/ArkjaFk.png" tvg-name="GEM Kids" group-title="IPTV Hub",GEM Kids (347)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202
 
@@ -1631,7 +1631,7 @@ https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMMifa.tr@SD" tvg-logo="https://i.imgur.com/qlI7o7V.png" group-title="IPTV Hub",GEM Mifa (349)
+#EXTINF:-1 tvg-id="GEMMifa.tr@SD" tvg-logo="https://i.imgur.com/qlI7o7V.png" tvg-name="GEM Mifa" group-title="IPTV Hub",GEM Mifa (349)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202
 
@@ -1644,7 +1644,7 @@ https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMNature.tr@SD" tvg-logo="https://i.imgur.com/ENvOMDQ.png" group-title="IPTV Hub",GEM Nature (352)
+#EXTINF:-1 tvg-id="GEMNature.tr@SD" tvg-logo="https://i.imgur.com/ENvOMDQ.png" tvg-name="GEM Nature" group-title="IPTV Hub",GEM Nature (352)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202
 
@@ -1653,7 +1653,7 @@ https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMOnyx.tr@SD" tvg-logo="https://i.imgur.com/gXRIAw4.png" group-title="IPTV Hub",GEM Onyx (354)
+#EXTINF:-1 tvg-id="GEMOnyx.tr@SD" tvg-logo="https://i.imgur.com/gXRIAw4.png" tvg-name="GEM Onyx" group-title="IPTV Hub",GEM Onyx (354)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202
 
@@ -1667,7 +1667,7 @@ https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202
 https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8
 
 
-#EXTINF:-1 tvg-id="GEMPixel.tr@SD" tvg-logo="https://i.ibb.co/Q3tkbPrn/icon-27.png" group-title="IPTV Hub",GEM Pixel (357)
+#EXTINF:-1 tvg-id="GEMPixel.tr@SD" tvg-logo="https://i.ibb.co/Q3tkbPrn/icon-27.png" tvg-name="GEM Pixel" group-title="IPTV Hub",GEM Pixel (357)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gempixel/index-0.m3u8?token=onetv202
 
@@ -1676,7 +1676,7 @@ https://ca-rt.onetv.app/gempixel/index-0.m3u8?token=onetv202
 https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8
 
 
-#EXTINF:-1 tvg-id="GEMRiver.tr@SD" tvg-logo="https://i.imgur.com/yJ6f1B6.png" group-title="IPTV Hub",GEM River (359)
+#EXTINF:-1 tvg-id="GEMRiver.tr@SD" tvg-logo="https://i.imgur.com/yJ6f1B6.png" tvg-name="GEM River" group-title="IPTV Hub",GEM River (359)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202
 
@@ -1689,7 +1689,7 @@ https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMRubix.tr@SD" tvg-logo="https://i.imgur.com/cDjOj58.png" group-title="IPTV Hub",GEM Rubix (362)
+#EXTINF:-1 tvg-id="GEMRubix.tr@SD" tvg-logo="https://i.imgur.com/cDjOj58.png" tvg-name="GEM Rubix" group-title="IPTV Hub",GEM Rubix (362)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202
 
@@ -1702,7 +1702,7 @@ https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202
 https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMSeries.tr@SD" tvg-logo="https://i.imgur.com/M0WMDXm.png" group-title="IPTV Hub",GEM Series (365)
+#EXTINF:-1 tvg-id="GEMSeries.tr@SD" tvg-logo="https://i.imgur.com/M0WMDXm.png" tvg-name="GEM Series" group-title="IPTV Hub",GEM Series (365)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemseries/index-0.m3u8?token=onetv202
 
@@ -1724,7 +1724,7 @@ https://steep-wildflower-284d.nhhwkiszzzvcuojxdo.workers.dev/?url=https://gg.hls
 https://steep-wildflower-284d.nhhwkiszzzvcuojxdo.workers.dev/?url=https://gg.hls2.xyz/live/IR+-+GEM+Sport/chunks.m3u8
 
 
-#EXTINF:-1 tvg-id="GEMTV.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_16.png" group-title="IPTV Hub",GEM TV (370)
+#EXTINF:-1 tvg-id="GEMTV.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_16.png" tvg-name="GEM TV" group-title="IPTV Hub",GEM TV (370)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202
 
@@ -1746,7 +1746,7 @@ https://gcinemahls.wns.live/hls/stream.m3u8
 https://live.artidijitalmedya.com/artidijital_grt/grt1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="GRT.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="IPTV Hub",GRT (720p) (375)
+#EXTINF:-1 tvg-id="GRT.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="GRT" group-title="IPTV Hub",GRT (720p) (375)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/grt/bant1/chunks.m3u8
 
@@ -1860,7 +1860,7 @@ https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 
 
-#EXTINF:-1 group-title="IPTV Hub",Haber61 TV (720p) [Not 24/7] (399)
+#EXTINF:-1 tvg-name="Haber61 TV" group-title="IPTV Hub",Haber61 TV (720p) [Not 24/7] (399)
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 
 
@@ -1899,7 +1899,7 @@ https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8#top50
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 
 
-#EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.dsmart.com.tr/epg/images/0x50/5f607969cfef0b1593f28f74" group-title="IPTV Hub",Haber Global (720p) [Not 24/7] (407)
+#EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.dsmart.com.tr/epg/images/0x50/5f607969cfef0b1593f28f74" tvg-name="Haber Global" group-title="IPTV Hub",Haber Global (720p) [Not 24/7] (407)
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/tv/tr/haberglobal/index.m3u8
 
@@ -1925,7 +1925,7 @@ https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.haberglobal.com/storage/files/images/2022/01/11/mikrofon-logo-1-1-QENs.png" group-title="IPTV Hub",Haber Global (413)
+#EXTINF:-1 tvg-logo="https://i.haberglobal.com/storage/files/images/2022/01/11/mikrofon-logo-1-1-QENs.png" tvg-name="Haber Global" group-title="IPTV Hub",Haber Global (413)
 https://stream-extractor.koprulu2.workers.dev/?url=https://www.ensonhaber.com/canli-tv/haberglobal_canliyayin&ext=m3u8
 
 
@@ -2034,7 +2034,7 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web#haber
 https://npserver1.ibb.gov.tr/webtv/webtv_wowza1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="IBBTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/aXxAz84.png" group-title="IPTV Hub",IBB TV (1080p) (436)
+#EXTINF:-1 tvg-id="IBBTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/aXxAz84.png" tvg-name="IBB TV" group-title="IPTV Hub",IBB TV (1080p) (436)
 #EXTVLCOPT:network-caching=1000
 http://wowza.istweb.tv:1935/webtv/webtv_wowza1/playlist.m3u8
 
@@ -2063,7 +2063,7 @@ https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8#all
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="Kanal12.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/VOpaZcu.png" group-title="IPTV Hub",Kanal 12 (720p) [Not 24/7] (442)
+#EXTINF:-1 tvg-id="Kanal12.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/VOpaZcu.png" tvg-name="Kanal 12" group-title="IPTV Hub",Kanal 12 (720p) [Not 24/7] (442)
 #EXTVLCOPT:network-caching=1000
 https://waw1.artiyerelmedya.net/kanal12/bant1/playlist.m3u8
 
@@ -2105,7 +2105,7 @@ https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8#all
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="Kanal15.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/jF9bf3u.png" group-title="IPTV Hub",Kanal 15 (720p) [Not 24/7] (451)
+#EXTINF:-1 tvg-id="Kanal15.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/jF9bf3u.png" tvg-name="Kanal 15" group-title="IPTV Hub",Kanal 15 (720p) [Not 24/7] (451)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/kanal15/bant1/playlist.m3u8
 
@@ -2152,7 +2152,7 @@ https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8#all
 https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
 
 
-#EXTINF:-1 tvg-id="Kanal23.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://izmottvsc23.tvplus.com.tr:33207/CPS/images/universal/film/logo/202003/20200327/202003270730438110om_op.png" group-title="IPTV Hub",Kanal 23 (720p) [Not 24/7] (461)
+#EXTINF:-1 tvg-id="Kanal23.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://izmottvsc23.tvplus.com.tr:33207/CPS/images/universal/film/logo/202003/20200327/202003270730438110om_op.png" tvg-name="Kanal 23" group-title="IPTV Hub",Kanal 23 (720p) [Not 24/7] (461)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/kanal23/bant1/playlist.m3u8
 
@@ -2179,7 +2179,7 @@ https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
 https://stream.tvcdn.net/yerel/kanal-23.m3u8
 
 
-#EXTINF:-1 group-title="IPTV Hub",KANAL 23 (467)
+#EXTINF:-1 tvg-name="KANAL 23" group-title="IPTV Hub",KANAL 23 (467)
 https://cdn13-kanal23.yayin.com.tr/kanal23/ngrp:kanal23/playlist.m3u8
 
 
@@ -2207,7 +2207,7 @@ https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8#all
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="Kanal26.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/w1MUkRe.png" group-title="IPTV Hub",Kanal 26 (720p) [Not 24/7] (473)
+#EXTINF:-1 tvg-id="Kanal26.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/w1MUkRe.png" tvg-name="Kanal 26" group-title="IPTV Hub",Kanal 26 (720p) [Not 24/7] (473)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/kanal26/bant1/playlist.m3u8
 
@@ -2323,7 +2323,7 @@ https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
 https://stream.tvcdn.net/yerel/kanal-32.m3u8
 
 
-#EXTINF:-1 group-title="IPTV Hub",Kanal 32 (480p) [Not 24/7] (498)
+#EXTINF:-1 tvg-name="Kanal 32" group-title="IPTV Hub",Kanal 32 (480p) [Not 24/7] (498)
 https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
 
 
@@ -2352,7 +2352,7 @@ https://5be5d840359c6.streamlock.net/kanal34tv/kanal34tv/playlist.m3u8
 https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8
 
 
-#EXTINF:-1 tvg-id="Kanal34.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/gFzHUE6.png" group-title="IPTV Hub",Kanal 34 (720p) [Not 24/7] (504)
+#EXTINF:-1 tvg-id="Kanal34.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/gFzHUE6.png" tvg-name="Kanal 34" group-title="IPTV Hub",Kanal 34 (720p) [Not 24/7] (504)
 #EXTVLCOPT:network-caching=1000
 http://live.arkumedia.com:1935/kanal34tv/kanal34tv/playlist.m3u8
 
@@ -2395,7 +2395,7 @@ https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8#all
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="IPTV Hub",KANAL 58 (720p) [Not 24/7] (513)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="KANAL 58" group-title="IPTV Hub",KANAL 58 (720p) [Not 24/7] (513)
 #EXTVLCOPT:network-caching=1000
 https://broadcasttr.com:446/kanal58/bant1/playlist.m3u8
 
@@ -2437,7 +2437,7 @@ https://live.artidijitalmedya.com/artidijital_kanal68/kanal68/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal68/kanal68/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="Kanal68.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/gx7m6Fz.jpg" group-title="IPTV Hub",Kanal 68 (720p) [Not 24/7] (522)
+#EXTINF:-1 tvg-id="Kanal68.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/gx7m6Fz.jpg" tvg-name="Kanal 68" group-title="IPTV Hub",Kanal 68 (720p) [Not 24/7] (522)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/kanal68/bant1/playlist.m3u8
 
@@ -2559,7 +2559,7 @@ https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 https://stream.tvcdn.net/ulusal-yurt-disi/kanal-7-avrupa.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/29723/logo_256_1734935765.png" group-title="IPTV Hub",Kanal 7 Avrupa (548)
+#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/29723/logo_256_1734935765.png" tvg-name="Kanal 7 Avrupa" group-title="IPTV Hub",Kanal 7 Avrupa (548)
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/chunklist.m3u8
 
 
@@ -2634,7 +2634,7 @@ https://demiroren-live.daioncdn.net/kanald/kanald_1080p.m3u8?app=kanald_web&ce=3
 https://stream.tvcdn.net/ulusal/kanal-d.m3u8
 
 
-#EXTINF:-1 tvg-id="KANAL.D.HD.tr" tvg-logo="https://cdn.technettv.com/channel/20483/logo_256_1707397616.png" group-title="IPTV Hub",Kanal D (564)
+#EXTINF:-1 tvg-id="KANAL.D.HD.tr" tvg-logo="https://cdn.technettv.com/channel/20483/logo_256_1707397616.png" tvg-name="Kanal D" group-title="IPTV Hub",Kanal D (564)
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_1080p.m3u8
 
 
@@ -2661,7 +2661,7 @@ https://thema-vivekanald-rakuten.amagi.tv/playlist.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="KanalFirat.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/QhfTGyS.jpg" group-title="IPTV Hub",Kanal Firat (720p) [Not 24/7] (570)
+#EXTINF:-1 tvg-id="KanalFirat.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/QhfTGyS.jpg" tvg-name="Kanal Firat" group-title="IPTV Hub",Kanal Firat (720p) [Not 24/7] (570)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/kanalfirat/bant1/playlist.m3u8
 
@@ -2704,7 +2704,7 @@ https://kool.ws/vavoo-iptv/play/4014377632f76bd61156e
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8#all
 
 
-#EXTINF:-1 tvg-id="KanalV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://izmottvsc23.tvplus.com.tr:33207/CPS/images/universal/film/poster/fileEntity/20170221/001300/001300000002742527/d3cdff38-e389-49f1-a54c-63f9bf4194aa.png" group-title="IPTV Hub",Kanal V (720p) [Not 24/7] (579)
+#EXTINF:-1 tvg-id="KanalV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://izmottvsc23.tvplus.com.tr:33207/CPS/images/universal/film/poster/fileEntity/20170221/001300/001300000002742527/d3cdff38-e389-49f1-a54c-63f9bf4194aa.png" tvg-name="Kanal V" group-title="IPTV Hub",Kanal V (720p) [Not 24/7] (579)
 #EXTVLCOPT:network-caching=1000
 http://yerelmedya.tv:1935/kanalv/bant1/playlist.m3u8
 
@@ -2826,7 +2826,7 @@ https://kool.ws/vavoo-iptv/play/3572490349f5368e3d7944
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8#all
 
 
-#EXTINF:-1 tvg-id="LifeTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="IPTV Hub",Life TV (720p) [Not 24/7] (605)
+#EXTINF:-1 tvg-id="LifeTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="Life TV" group-title="IPTV Hub",Life TV (720p) [Not 24/7] (605)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/lifetv/bant1/playlist.m3u8
 
@@ -2846,7 +2846,7 @@ https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8
 https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8#all
 
 
-#EXTINF:-1 tvg-id="LineTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/6GNp7f8.png" group-title="IPTV Hub",Line TV (404p) [Not 24/7] (609)
+#EXTINF:-1 tvg-id="LineTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/6GNp7f8.png" tvg-name="Line TV" group-title="IPTV Hub",Line TV (404p) [Not 24/7] (609)
 #EXTVLCOPT:network-caching=1000
 https://broadcasttr.com:446/linetv/bant1/playlist.m3u8
 
@@ -3302,7 +3302,7 @@ https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
 https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="On4TV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/qGRa1KI.png" group-title="IPTV Hub",On4 TV (1080p) [Not 24/7] (705)
+#EXTINF:-1 tvg-id="On4TV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/qGRa1KI.png" tvg-name="On4 TV" group-title="IPTV Hub",On4 TV (1080p) [Not 24/7] (705)
 #EXTVLCOPT:network-caching=1000
 http://yayin.netradyom.com:1935/live/on4/playlist.m3u8
 
@@ -3471,7 +3471,7 @@ https://kool.ws/vavoo-iptv/play/37183362955b988ce99242
 https://bcovlive-a.akamaihd.net/540fcb034b144b848e7ff887f61a293a/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 
 
-#EXTINF:-1 tvg-id="SSport.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/S_Sport_logo1.png" group-title="IPTV Hub",S Sport (720p) (741)
+#EXTINF:-1 tvg-id="SSport.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/S_Sport_logo1.png" tvg-name="S Sport" group-title="IPTV Hub",S Sport (720p) (741)
 #EXTVLCOPT:network-caching=1000
 https://corestream.siteyaptim.live/s-sport/index.m3u8
 
@@ -3490,7 +3490,7 @@ https://kool.ws/vavoo-iptv/play/1313768516926dc999c43b
 https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 
 
-#EXTINF:-1 tvg-id="SSport2.tr@SD" tvg-logo="https://i.imgur.com/2jIItAy.png" group-title="IPTV Hub",S Sport 2 (720p) (745)
+#EXTINF:-1 tvg-id="SSport2.tr@SD" tvg-logo="https://i.imgur.com/2jIItAy.png" tvg-name="S Sport 2" group-title="IPTV Hub",S Sport 2 (720p) (745)
 #EXTVLCOPT:network-caching=1000
 https://corestream.siteyaptim.live/s-sport2/index.m3u8
 
@@ -3504,7 +3504,7 @@ https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/64
 https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/tr/thumb/e/ed/S_Sport_2_logo.jpg/960px-S_Sport_2_logo.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20180827152027" group-title="IPTV Hub" ,S Sport 2 (748)
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/tr/thumb/e/ed/S_Sport_2_logo.jpg/960px-S_Sport_2_logo.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20180827152027" tvg-name="S Sport 2" group-title="IPTV Hub" ,S Sport 2 (748)
 https://dga1op10s1u3lea.82250d06d39d38.click/live/selcukssport2/playlist.m3u8
 
 
@@ -3568,7 +3568,7 @@ https://canli.ihlasdigitalassets.com/tgrtbelgesel.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://www.tgrtbelgesel.com.tr/wp-content/uploads/2022/12/TGRT_Belgesel_Bize_Ulasin.jpg" group-title="IPTV Hub",TGRT Belgesel (762)
+#EXTINF:-1 tvg-logo="https://www.tgrtbelgesel.com.tr/wp-content/uploads/2022/12/TGRT_Belgesel_Bize_Ulasin.jpg" tvg-name="TGRT Belgesel" group-title="IPTV Hub",TGRT Belgesel (762)
 https://tgrt-live.ercdn.net/tgrtbelgesel/tgrtbelgesel.m3u8
 
 
@@ -3829,7 +3829,7 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8#top50
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-country="TR" tvg-language="English;Turkish" tvg-logo="https://i.imgur.com/9lW0TV2.png" group-title="IPTV Hub",TRT Belgesel (720p) (817)
+#EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-country="TR" tvg-language="English;Turkish" tvg-logo="https://i.imgur.com/9lW0TV2.png" tvg-name="TRT Belgesel" group-title="IPTV Hub",TRT Belgesel (720p) (817)
 #EXTVLCOPT:network-caching=1000
 https://tv-trtbelgesel.live.trt.com.tr/master.m3u8
 
@@ -3855,7 +3855,7 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/20609/logo_256_1699961655.png" group-title="IPTV Hub",TRT Belgesel (823)
+#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/20609/logo_256_1699961655.png" tvg-name="TRT Belgesel" group-title="IPTV Hub",TRT Belgesel (823)
 https://boncuktv.seni-elime-gecirirsem.workers.dev/trtbelgesel
 
 
@@ -4039,7 +4039,7 @@ https://tv-trthaber.medya.trt.com.tr/master.m3u8
 https://stream.tvcdn.net/haber/trt-haber.m3u8
 
 
-#EXTINF:-1 group-title="IPTV Hub",TRT HABER (862)
+#EXTINF:-1 tvg-name="TRT HABER" group-title="IPTV Hub",TRT HABER (862)
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 
 
@@ -4047,7 +4047,7 @@ https://tv-trthaber.medya.trt.com.tr/master.m3u8
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/20623/logo_256_1699961936.png" group-title="IPTV Hub",TRT Haber (864)
+#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/20623/logo_256_1699961936.png" tvg-name="TRT Haber" group-title="IPTV Hub",TRT Haber (864)
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 
 
@@ -4079,7 +4079,7 @@ https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-country="INT" tvg-language="English" tvg-logo="https://i.ibb.co/phw4pjP/mjTjJ1N.png" group-title="IPTV Hub",TRT World (720p) [Not 24/7] (871)
+#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-country="INT" tvg-language="English" tvg-logo="https://i.ibb.co/phw4pjP/mjTjJ1N.png" tvg-name="TRT World" group-title="IPTV Hub",TRT World (720p) [Not 24/7] (871)
 #EXTVLCOPT:network-caching=1000
 https://tv-trtworld.live.trt.com.tr/master.m3u8
 
@@ -4102,7 +4102,7 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 https://tv-trtworld.medya.trt.com.tr/master_720.m3u8
 
 
-#EXTINF:-1 group-title="IPTV Hub",TRT WORLD (876)
+#EXTINF:-1 tvg-name="TRT WORLD" group-title="IPTV Hub",TRT WORLD (876)
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
 
@@ -4587,7 +4587,7 @@ https://tjktv-live.tjk.org/tjktv.m3u8
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
 
 
-#EXTINF:-1 group-title="M3U8 Player.net",TRT 2 (976)
+#EXTINF:-1 tvg-name="TRT 2" group-title="M3U8 Player.net",TRT 2 (976)
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 
 
@@ -4611,39 +4611,39 @@ https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 https://i.ibb.co/YZG9MRS/turktv.png
 
 
-#EXTINF:-1 group-title="iptv-org beIN Sports 1 Turk" tvg-id="beINSports1Turk.tr@SD",iptv-org • beIN Sports 1 Turk (981)
+#EXTINF:-1 tvg-name="iptv-org • beIN Sports 1 Turk" group-title="iptv-org beIN Sports 1 Turk" tvg-id="beINSports1Turk.tr@SD",iptv-org • beIN Sports 1 Turk (981)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://57.129.0.61:1990/stream/117/index.m3u8
 
 
-#EXTINF:-1 group-title="iptv-org Bloomberg HT" tvg-id="BloombergHT.tr@SD",iptv-org • Bloomberg HT (982)
+#EXTINF:-1 tvg-name="iptv-org • Bloomberg HT" group-title="iptv-org Bloomberg HT" tvg-id="BloombergHT.tr@SD",iptv-org • Bloomberg HT (982)
 #EXTVLCOPT:network-caching=1000
 http://193.123.61.120:3000/kanal/bloomberght
 
 
-#EXTINF:-1 group-title="iptv-org Kanal D Drama" tvg-id="KanalDDrama.tr@SD",iptv-org • Kanal D Drama (1080p) (983)
+#EXTINF:-1 tvg-name="iptv-org • Kanal D Drama" group-title="iptv-org Kanal D Drama" tvg-id="KanalDDrama.tr@SD",iptv-org • Kanal D Drama (1080p) (983)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD_principal_SRT/playlist.m3u8
 
 
-#EXTINF:-1 group-title="iptv-org Sat7 Türk" tvg-id="Sat7Turk.cy@SD",iptv-org • Sat7 Türk (1080p) (984)
+#EXTINF:-1 tvg-name="iptv-org • Sat7 Türk" group-title="iptv-org Sat7 Türk" tvg-id="Sat7Turk.cy@SD",iptv-org • Sat7 Türk (1080p) (984)
 #EXTVLCOPT:network-caching=1000
 https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
 
 
-#EXTINF:-1 group-title="iptv-org TRT Turk" tvg-id="TRTTurk.tr@SD",iptv-org • TRT Turk (540p) (985)
+#EXTINF:-1 tvg-name="iptv-org • TRT Turk" group-title="iptv-org TRT Turk" tvg-id="TRTTurk.tr@SD",iptv-org • TRT Turk (540p) (985)
 #EXTVLCOPT:network-caching=1000
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
 
 
-#EXTINF:-1 group-title="iptv-org TRT World" tvg-id="TRTWorld.tr@SD",iptv-org • TRT World (576p) (986)
+#EXTINF:-1 tvg-name="iptv-org • TRT World" group-title="iptv-org TRT World" tvg-id="TRTWorld.tr@SD",iptv-org • TRT World (576p) (986)
 #EXTVLCOPT:network-caching=1000
 https://cdn.pishow.tv/ott/live/266/master.m3u8
 
 
-#EXTINF:-1 group-title="iptv-org TRT World" tvg-id="TRTWorld.tr@SD",iptv-org • TRT World (576p) (987)
+#EXTINF:-1 tvg-name="iptv-org • TRT World" group-title="iptv-org TRT World" tvg-id="TRTWorld.tr@SD",iptv-org • TRT World (576p) (987)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 https://fta.ektv.in/live/416/master.m3u8
@@ -4778,7 +4778,7 @@ https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8
 https://stream.tvcdn.net/ulusal/360-tv.m3u8
 
 
-#EXTINF:0 group-title="360 TV YEDEK",360 TV HD YEDEK (1016)
+#EXTINF:0 tvg-name="360 TV HD YEDEK" group-title="360 TV YEDEK",360 TV HD YEDEK (1016)
 #EXTVLCOPT:network-caching=1000
 https://360tvdvr.blutv.com/blutv_360tv_dvr/live.m3u8
 
@@ -4893,7 +4893,7 @@ http://stream.tvcdn.net/eglence/a2.m3u8
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/fee44d61-2476-40ae-89eb-f51a7428789d.png" group-title="A2",A2 (1040)
+#EXTINF:-1 tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/fee44d61-2476-40ae-89eb-f51a7428789d.png" tvg-name="A2" group-title="A2",A2 (1040)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_720p.m3u8
 
 
@@ -4927,7 +4927,7 @@ https://mtulqxgomrllive.mediatriple.net/mtulqxgomrllive/broadcast_59f9c0c785b88.
 https://mtulqxgomrllive.mediatriple.net/mtulqxgomrllive/broadcast_59f9c0c785b88.smil/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="AALive.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="AA Live",AA Live (720p) [Not 24/7] (1047)
+#EXTINF:-1 tvg-id="AALive.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="AA Live" group-title="AA Live",AA Live (720p) [Not 24/7] (1047)
 #EXTVLCOPT:network-caching=1000
 http://mtulqxgomrllive.mediatriple.net/mtulqxgomrllive/broadcast_59f9c0c785b88.smil/playlist.m3u8
 
@@ -4983,7 +4983,7 @@ https://kool.ws/vavoo-iptv/play/145755891783da06dac9f
 https://kool.ws/vavoo-iptv/play/1782534194ec2d619f7548
 
 
-#EXTINF:23 group-title="AFYON TURK",AFYON TURK (1059)
+#EXTINF:23 tvg-name="AFYON TURK" group-title="AFYON TURK",AFYON TURK (1059)
 #EXTVLCOPT:network-caching=1000
 https://tv.digitalbox.xyz:19360/afyonturktv/afyonturktv.m3u8
 
@@ -5151,7 +5151,7 @@ https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 https://kool.ws/vavoo-iptv/play/809445873afba8a319cea
 
 
-#EXTINF:-1 tvg-id="AlHayatTV.us" tvg-country="MENA" tvg-language="Arabic" tvg-logo="https://www.alhayat.tv/images/logo/main.34f5c635.png" group-title="Al Hayat TV",Al Hayat TV (720p) (1094)
+#EXTINF:-1 tvg-id="AlHayatTV.us" tvg-country="MENA" tvg-language="Arabic" tvg-logo="https://www.alhayat.tv/images/logo/main.34f5c635.png" tvg-name="Al Hayat TV" group-title="Al Hayat TV",Al Hayat TV (720p) (1094)
 #EXTVLCOPT:network-caching=1000
 http://media.islamexplained.com:1935/live/_definst_mp4:ahme.stream/playlist.m3u8
 
@@ -5161,7 +5161,7 @@ http://media.islamexplained.com:1935/live/_definst_mp4:ahme.stream/playlist.m3u8
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 
 
-#EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" tvg-country="ARAB;EUR" tvg-language="Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e6/Al_Jazeera_Doc.png" group-title="Al Jazeera Documentary",Al Jazeera Documentary (270p) [Geo-blocked] (1096)
+#EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" tvg-country="ARAB;EUR" tvg-language="Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e6/Al_Jazeera_Doc.png" tvg-name="Al Jazeera Documentary" group-title="Al Jazeera Documentary",Al Jazeera Documentary (270p) [Geo-blocked] (1096)
 #EXTVLCOPT:network-caching=1000
 https://live-hls-web-ajd.getaj.net/AJD/index.m3u8
 
@@ -5171,17 +5171,17 @@ https://live-hls-web-ajd.getaj.net/AJD/index.m3u8
 https://live-hls-web-aje-fa.getaj.net/AJE/index.m3u8
 
 
-#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-country="INT" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/512px-Aljazeera_eng.svg.png" group-title="Al Jazeera English",Al Jazeera English (1080p) (1098)
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-country="INT" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/512px-Aljazeera_eng.svg.png" tvg-name="Al Jazeera English" group-title="Al Jazeera English",Al Jazeera English (1080p) (1098)
 #EXTVLCOPT:network-caching=1000
 https://live-hls-web-aje.getaj.net/AJE/index.m3u8
 
 
-#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa" tvg-country="INT" tvg-language="Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/90/Al_Jazeera_Mubasher_logo.png" group-title="Al Jazeera Mubasher",Al Jazeera Mubasher (1080p) (1099)
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa" tvg-country="INT" tvg-language="Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/90/Al_Jazeera_Mubasher_logo.png" tvg-name="Al Jazeera Mubasher" group-title="Al Jazeera Mubasher",Al Jazeera Mubasher (1080p) (1099)
 #EXTVLCOPT:network-caching=1000
 https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
 
 
-#EXTINF:0 group-title="ALMANYA TV",ALMANYA TV (1100)
+#EXTINF:0 tvg-name="ALMANYA TV" group-title="ALMANYA TV",ALMANYA TV (1100)
 #EXTVLCOPT:network-caching=1000
 http://tv86905.radyotelekomtv.com:22808/almanyatv/almanyatv/chunklist.m3u8
 
@@ -5209,7 +5209,7 @@ https://stream.tvcdn.net/yerel/altas-tv.m3u8
 https://kool.ws/vavoo-iptv/play/208882947efd1028551d8
 
 
-#EXTINF:50 group-title="AMED TV DiYARBAKIR",AMED TV DiYARBAKIR (1106)
+#EXTINF:50 tvg-name="AMED TV DiYARBAKIR" group-title="AMED TV DiYARBAKIR",AMED TV DiYARBAKIR (1106)
 #EXTVLCOPT:network-caching=1000
 http://live.amedradyotv.net:2020/hls/ferat.m3u8
 
@@ -5277,7 +5277,7 @@ https://kool.ws/vavoo-iptv/play/3415462105074dc2b1d646
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/82ef44f7-da06-46b6-9d87-0c89f4c24477.m3u
 
 
-#EXTINF:0 group-title="ANGARA TV",ANGARA TV HD (1120)
+#EXTINF:0 tvg-name="ANGARA TV HD" group-title="ANGARA TV",ANGARA TV HD (1120)
 #EXTVLCOPT:network-caching=1000
 https://angr.radyotvonline.net/webtv/smil:kecioren.smil/chunklist_w976368300_b3268000_sltur.m3u8
 
@@ -5708,11 +5708,11 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_480p.m3u8
 https://mfe01.cliptv.az/dash/ATV_Turk_HDufk050056_re.ism/playlist.mpd
 
 
-#EXTINF:-1 tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/atv.png" group-title="ATV",TR:ATV UHD (1211)
+#EXTINF:-1 tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/atv.png" tvg-name="TR:ATV UHD" group-title="ATV",TR:ATV UHD (1211)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/eb8806ac-ebbf-43c3-a874-afd02b6a814e.m3u
 
 
-#EXTINF:-1 tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/atv.png" group-title="ATV",TR:ATV HD (1212)
+#EXTINF:-1 tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/atv.png" tvg-name="TR:ATV HD" group-title="ATV",TR:ATV HD (1212)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/c71b4e75-87a1-4048-a388-2f7fc5e5c07b.m3u
 
 
@@ -5811,7 +5811,7 @@ https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8
 https://kool.ws/vavoo-iptv/play/9008513956c6b4eb4e05
 
 
-#EXTINF:-1 tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/atv.png" group-title="ATV HQ",TR:ATV HQ (1232)
+#EXTINF:-1 tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/atv.png" tvg-name="TR:ATV HQ" group-title="ATV HQ",TR:ATV HQ (1232)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/8f46cd5d-e996-4ba3-a71c-198480f5e288.m3u
 
 
@@ -5912,7 +5912,7 @@ https://saran-live.ercdn.net/babytv/index.m3u8#all
 https://saran-live.ercdn.net/babytv/index.m3u8#top50
 
 
-#EXTINF:-1 tvg-id="BabyTVEurope.uk" tvg-country="EUR" tvg-language="Arabic;Dutch;English;French;German;Greek;Hebrew;Italian;Polish;Portuguese;Russian;Spanish;Turkish" tvg-logo="https://i.imgur.com/z5E8vLR.png" group-title="BABY TV",Baby TV (480p) (1253)
+#EXTINF:-1 tvg-id="BabyTVEurope.uk" tvg-country="EUR" tvg-language="Arabic;Dutch;English;French;German;Greek;Hebrew;Italian;Polish;Portuguese;Russian;Spanish;Turkish" tvg-logo="https://i.imgur.com/z5E8vLR.png" tvg-name="Baby TV" group-title="BABY TV",Baby TV (480p) (1253)
 #EXTVLCOPT:network-caching=1000
 http://okkotv-live.cdnvideo.ru/channel/BabyTV.m3u8
 
@@ -5962,7 +5962,7 @@ https://saran-live.ercdn.net/babytv/index.m3u8
 https://kool.ws/vavoo-iptv/play/175831345619066ec797e8
 
 
-#EXTINF:-1 tvg-id="BabyTV.uk@Turkiye" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="BabyTV Turkiye",BabyTV Turkiye [Geo-blocked] (1263)
+#EXTINF:-1 tvg-id="BabyTV.uk@Turkiye" tvg-logo="https://i.imgur.com/4BDJ5FT.png" tvg-name="BabyTV Turkiye" group-title="BabyTV Turkiye",BabyTV Turkiye [Geo-blocked] (1263)
 #EXTVLCOPT:network-caching=1000
 https://saran-live.ercdn.net/babytv/index.m3u8
 
@@ -6020,7 +6020,7 @@ https://kool.ws/vavoo-iptv/play/280573123054a8c61dd62
 https://kool.ws/vavoo-iptv/play/25484485965a88efb694ce
 
 
-#EXTINF:0 group-title="BARTIN TV",BARTIN TV HD (1276)
+#EXTINF:0 tvg-name="BARTIN TV HD" group-title="BARTIN TV",BARTIN TV HD (1276)
 #EXTVLCOPT:network-caching=1000
 http://cdn-bartintv.yayin.com.tr/BARTINTV/BARTINTV/chunklist_w896416726.m3u8
 
@@ -6062,7 +6062,7 @@ https://tv.prectv5.sbs/live/bbc.m3u8
 https://kool.ws/vavoo-iptv/play/3542661904b4290d308828
 
 
-#EXTINF:-1 tvg-id="BBCEarth.uk@Turkiye" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="BBC Earth Turkiye",BBC Earth Turkiye (720p) (1285)
+#EXTINF:-1 tvg-id="BBCEarth.uk@Turkiye" tvg-logo="https://i.imgur.com/nGSsUd4.png" tvg-name="BBC Earth Turkiye" group-title="BBC Earth Turkiye",BBC Earth Turkiye (720p) (1285)
 #EXTVLCOPT:network-caching=1000
 http://194.156.236.23:8004/play/a018
 
@@ -6082,12 +6082,12 @@ http://88.212.15.29/live/bbc_first/index.m3u8#all
 http://88.212.15.29/live/bbc_first/index.m3u8
 
 
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-country="INT" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/Tapiosinn/tv-logos/master/countries/united-kingdom/bbc-news-uk.png" group-title="BBC News",BBC News HD (720p) [Geo-blocked] (1289)
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-country="INT" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/Tapiosinn/tv-logos/master/countries/united-kingdom/bbc-news-uk.png" tvg-name="BBC News HD" group-title="BBC News",BBC News HD (720p) [Geo-blocked] (1289)
 #EXTVLCOPT:network-caching=1000
 https://cdnuk001.broadcastcdn.net/KUK-BBCNEWSHD/index.m3u8
 
 
-#EXTINF:-1 tvg-id="BBCWorldNews.uk" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/Nx0BRdV.png" group-title="BBC World News",BBC World News (576p) (1290)
+#EXTINF:-1 tvg-id="BBCWorldNews.uk" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/Nx0BRdV.png" tvg-name="BBC World News" group-title="BBC World News",BBC World News (576p) (1290)
 #EXTVLCOPT:network-caching=1000
 http://103.199.161.254/Content/bbcworld/Live/Channel(BBCworld)/index.m3u8
 
@@ -6423,7 +6423,7 @@ https://kool.ws/vavoo-iptv/play/66217962033a2d3e9c47f
 https://andro.evrenesoglu99.click/checklist/androstreamlivebs1.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Logo_bein_sports_1.png/960px-Logo_bein_sports_1.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="BEIN SPORTS 1" ,Bein Sports 1 (1359)
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Logo_bein_sports_1.png/960px-Logo_bein_sports_1.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-name="Bein Sports 1" group-title="BEIN SPORTS 1" ,Bein Sports 1 (1359)
 #EXTVLCOPT:http-referrer=https://golvarmac1.pro/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://css.d6e3eds5e065t5.help//hls/bein1.m3u8
@@ -6525,7 +6525,7 @@ https://kool.ws/vavoo-iptv/play/3694662475a36c53181838
 https://andro.evrenesoglu99.click/checklist/androstreamlivebs2.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Logo_bein_sports_2.png/960px-Logo_bein_sports_2.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="BEIN SPORTS 2" ,Bein Sports 2 (1379)
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Logo_bein_sports_2.png/960px-Logo_bein_sports_2.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-name="Bein Sports 2" group-title="BEIN SPORTS 2" ,Bein Sports 2 (1379)
 https://dga1op10s1u3lea.82250d06d39d38.click/live/selcukbeinsports2/playlist.m3u8
 
 
@@ -6573,7 +6573,7 @@ https://kool.ws/vavoo-iptv/play/3410167560f6960a0d6de9
 https://andro.evrenesoglu99.click/checklist/androstreamlivebs3.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Logo_bein_sports_2.png/960px-Logo_bein_sports_2.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="BEIN SPORTS 3" ,Bein Sports 3 (1389)
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Logo_bein_sports_2.png/960px-Logo_bein_sports_2.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-name="Bein Sports 3" group-title="BEIN SPORTS 3" ,Bein Sports 3 (1389)
 https://dga1op10s1u3lea.82250d06d39d38.click/live/selcukbeinsports3/playlist.m3u8
 
 
@@ -6617,7 +6617,7 @@ https://kool.ws/vavoo-iptv/play/109703960178805874095
 https://kool.ws/vavoo-iptv/play/2938268353a63a37b4528e
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Logo_bein_sports_4.png/960px-Logo_bein_sports_4.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="BEIN SPORTS 4" ,Bein Sports 4 (1398)
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Logo_bein_sports_4.png/960px-Logo_bein_sports_4.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-name="Bein Sports 4" group-title="BEIN SPORTS 4" ,Bein Sports 4 (1398)
 https://dga1op10s1u3lea.82250d06d39d38.click/live/selcukbeinsports4/playlist.m3u8
 
 
@@ -6656,7 +6656,7 @@ https://kool.ws/vavoo-iptv/play/2737963486b4d9c437a945
 https://kool.ws/vavoo-iptv/play/33913537343dc42dfa39a1
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Logo_BeinSports_5_MAX.svg/960px-Logo_BeinSports_5_MAX.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="BEIN SPORTS 5",Bein Sports 5 (1406)
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Logo_BeinSports_5_MAX.svg/960px-Logo_BeinSports_5_MAX.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-name="Bein Sports 5" group-title="BEIN SPORTS 5",Bein Sports 5 (1406)
 https://dga1op10s1u3lea.82250d06d39d38.click/live/selcukbeinsports5/playlist.m3u8
 
 
@@ -6890,7 +6890,7 @@ https://tv.ensonhaber.com/benguturk/benguturk.m3u8#top50
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 
 
-#EXTINF:-1 tvg-id="BENGUTURKTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Bengütürk TV",BENGÜTÜRK TV (720p) [Not 24/7] (1454)
+#EXTINF:-1 tvg-id="BENGUTURKTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="BENGÜTÜRK TV" group-title="Bengütürk TV",BENGÜTÜRK TV (720p) [Not 24/7] (1454)
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/tv/tr/benguturk/index.m3u8
 
@@ -6937,7 +6937,7 @@ https://cdn-berattv.yayin.com.tr/berattv/berattv/playlist.m3u8
 https://cdn-berattv.yayin.com.tr/berattv/berattv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="BeratTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/bb/berat-tv-tr.png" group-title="Berat TV",Berat TV (720p) [Not 24/7] (1464)
+#EXTINF:-1 tvg-id="BeratTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/bb/berat-tv-tr.png" tvg-name="Berat TV" group-title="Berat TV",Berat TV (720p) [Not 24/7] (1464)
 #EXTVLCOPT:network-caching=1000
 http://cdn-berattv.yayin.com.tr/berattv/berattv/playlist.m3u8
 
@@ -7091,7 +7091,7 @@ https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8
 https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8
 
 
-#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/Msq17kK/beyaztv.png" group-title="BEYAZ TV",Beyaz TV (720p) [Not 24/7] (1495)
+#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/Msq17kK/beyaztv.png" tvg-name="Beyaz TV" group-title="BEYAZ TV",Beyaz TV (720p) [Not 24/7] (1495)
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/tv/tr/beyaztv/index.m3u8
 
@@ -7305,12 +7305,12 @@ https://kool.ws/vavoo-iptv/play/8585683074b88a84fea71
 https://kool.ws/vavoo-iptv/play/35781502601487862e9ea4
 
 
-#EXTINF:-1 tvg-id="BloombergTVEMEALiveEvent.us" tvg-country="EMEA" tvg-language="English" tvg-logo="https://rndcdn.dstv.com/dstvcms/2018/01/16/Bloomberg_new_4-3_light_background_001_xlrg.png" group-title="Bloomberg TV EMEA Live Event",Bloomberg TV EMEA Live Event (720p) (1540)
+#EXTINF:-1 tvg-id="BloombergTVEMEALiveEvent.us" tvg-country="EMEA" tvg-language="English" tvg-logo="https://rndcdn.dstv.com/dstvcms/2018/01/16/Bloomberg_new_4-3_light_background_001_xlrg.png" tvg-name="Bloomberg TV EMEA Live Event" group-title="Bloomberg TV EMEA Live Event",Bloomberg TV EMEA Live Event (720p) (1540)
 #EXTVLCOPT:network-caching=1000
 https://www.bloomberg.com/media-manifest/streams/eu-event.m3u8
 
 
-#EXTINF:-1 tvg-id="BloombergTVEurope.us" tvg-country="EUR" tvg-language="English" tvg-logo="https://rndcdn.dstv.com/dstvcms/2018/01/16/Bloomberg_new_4-3_light_background_001_xlrg.png" group-title="Bloomberg TV Europe",Bloomberg TV Europe UHD (2160p) (1541)
+#EXTINF:-1 tvg-id="BloombergTVEurope.us" tvg-country="EUR" tvg-language="English" tvg-logo="https://rndcdn.dstv.com/dstvcms/2018/01/16/Bloomberg_new_4-3_light_background_001_xlrg.png" tvg-name="Bloomberg TV Europe UHD" group-title="Bloomberg TV Europe",Bloomberg TV Europe UHD (2160p) (1541)
 #EXTVLCOPT:network-caching=1000
 https://bloomberg-bloombergtv-1-it.samsung.wurl.com/manifest/playlist.m3u8
 
@@ -7369,12 +7369,12 @@ https://kool.ws/vavoo-iptv/play/11743931b356e8661a4d
 https://kool.ws/vavoo-iptv/play/3510107618b4bd2dc6657d
 
 
-#EXTINF:0 group-title="BOOMERANG TV",BOOMERANG TV (1553)
+#EXTINF:0 tvg-name="BOOMERANG TV" group-title="BOOMERANG TV",BOOMERANG TV (1553)
 #EXTVLCOPT:network-caching=1000
 https://boomerang.blutv.com/blutv_boomerang/live.m3u8
 
 
-#EXTINF:-1 group-title="Briç ve Satranç TV",Briç ve Satranç TV (1554)
+#EXTINF:-1 tvg-name="Briç ve Satranç TV" group-title="Briç ve Satranç TV",Briç ve Satranç TV (1554)
 http://139.162.182.79/live/test/index.m3u8
 
 
@@ -7412,7 +7412,7 @@ https://kool.ws/vavoo-iptv/play/364095191839fa6d57aead
 https://kool.ws/vavoo-iptv/play/2667659514909fbe1801e3
 
 
-#EXTINF:0 group-title="BRT 1 KIBRIS",BRT 1 KIBRIS (1562)
+#EXTINF:0 tvg-name="BRT 1 KIBRIS" group-title="BRT 1 KIBRIS",BRT 1 KIBRIS (1562)
 #EXTVLCOPT:network-caching=1000
 https://sc-kuzeykibrissmarttv.ercdn.net/brt1hd/bant1/playlist.m3u8
 
@@ -7437,7 +7437,7 @@ https://kool.ws/vavoo-iptv/play/26616132460497e495a648
 https://kool.ws/vavoo-iptv/play/2794224703b2cc3f4b330e
 
 
-#EXTINF:9 group-title="BRT 2 KIBRIS",BRT 2 KIBRIS (1567)
+#EXTINF:9 tvg-name="BRT 2 KIBRIS" group-title="BRT 2 KIBRIS",BRT 2 KIBRIS (1567)
 #EXTVLCOPT:network-caching=1000
 https://sc-kuzeykibrissmarttv.ercdn.net/brt2hd/bant1/playlist.m3u8
 
@@ -7462,7 +7462,7 @@ https://kool.ws/vavoo-iptv/play/134086061839e644f1eaa
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8#all
 
 
-#EXTINF:-1 tvg-id="BRTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/bb/brtv_tr.png" group-title="BRTV",BRTV (720p) [Geo-blocked] (1572)
+#EXTINF:-1 tvg-id="BRTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/bb/brtv_tr.png" tvg-name="BRTV" group-title="BRTV",BRTV (720p) [Geo-blocked] (1572)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/brtv/bant1/playlist.m3u8
 
@@ -7479,7 +7479,7 @@ https://stream.tvcdn.net/yerel/brtv-karabuk.m3u8
 https://live.euromediacenter.com/brukselturk/index.m3u8
 
 
-#EXTINF:79 group-title="BRUKSEL TURK TV",BRUKSEL TURK TV (1576)
+#EXTINF:79 tvg-name="BRUKSEL TURK TV" group-title="BRUKSEL TURK TV",BRUKSEL TURK TV (1576)
 #EXTVLCOPT:network-caching=1000
 https://vdo.digitalbox.xyz:3248/live/brukselturktvlive.m3u8
 
@@ -7493,7 +7493,7 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 https://kool.ws/vavoo-iptv/play/910953672551cfa880ee0
 
 
-#EXTINF:0 group-title="BÜLTEN TV",BÜLTEN TV (1579)
+#EXTINF:0 tvg-name="BÜLTEN TV" group-title="BÜLTEN TV",BÜLTEN TV (1579)
 #EXTVLCOPT:network-caching=1000
 https://cdn1-bultentv.yayin.com.tr/bultentv/bultentv/playlist.m3u8
 
@@ -7512,7 +7512,7 @@ https://waw2.artiyerelmedya.net/astv/bant1/playlist.m3u8
 https://waw2.artiyerelmedya.net/astv/bant1/playlist.m3u8
 
 
-#EXTINF:0 group-title="BURSA LiNE TV",BURSA LiNE TV (1583)
+#EXTINF:0 tvg-name="BURSA LiNE TV" group-title="BURSA LiNE TV",BURSA LiNE TV (1583)
 #EXTVLCOPT:network-caching=1000
 https://edge1.socialsmart.tv/linetv/bant1/chunks.m3u8
 
@@ -7566,7 +7566,7 @@ https://kool.ws/vavoo-iptv/play/24628387059d91397376ea
 https://kool.ws/vavoo-iptv/play/36262892309c36be6d6419
 
 
-#EXTINF:60 group-title="CAMiA TV",CAMiA TV FHD (1594)
+#EXTINF:60 tvg-name="CAMiA TV FHD" group-title="CAMiA TV",CAMiA TV FHD (1594)
 #EXTVLCOPT:network-caching=1000
 http://camiatv-live.ercdn.net/camiatv/camiatv_1080p.m3u8
 
@@ -7690,12 +7690,12 @@ http://176.65.153.40:6002/play/a013/index.m3u8
 https://stream.tvcdn.net/cocuk-egitim/cartoon-network.m3u8
 
 
-#EXTINF:-1 tvg-id="CartoonNetworkArabic.ae" tvg-country="MENA" tvg-language="Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/330px-Cartoon_Network_Arabic_logo.png" group-title="Cartoon Network Arabia",Cartoon Network Arabia (1080p) (1620)
+#EXTINF:-1 tvg-id="CartoonNetworkArabic.ae" tvg-country="MENA" tvg-language="Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/330px-Cartoon_Network_Arabic_logo.png" tvg-name="Cartoon Network Arabia" group-title="Cartoon Network Arabia",Cartoon Network Arabia (1080p) (1620)
 #EXTVLCOPT:network-caching=1000
 https://shls-cartoon-net-prod-dub.shahid.net/out/v1/dc4aa87372374325a66be458f29eab0f/index.m3u8
 
 
-#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-country="ASIA" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/512px-Cartoon_Network_2010_logo.svg.png" group-title="Cartoon Network Asia",Cartoon Network Asia (720p) (1621)
+#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-country="ASIA" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/512px-Cartoon_Network_2010_logo.svg.png" tvg-name="Cartoon Network Asia" group-title="Cartoon Network Asia",Cartoon Network Asia (720p) (1621)
 #EXTVLCOPT:network-caching=1000
 http://198.16.106.62:8278/streams/d/Cn/playlist.m3u8
 
@@ -7709,7 +7709,7 @@ https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 https://stream.tvcdn.net/yerel/cay-tv.m3u8
 
 
-#EXTINF:-1 tvg-id="CBC.az" tvg-country="AZ;GE;TR" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/wVT0dwO.png" group-title="CBC",CBC (720p) [Not 24/7] (1624)
+#EXTINF:-1 tvg-id="CBC.az" tvg-country="AZ;GE;TR" tvg-language="Azerbaijani" tvg-logo="https://i.imgur.com/wVT0dwO.png" tvg-name="CBC" group-title="CBC",CBC (720p) [Not 24/7] (1624)
 #EXTVLCOPT:network-caching=1000
 http://cbctvlive.flashmediacast.com:1935/CBCTVLive/livestream/playlist.m3u8
 
@@ -7724,7 +7724,7 @@ https://kool.ws/vavoo-iptv/play/267285118531e87b6ae01d
 https://kool.ws/vavoo-iptv/play/267285118531e87b6ae01d
 
 
-#EXTINF:0 group-title="CEKMEKOY BELEDiYE TV",CEKMEKOY BELEDiYE TV (1627)
+#EXTINF:0 tvg-name="CEKMEKOY BELEDiYE TV" group-title="CEKMEKOY BELEDiYE TV",CEKMEKOY BELEDiYE TV (1627)
 #EXTVLCOPT:network-caching=1000
 https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/amlst:cekmekoybeltv/chunklist_w1305163043_b1694720.m3u8
 
@@ -7896,7 +7896,7 @@ https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 https://stream.tvcdn.net/diger-eglence/cine-1.m3u8
 
 
-#EXTINF:-1 tvg-id="Cine1.tr" tvg-logo="https://www.lyngsat.com/logo/tv/cc/cine-1-tr.png" group-title="Cine 1 TV",Cine 1 TV (1663)
+#EXTINF:-1 tvg-id="Cine1.tr" tvg-logo="https://www.lyngsat.com/logo/tv/cc/cine-1-tr.png" tvg-name="Cine 1 TV" group-title="Cine 1 TV",Cine 1 TV (1663)
 #EXTVLCOPT:network-caching=1000
 http://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 
@@ -8223,7 +8223,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/6545eef1-e9e1-4aad-90c8-087eebb
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/ee56ff09-a6a5-4052-9539-d318528b5d0d.m3u
 
 
-#EXTINF:-1 tvg-id="CNNInternationalEurope.us" tvg-country="EUR" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/CNN_International_logo.svg/512px-CNN_International_logo.svg.png" group-title="CNN International Germany",CNN International Germany (720p) (1729)
+#EXTINF:-1 tvg-id="CNNInternationalEurope.us" tvg-country="EUR" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/CNN_International_logo.svg/512px-CNN_International_logo.svg.png" tvg-name="CNN International Germany" group-title="CNN International Germany",CNN International Germany (720p) (1729)
 #EXTVLCOPT:network-caching=1000
 https://cnn-cnninternational-1-de.samsung.wurl.com/manifest/playlist.m3u8
 
@@ -8386,7 +8386,7 @@ https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/58746adb-02b1-4e6e-a622-290066a2a65f.m3u
 
 
-#EXTINF:-1 group-title="ctrl A News" tvg-logo="https://i.imgur.com/6tWCzTp.png",kodlama155-ctrl • A News (1763)
+#EXTINF:-1 tvg-name="kodlama155-ctrl • A News" group-title="ctrl A News" tvg-logo="https://i.imgur.com/6tWCzTp.png",kodlama155-ctrl • A News (1763)
 #EXTVLCOPT:http-referrer=https://www.anews.com.tr/webtv/live-broadcast
 #EXTVLCOPT:http-referer=https://www.anews.com.tr/webtv/live-broadcast
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -8396,7 +8396,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/58746adb-02b1-4e6e-a622-290066a
 https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=Qi3DwfDY8i8blKQjv6d8aQ&e=1795735855
 
 
-#EXTINF:-1 group-title="ctrl ATV Avrupa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/atv-avrupa-tr.png",kodlama155-ctrl • ATV Avrupa (1764)
+#EXTINF:-1 tvg-name="kodlama155-ctrl • ATV Avrupa" group-title="ctrl ATV Avrupa" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/atv-avrupa-tr.png",kodlama155-ctrl • ATV Avrupa (1764)
 #EXTVLCOPT:http-referrer=https://www.atvavrupa.tv/canli-yayin
 #EXTVLCOPT:http-referer=https://www.atvavrupa.tv/canli-yayin
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -8406,7 +8406,7 @@ https://trkvz-live.ercdn.net/anewshd/anewshd.m3u8?st=Qi3DwfDY8i8blKQjv6d8aQ&e=17
 https://trkvz-live.ercdn.net/atvavrupa/atvavrupa.m3u8?st=NAIlJAQ4HL7hrn1FTOG_2A&e=1795735846
 
 
-#EXTINF:-1 group-title="ctrl VAV TV" tvg-logo="https://i.imgur.com/jw0gB8L.png",kodlama155-ctrl • VAV TV (1765)
+#EXTINF:-1 tvg-name="kodlama155-ctrl • VAV TV" group-title="ctrl VAV TV" tvg-logo="https://i.imgur.com/jw0gB8L.png",kodlama155-ctrl • VAV TV (1765)
 #EXTVLCOPT:http-referrer=https://www.vavtv.com.tr/canli-yayin
 #EXTVLCOPT:http-referer=https://www.vavtv.com.tr/canli-yayin
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -8502,7 +8502,7 @@ https://live.artidijitalmedya.com/artidijital_dehatv/dehatv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_dehatv/dehatv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="DehaTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/dd/deha_tv_tr.png" group-title="Deha TV",Deha TV (720p) [Geo-blocked] (1785)
+#EXTINF:-1 tvg-id="DehaTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/dd/deha_tv_tr.png" tvg-name="Deha TV" group-title="Deha TV",Deha TV (720p) [Geo-blocked] (1785)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/dehatv/bant1/playlist.m3u8
 
@@ -8540,7 +8540,7 @@ https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="DenizPostasiTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Deniz Postası TV",Deniz Postası TV (720p) [Not 24/7] (1793)
+#EXTINF:-1 tvg-id="DenizPostasiTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="Deniz Postası TV" group-title="Deniz Postası TV",Deniz Postası TV (720p) [Not 24/7] (1793)
 #EXTVLCOPT:network-caching=1000
 http://waw1.artiyerelmedya.net:1935/denizpostasitv/bant1/playlist.m3u8
 
@@ -8610,7 +8610,7 @@ https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="DIMTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Dim TV",DİM TV (720p) [Geo-blocked] (1808)
+#EXTINF:-1 tvg-id="DIMTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="DİM TV" group-title="Dim TV",DİM TV (720p) [Geo-blocked] (1808)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/dimtv/bant1/playlist.m3u8
 
@@ -8824,7 +8824,7 @@ https://kool.ws/vavoo-iptv/play/34228536805e87ad5629aa
 https://kool.ws/vavoo-iptv/play/34228536805e87ad5629aa
 
 
-#EXTINF:104 group-title="Diyanet TV",DiYANET TV FHD (1851)
+#EXTINF:104 tvg-name="DiYANET TV FHD" group-title="Diyanet TV",DiYANET TV FHD (1851)
 #EXTVLCOPT:network-caching=1000
 http://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 
@@ -8868,7 +8868,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/9e5c54cb-c3b6-45cd-bb3a-4fd0577
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/4e61e9f1-b401-4a2e-9833-89bb42d08e5b.m3u
 
 
-#EXTINF:-1 tvg-id="Dizi.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/d/d5/Dizi_TV_logosu.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Dizi TV",Dizi TV (1860)
+#EXTINF:-1 tvg-id="Dizi.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/d/d5/Dizi_TV_logosu.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" tvg-name="Dizi TV" group-title="Dizi TV",Dizi TV (1860)
 #EXTVLCOPT:network-caching=1000
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
 
@@ -9143,7 +9143,7 @@ https://kool.ws/vavoo-iptv/play/41988499024059e546ac2f
 https://amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-drivetv-rakutenuk/playlist.m3u8
 
 
-#EXTINF:30 group-title="DRT DENiZLi",DRT DENiZLi (1917)
+#EXTINF:30 tvg-name="DRT DENiZLi" group-title="DRT DENiZLi",DRT DENiZLi (1917)
 #EXTVLCOPT:network-caching=1000
 http://stream2.taksimbilisim.com:1935/drt/smil:drt.smil/playlist.m3u8
 
@@ -9153,7 +9153,7 @@ http://stream2.taksimbilisim.com:1935/drt/smil:drt.smil/playlist.m3u8
 https://broadcasttr.com:446/drt/bant1/chunklist_w172830844.m3u8?hash=ff9087a17e9ff7a7a214048d240d21c0
 
 
-#EXTINF:-1 tvg-id="DRTTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/uOMuhrI.jpg" group-title="DRT TV",DRT TV (720p) [Not 24/7] (1919)
+#EXTINF:-1 tvg-id="DRTTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/uOMuhrI.jpg" tvg-name="DRT TV" group-title="DRT TV",DRT TV (720p) [Not 24/7] (1919)
 #EXTVLCOPT:network-caching=1000
 https://broadcasttr.com:446/drt/bant1/playlist.m3u8
 
@@ -9191,12 +9191,12 @@ https://kool.ws/vavoo-iptv/play/2838364281c66447dda010
 https://stream.tvcdn.net/yerel/duzce-tv.m3u8
 
 
-#EXTINF:30 group-title="DÜZGÜN TV",DÜZGÜN TV (1927)
+#EXTINF:30 tvg-name="DÜZGÜN TV" group-title="DÜZGÜN TV",DÜZGÜN TV (1927)
 #EXTVLCOPT:network-caching=1000
 http://duzguntv1616.ozelip.net:25192/duzguntv/duzguntv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="DWEnglish.de" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/A1xzjOI.png" group-title="DW English",DW English (1080p) (1928)
+#EXTINF:-1 tvg-id="DWEnglish.de" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/A1xzjOI.png" tvg-name="DW English" group-title="DW English",DW English (1080p) (1928)
 #EXTVLCOPT:network-caching=1000
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
@@ -9205,7 +9205,7 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 https://tv-e-okul00.medya.trt.com.tr/master_720.m3u8
 
 
-#EXTINF:0 group-title="EBA iLKOKUL YEDEK",EBA iLKOKUL YEDEK (1930)
+#EXTINF:0 tvg-name="EBA iLKOKUL YEDEK" group-title="EBA iLKOKUL YEDEK",EBA iLKOKUL YEDEK (1930)
 #EXTVLCOPT:network-caching=1000
 https://mn-nl.mncdn.com/blutv_ebai2/live.m3u8
 
@@ -9214,7 +9214,7 @@ https://mn-nl.mncdn.com/blutv_ebai2/live.m3u8
 https://tv-e-okul02.medya.trt.com.tr/master_720.m3u8
 
 
-#EXTINF:0 group-title="EBA LiSE YEDEK",EBA LiSE YEDEK (1932)
+#EXTINF:0 tvg-name="EBA LiSE YEDEK" group-title="EBA LiSE YEDEK",EBA LiSE YEDEK (1932)
 #EXTVLCOPT:network-caching=1000
 https://mn-nl.mncdn.com/blutv_ebal2/live.m3u8
 
@@ -9223,7 +9223,7 @@ https://mn-nl.mncdn.com/blutv_ebal2/live.m3u8
 https://tv-e-okul01.medya.trt.com.tr/master_720.m3u8
 
 
-#EXTINF:0 group-title="EBA ORTAOKUL YEDEK",EBA ORTAOKUL YEDEK (1934)
+#EXTINF:0 tvg-name="EBA ORTAOKUL YEDEK" group-title="EBA ORTAOKUL YEDEK",EBA ORTAOKUL YEDEK (1934)
 #EXTVLCOPT:network-caching=1000
 https://mn-nl.mncdn.com/blutv_ebao2/live.m3u8
 
@@ -9243,12 +9243,12 @@ https://kool.ws/vavoo-iptv/play/361456541062c1025d3d2b
 https://kool.ws/vavoo-iptv/play/375152762211b2a1adeae9
 
 
-#EXTINF:0 group-title="EBS TV",EBS TV (1938)
+#EXTINF:0 tvg-name="EBS TV" group-title="EBS TV",EBS TV (1938)
 #EXTVLCOPT:network-caching=1000
 https://canli.ebs.org.tr/hls/Stream.m3u8
 
 
-#EXTINF:0 group-title="EDESSA TV URFA",EDESSA TV URFA (1939)
+#EXTINF:0 tvg-name="EDESSA TV URFA" group-title="EDESSA TV URFA",EDESSA TV URFA (1939)
 #EXTVLCOPT:network-caching=1000
 https://tv.digitalbox.xyz:19360/edessatv/edessatv.m3u8
 
@@ -9258,7 +9258,7 @@ https://tv.digitalbox.xyz:19360/edessatv/edessatv.m3u8
 https://kool.ws/vavoo-iptv/play/658726604ae88a8e690ef
 
 
-#EXTINF:0 group-title="EDiRNE TV",EDiRNE TV (1941)
+#EXTINF:0 tvg-name="EDiRNE TV" group-title="EDiRNE TV",EDiRNE TV (1941)
 #EXTVLCOPT:network-caching=1000
 https://yayin.edirnetv.com:8088/hls/etvcanliyayin.m3u8
 
@@ -9320,7 +9320,7 @@ https://kool.ws/vavoo-iptv/play/814969642ed05792517e0
 https://kool.ws/vavoo-iptv/play/814969642ed05792517e0
 
 
-#EXTINF:-1 tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/c4ca1fe1-e4ef-496a-9e97-b41a55910e43.png" group-title="Ekol Sport",Ekol Sport (1954)
+#EXTINF:-1 tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/c4ca1fe1-e4ef-496a-9e97-b41a55910e43.png" tvg-name="Ekol Sport" group-title="Ekol Sport",Ekol Sport (1954)
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport_1080p.m3u8?autoplay=1
 
 
@@ -9581,7 +9581,7 @@ https://kool.ws/vavoo-iptv/play/6782616930c5115ad7507
 https://kool.ws/vavoo-iptv/play/29014575503efc1f62c0c9
 
 
-#EXTINF:0 group-title="ERCiS TV",ERCiS TV (2008)
+#EXTINF:0 tvg-name="ERCiS TV" group-title="ERCiS TV",ERCiS TV (2008)
 #EXTVLCOPT:network-caching=1000
 https://cdn1-ercistv.yayin.com.tr/ercistv/amlst:ercistv/chunklist.m3u8
 
@@ -9633,7 +9633,7 @@ https://kool.ws/vavoo-iptv/play/34986587209d7d94f684e5
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="ERTV",Er TV (720p) [Geo-blocked] (2019)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="Er TV" group-title="ERTV",Er TV (720p) [Geo-blocked] (2019)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/ertv/bant1/playlist.m3u8
 
@@ -9651,7 +9651,7 @@ https://stream.tvcdn.net/yerel/er-tv-malatya.m3u8
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 
 
-#EXTINF:0 group-title="ER TV Malatya",ER TV MALATYA HD (2023)
+#EXTINF:0 tvg-name="ER TV MALATYA HD" group-title="ER TV Malatya",ER TV MALATYA HD (2023)
 #EXTVLCOPT:network-caching=1000
 https://live.artidijitalmedya.com/artidijital_ertv/ertv/playlist.m3u8
 
@@ -9734,7 +9734,7 @@ https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
 https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="ETVManisa.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" group-title="ETV Manisa",ETV Manisa (1080p) [Not 24/7] (2041)
+#EXTINF:-1 tvg-id="ETVManisa.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" tvg-name="ETV Manisa" group-title="ETV Manisa",ETV Manisa (1080p) [Not 24/7] (2041)
 #EXTVLCOPT:network-caching=1000
 https://broadcasttr.com:446/manisaetv/bant1/playlist.m3u8
 
@@ -9757,12 +9757,12 @@ https://stream.tvcdn.net/yerel/etv-manisa.m3u8
 https://stream.tvcdn.net/diger/euro-34-tv.m3u8
 
 
-#EXTINF:24 group-title="EURO 90 CHANNEL",EURO 90 CHANNEL (2046)
+#EXTINF:24 tvg-name="EURO 90 CHANNEL" group-title="EURO 90 CHANNEL",EURO 90 CHANNEL (2046)
 #EXTVLCOPT:network-caching=1000
 https://euro90tv-live.cdnnew.com/euro90tv/e9090.m3u8
 
 
-#EXTINF:-1 tvg-id="Euro90Channel.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/ee/euro-90-tr.png" group-title="EURO 90 CHANNEL",Euro 90 Channel (1080p) [Not 24/7] (2047)
+#EXTINF:-1 tvg-id="Euro90Channel.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/ee/euro-90-tr.png" tvg-name="Euro 90 Channel" group-title="EURO 90 CHANNEL",Euro 90 Channel (1080p) [Not 24/7] (2047)
 #EXTVLCOPT:network-caching=1000
 https://ssl4.radyotvonline.com/e90tv/e90tvlive/playlist.m3u8
 
@@ -9955,7 +9955,7 @@ https://kool.ws/vavoo-iptv/play/3793200644fd418f955402
 https://kool.ws/vavoo-iptv/play/3793200644fd418f955402
 
 
-#EXTINF:-1 tvg-id="Eurosport1.fr@Turkiye" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Eurosport 1 Turkiye",Eurosport 1 Turkiye (2086)
+#EXTINF:-1 tvg-id="Eurosport1.fr@Turkiye" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-name="Eurosport 1 Turkiye" group-title="Eurosport 1 Turkiye",Eurosport 1 Turkiye (2086)
 #EXTVLCOPT:network-caching=1000
 https://andro.mangeinde4.lat/checklist/androstreamlivees1.m3u8
 
@@ -10074,7 +10074,7 @@ https://kool.ws/vavoo-iptv/play/1821942247abefa6aae14b
 https://kool.ws/vavoo-iptv/play/1821942247abefa6aae14b
 
 
-#EXTINF:-1 tvg-id="Eurosport2.fr@Turkiye" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Eurosport 2 Turkiye",Eurosport 2 Turkiye (2110)
+#EXTINF:-1 tvg-id="Eurosport2.fr@Turkiye" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-name="Eurosport 2 Turkiye" group-title="Eurosport 2 Turkiye",Eurosport 2 Turkiye (2110)
 #EXTVLCOPT:network-caching=1000
 https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
 
@@ -10339,7 +10339,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/3d6d3894-3380-4106-9b10-f5db475
 https://fashiontv-fashiontv-1-eu.rakuten.wurl.tv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="FashionTVEurope.fr" tvg-country="EUR" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/512px-Fashion_TV_logo.svg.png" group-title="Fashion TV (Spain)",Fashion TV (Spain) (1080p) (2164)
+#EXTINF:-1 tvg-id="FashionTVEurope.fr" tvg-country="EUR" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/512px-Fashion_TV_logo.svg.png" tvg-name="Fashion TV (Spain)" group-title="Fashion TV (Spain)",Fashion TV (Spain) (1080p) (2164)
 #EXTVLCOPT:network-caching=1000
 https://fashiontv-fashiontv-2-es.samsung.wurl.com/manifest/playlist.m3u8
 
@@ -10397,7 +10397,7 @@ https://stream.tvcdn.net/spor/fb-tv.m3u8
 http://stream.tvcdn.net/spor/fb-tv.m3u8
 
 
-#EXTINF:-1 tvg-id="FenerbahceTVFBTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Fenerbahçe TV (FBTV)",Fenerbahçe TV (FBTV) (480p) [Not 24/7] (2176)
+#EXTINF:-1 tvg-id="FenerbahceTVFBTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="Fenerbahçe TV (FBTV)" group-title="Fenerbahçe TV (FBTV)",Fenerbahçe TV (FBTV) (480p) [Not 24/7] (2176)
 #EXTVLCOPT:network-caching=1000
 http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.dailymotion.com/video/x21oo10
 
@@ -10529,12 +10529,12 @@ https://kool.ws/vavoo-iptv/play/239201347a28a02eb2603
 https://kool.ws/vavoo-iptv/play/411086166261597686dd33
 
 
-#EXTINF:-1 tvg-id="FlashHaber.tr" tvg-logo="https://i.ibb.co/F5FcvbZ/flash4ok.png" group-title="FLASH HABER",FLASH HABER (2203)
+#EXTINF:-1 tvg-id="FlashHaber.tr" tvg-logo="https://i.ibb.co/F5FcvbZ/flash4ok.png" tvg-name="FLASH HABER" group-title="FLASH HABER",FLASH HABER (2203)
 #EXTVLCOPT:network-caching=1000
 https://flashhaber-live.ercdn.net/flashhaber/flashhaber.m3u8
 
 
-#EXTINF:23 group-title="FLASH HABER",FLASH HABER HD (2204)
+#EXTINF:23 tvg-name="FLASH HABER HD" group-title="FLASH HABER",FLASH HABER HD (2204)
 #EXTVLCOPT:network-caching=1000
 https://stream.guventechnology.com:19360/flashtv/flashtv.m3u8
 
@@ -10692,7 +10692,7 @@ https://kool.ws/vavoo-iptv/play/1498459094c86300dd688c
 https://kool.ws/vavoo-iptv/play/31503810386e1be804a835
 
 
-#EXTINF:-1 tvg-id="France24English.fr" tvg-country="INT" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/France24.png" group-title="France 24 English",France 24 English (1080p) (2237)
+#EXTINF:-1 tvg-id="France24English.fr" tvg-country="INT" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/France24.png" tvg-name="France 24 English" group-title="France 24 English",France 24 English (1080p) (2237)
 #EXTVLCOPT:network-caching=1000
 http://f24hls-i.akamaihd.net/hls/live/221147/F24_EN_HI_HLS/master.m3u8
 
@@ -10706,7 +10706,7 @@ https://stream.tvcdn.net/yerel/frt-fethiye.m3u8
 https://edge1.taksimbilisim.com/frttv/bant1/playlist.m3u8
 
 
-#EXTINF:-1 group-title="FTV Türk",FTV Türk (2240)
+#EXTINF:-1 tvg-name="FTV Türk" group-title="FTV Türk",FTV Türk (2240)
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
 
 
@@ -10784,47 +10784,47 @@ https://kool.ws/vavoo-iptv/play/24135369173688afe711d0
 https://waw2.artiyerelmedya.net/olaytv/bant1/chunks.m3u8?hash=ff9087a17e9ff7a7a214048d240d21c0
 
 
-#EXTINF:-1 tvg-id="GaziantepOlayTv.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Gaziantep Olay Tv",Gaziantep Olay Tv (720p) [Geo-blocked] (2256)
+#EXTINF:-1 tvg-id="GaziantepOlayTv.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="Gaziantep Olay Tv" group-title="Gaziantep Olay Tv",Gaziantep Olay Tv (720p) [Geo-blocked] (2256)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/olaytv/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="GEMClassic.tr@SD" tvg-logo="https://i.imgur.com/25BhuOf.png" group-title="GEM Classic",GEM Classic (2257)
+#EXTINF:-1 tvg-id="GEMClassic.tr@SD" tvg-logo="https://i.imgur.com/25BhuOf.png" tvg-name="GEM Classic" group-title="GEM Classic",GEM Classic (2257)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMDramaPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_7.png" group-title="GEM Drama Plus",GEM Drama Plus (2258)
+#EXTINF:-1 tvg-id="GEMDramaPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_7.png" tvg-name="GEM Drama Plus" group-title="GEM Drama Plus",GEM Drama Plus (2258)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMLife.tr@SD" tvg-logo="https://i.imgur.com/gI8qePa.png" group-title="GEM Life",GEM Life (2259)
+#EXTINF:-1 tvg-id="GEMLife.tr@SD" tvg-logo="https://i.imgur.com/gI8qePa.png" tvg-name="GEM Life" group-title="GEM Life",GEM Life (2259)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemlife/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMMifaPlus.tr@SD" tvg-logo="https://i.imgur.com/8FIAqR5.png" group-title="GEM Mifa Plus",GEM Mifa Plus (2260)
+#EXTINF:-1 tvg-id="GEMMifaPlus.tr@SD" tvg-logo="https://i.imgur.com/8FIAqR5.png" tvg-name="GEM Mifa Plus" group-title="GEM Mifa Plus",GEM Mifa Plus (2260)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMRiverPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_29.png" group-title="GEM River Plus",GEM River Plus (2261)
+#EXTINF:-1 tvg-id="GEMRiverPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_29.png" tvg-name="GEM River Plus" group-title="GEM River Plus",GEM River Plus (2261)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMRubixPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_31.png" group-title="GEM Rubix Plus",GEM Rubix Plus (2262)
+#EXTINF:-1 tvg-id="GEMRubixPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_31.png" tvg-name="GEM Rubix Plus" group-title="GEM Rubix Plus",GEM Rubix Plus (2262)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMSeriesPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_33.png" group-title="GEM Series Plus",GEM Series Plus (2263)
+#EXTINF:-1 tvg-id="GEMSeriesPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_33.png" tvg-name="GEM Series Plus" group-title="GEM Series Plus",GEM Series Plus (2263)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202
 
 
-#EXTINF:-1 tvg-id="GEMTVPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_17.png" group-title="GEM TV Plus",GEM TV Plus (2264)
+#EXTINF:-1 tvg-id="GEMTVPlus.tr@SD" tvg-logo="https://gemgroup.tv/assets/images/channels/icon_17.png" tvg-name="GEM TV Plus" group-title="GEM TV Plus",GEM TV Plus (2264)
 #EXTVLCOPT:network-caching=1000
 https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202
 
@@ -10920,7 +10920,7 @@ https://edge1.socialsmart.tv/goncatv/bant1/playlist.m3u8
 https://edge1.socialsmart.tv/goncatv/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="GoncaTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/0N5jh8z.jpg" group-title="Gonca TV",Gonca TV (720p) [Not 24/7] (2284)
+#EXTINF:-1 tvg-id="GoncaTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/0N5jh8z.jpg" tvg-name="Gonca TV" group-title="Gonca TV",Gonca TV (720p) [Not 24/7] (2284)
 #EXTVLCOPT:network-caching=1000
 https://broadcasttr.com:446/tuncerciftci/smil:tuncerciftci.smil/playlist.m3u8
 
@@ -10943,7 +10943,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/1679dcdc-d74d-49ba-9e74-f69c23a
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/a2327946-413b-472b-ad62-71f7cb49d8ee.m3u
 
 
-#EXTINF:-1 tvg-id="GRTGaziantep.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="GRT Gaziantep",GRT Gaziantep (720p) [Geo-blocked] (2289)
+#EXTINF:-1 tvg-id="GRTGaziantep.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="GRT Gaziantep" group-title="GRT Gaziantep",GRT Gaziantep (720p) [Geo-blocked] (2289)
 #EXTVLCOPT:network-caching=1000
 http://yerelmedya.tv:1935/grt/_definst_/bant1/playlist.m3u8
 
@@ -10966,7 +10966,7 @@ https://kool.ws/vavoo-iptv/play/257753427816f6887294b8
 https://kool.ws/vavoo-iptv/play/424042932536399e482d69
 
 
-#EXTINF:0 group-title="GS TV",GS TV HD (2294)
+#EXTINF:0 tvg-name="GS TV HD" group-title="GS TV",GS TV HD (2294)
 #EXTVLCOPT:network-caching=1000
 https://owifavo5.rocketcdn.com/gstv1/gstv.smil/master.m3u822
 
@@ -10976,7 +10976,7 @@ https://owifavo5.rocketcdn.com/gstv1/gstv.smil/master.m3u822
 https://owifavo5.rocketcdn.com/gstv/gstv.smil/chunklist_b496000_sltur.m3u8
 
 
-#EXTINF:-1 tvg-id="GSTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/fC3KuwT.jpg" group-title="GS TV",GSTV [Geo-blocked] (2296)
+#EXTINF:-1 tvg-id="GSTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/fC3KuwT.jpg" tvg-name="GSTV" group-title="GS TV",GSTV [Geo-blocked] (2296)
 #EXTVLCOPT:network-caching=1000
 https://owifavo5.rocketcdn.com/gstv/gstv.smil/playlist.m3u8
 
@@ -11005,7 +11005,7 @@ https://yayin.santraltr.com/hls/zeynotv.m3u8
 http://45.159.95.10:8880/STORE/DIZI.SON.BOLUMLER/Guldur.Guldur.Show.SON.mkv
 
 
-#EXTINF:0 group-title="GUNAYDIN TV",GUNAYDIN TV (2303)
+#EXTINF:0 tvg-name="GUNAYDIN TV" group-title="GUNAYDIN TV",GUNAYDIN TV (2303)
 #EXTVLCOPT:network-caching=1000
 https://tv.digitalbox.xyz:19360/gunaydintv/gunaydintv.m3u8
 
@@ -11020,7 +11020,7 @@ https://kool.ws/vavoo-iptv/play/454047044e689f6c02bf8
 https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
 
 
-#EXTINF:0 group-title="GUNEY TV TARSUS",GUNEY TV TARSUS (2306)
+#EXTINF:0 tvg-name="GUNEY TV TARSUS" group-title="GUNEY TV TARSUS",GUNEY TV TARSUS (2306)
 #EXTVLCOPT:network-caching=1000
 https://live.artidijitalmedya.com/artidijital_guneytv/guneytv/playlist.m3u8
 
@@ -11043,7 +11043,7 @@ https://stream.tvcdn.net/diger/gurme-tv.m3u8
 https://kool.ws/vavoo-iptv/play/292300494652c302afd5d5
 
 
-#EXTINF:30 group-title="HABER 61",HABER 61 HD (2311)
+#EXTINF:30 tvg-name="HABER 61 HD" group-title="HABER 61",HABER 61 HD (2311)
 #EXTVLCOPT:network-caching=1000
 http://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
 
@@ -11212,7 +11212,7 @@ https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="Habertürk TV",Habertürk TV (720p) [Not 24/7] (2345)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="Habertürk TV" group-title="Habertürk TV",Habertürk TV (720p) [Not 24/7] (2345)
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/tv/tr/haberturk/index.m3u8
 
@@ -11362,7 +11362,7 @@ https://hncfree-samsungau.amagi.tv/playlist.m3u8
 https://kool.ws/vavoo-iptv/play/2826493312357d40edbc08
 
 
-#EXTINF:0 group-title="HRT AKDENiZ",HRT AKDENiZ (2376)
+#EXTINF:0 tvg-name="HRT AKDENiZ" group-title="HRT AKDENiZ",HRT AKDENiZ (2376)
 #EXTVLCOPT:network-caching=1000
 https://vod02.cdn.web.tv/cn/ov/cnovvu97lqw_,240,360,480,.mp4.urlset/playlist-f3-v1-a1.m3u8
 
@@ -11647,7 +11647,7 @@ https://stream.tvcdn.net/dini/islam-tv.m3u8
 http://wowza.istweb.tv:1935/dp/istanbul2/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="Isvicre.tr" tvg-logo="https://isvicretv.com/upload/tema/20150623__1150018573.jpg" group-title="Isvicre TV",Isvicre TV (2437)
+#EXTINF:-1 tvg-id="Isvicre.tr" tvg-logo="https://isvicretv.com/upload/tema/20150623__1150018573.jpg" tvg-name="Isvicre TV" group-title="Isvicre TV",Isvicre TV (2437)
 #EXTVLCOPT:network-caching=1000
 https://i41.ozelip.com:3269/hybrid/play.m3u8
 
@@ -11688,7 +11688,7 @@ https://kool.ws/vavoo-iptv/play/3847791361fc30e8aeff33
 https://stream.tvcdn.net/diger-muzik/just-vogue-tv.m3u8
 
 
-#EXTINF:94 group-title="KAÇKAR TV",KAÇKAR TV (2446)
+#EXTINF:94 tvg-name="KAÇKAR TV" group-title="KAÇKAR TV",KAÇKAR TV (2446)
 #EXTVLCOPT:network-caching=1000
 https://kackartv.ozelip.com:3898/hybrid/play.m3u8
 
@@ -11720,7 +11720,7 @@ https://stream.tvcdn.net/diger-eglence/kanal-19.m3u8
 https://live.euromediacenter.com/kanal19/index.m3u8
 
 
-#EXTINF:0 group-title="Kanal 23",KANAL 23 FHD (2453)
+#EXTINF:0 tvg-name="KANAL 23 FHD" group-title="Kanal 23",KANAL 23 FHD (2453)
 #EXTVLCOPT:network-caching=1000
 https://cdn13-kanal23.yayin.com.tr/kanal23/ngrp:kanal23/tracks-v1a1/mono.m3u8
 
@@ -11873,7 +11873,7 @@ https://stream.tvcdn.net/yerel/kanal-53.m3u8
 https://kanal53.ozelip.com:3448/hybrid/play.m3u8
 
 
-#EXTINF:28 group-title="KANAL 56",KANAL 56 (2485)
+#EXTINF:28 tvg-name="KANAL 56" group-title="KANAL 56",KANAL 56 (2485)
 #EXTVLCOPT:network-caching=1000
 https://cdn-kanal56tv.yayin.com.tr/kanal56tv/kanal56tv/chunklist_w559405215.m3u8
 
@@ -11964,7 +11964,7 @@ https://kool.ws/vavoo-iptv/play/4085283006575fbfb6b120
 http://51.15.2.151/hls/kanalavrupa.m3u8
 
 
-#EXTINF:0 group-title="KANAL AVRUPA",KANAL AVRUPA FHD (2504)
+#EXTINF:0 tvg-name="KANAL AVRUPA FHD" group-title="KANAL AVRUPA",KANAL AVRUPA FHD (2504)
 #EXTVLCOPT:network-caching=1000
 https://api-tv27.yayin.com.tr/kanalavrupa/index.m3u8
 
@@ -12066,7 +12066,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-sams
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/09c65780-4e4e-4139-b5f4-c77c2fc5ea96.m3u
 
 
-#EXTINF:48 group-title="KANAL D PO SCTE",KANAL D PO SCTE (2525)
+#EXTINF:48 tvg-name="KANAL D PO SCTE" group-title="KANAL D PO SCTE",KANAL D PO SCTE (2525)
 #EXTVLCOPT:network-caching=1000
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
 
@@ -12098,7 +12098,7 @@ https://stream.tvcdn.net/yerel/kanal-g.m3u8
 https://stream.tvcdn.net/yerel/kanal-likya.m3u8
 
 
-#EXTINF:0 group-title="KANAL ORDU TV",KANAL ORDU TV (2532)
+#EXTINF:0 tvg-name="KANAL ORDU TV" group-title="KANAL ORDU TV",KANAL ORDU TV (2532)
 #EXTVLCOPT:network-caching=1000
 https://vdo.digitalbox.xyz:3791/stream/play.m3u8
 
@@ -12108,7 +12108,7 @@ https://vdo.digitalbox.xyz:3791/stream/play.m3u8
 https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8
 
 
-#EXTINF:0 group-title="KANAL S",KANAL S (2534)
+#EXTINF:0 tvg-name="KANAL S" group-title="KANAL S",KANAL S (2534)
 #EXTVLCOPT:network-caching=1000
 https://cdn-kanals.yayin.com.tr/kanals/kanals/playlist.m3u8
 
@@ -12147,7 +12147,7 @@ https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8
 https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="KanalUrfa.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/lACpflT.png" group-title="KANAL URFA",Kanal Urfa (576p) [Not 24/7] (2542)
+#EXTINF:-1 tvg-id="KanalUrfa.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/lACpflT.png" tvg-name="Kanal Urfa" group-title="KANAL URFA",Kanal Urfa (576p) [Not 24/7] (2542)
 #EXTVLCOPT:network-caching=1000
 https://broadcasttr.com:446/kanalurfa/bant1/playlist.m3u8
 
@@ -12161,7 +12161,7 @@ https://stream.tvcdn.net/yerel/kanal-urfa.m3u8
 https://live.artidijitalmedya.com/artidijital_kanalz/kanalz/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="KanalZ.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/elAlSno.png" group-title="Kanal Z",Kanal Z (720p) [Geo-blocked] (2545)
+#EXTINF:-1 tvg-id="KanalZ.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/elAlSno.png" tvg-name="Kanal Z" group-title="Kanal Z",Kanal Z (720p) [Geo-blocked] (2545)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/kanalz/bant1/playlist.m3u8
 
@@ -12209,7 +12209,7 @@ https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8
 https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8
 
 
-#EXTINF:15 group-title="KARDELEN TV",KARDELEN TV HD (2555)
+#EXTINF:15 tvg-name="KARDELEN TV HD" group-title="KARDELEN TV",KARDELEN TV HD (2555)
 #EXTVLCOPT:network-caching=1000
 https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8?WithCaption
 
@@ -12262,7 +12262,7 @@ https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8#all
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="KayTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Kay TV",Kay TV (720p) [Geo-blocked] (2566)
+#EXTINF:-1 tvg-id="KayTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="Kay TV" group-title="Kay TV",Kay TV (720p) [Geo-blocked] (2566)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/kaytv/bant1/playlist.m3u8
 
@@ -12300,7 +12300,7 @@ https://kool.ws/vavoo-iptv/play/4644476933bb028f5c20f
 https://waw2.artiyerelmedya.net/dehatv/bant1/chunks.m3u8
 
 
-#EXTINF:-1 tvg-id="KentTurk.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://yerelmedya.tv/logosTV/38kenttv.png" group-title="Kent Turk",Kent Türk (720p) [Not 24/7] (2574)
+#EXTINF:-1 tvg-id="KentTurk.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://yerelmedya.tv/logosTV/38kenttv.png" tvg-name="Kent Türk" group-title="Kent Turk",Kent Türk (720p) [Not 24/7] (2574)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/38kenttv/bant1/playlist.m3u8
 
@@ -12447,7 +12447,7 @@ https://kool.ws/vavoo-iptv/play/862610701d8d72799d50e
 https://kool.ws/vavoo-iptv/play/158799585456f0116e352b
 
 
-#EXTINF:0 group-title="KON TV",KON TV HD (2605)
+#EXTINF:0 tvg-name="KON TV HD" group-title="KON TV",KON TV HD (2605)
 #EXTVLCOPT:network-caching=1000
 https://kontv.blutv.com/blutv_kontv2/live.m3u8
 
@@ -12565,7 +12565,7 @@ https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 https://kool.ws/vavoo-iptv/play/3295096268eab2a5c02580
 
 
-#EXTINF:1800 group-title="Kral Pop TV",KRAL POP TV HD (2631)
+#EXTINF:1800 tvg-name="KRAL POP TV HD" group-title="Kral Pop TV",KRAL POP TV HD (2631)
 #EXTVLCOPT:network-caching=1000
 https://dogus-live.daioncdn.net/kralpoptv/kralpoptv_720p.m3u8
 
@@ -12648,7 +12648,7 @@ https://kool.ws/vavoo-iptv/play/3998379019966ad1915be2
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8#all
 
 
-#EXTINF:-1 tvg-id="KRTTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="KRT TV",KRT TV (1080p) (2648)
+#EXTINF:-1 tvg-id="KRTTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="KRT TV" group-title="KRT TV",KRT TV (1080p) (2648)
 #EXTVLCOPT:network-caching=1000
 http://live1.krttv.com.tr/show/krttv_mobil/index.m3u8
 
@@ -12835,25 +12835,25 @@ https://stream.tvcdn.net/yerel/life-tv-kayseri.m3u8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD.stream/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="BBCEarth.uk@Turkiye" tvg-logo="https://i.imgur.com/nGSsUd4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Canais Internacionais',[238] 0162 - BBC Earth Turkiye",[238] 0162 - BBC Earth Turkiye (2687)
+#EXTINF:-1 tvg-id="BBCEarth.uk@Turkiye" tvg-logo="https://i.imgur.com/nGSsUd4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Canais Internacionais', 0162 - BBC Earth Turkiye\", 0162 - BBC Earth Turkiye", like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Canais Internacionais',[238] 0162 - BBC Earth Turkiye",[238] 0162 - BBC Earth Turkiye (2687)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 https://nord.ayakkabiparti.lol/bbc/index.m3u8
 
 
-#EXTINF:-1 tvg-id="NationalGeographic.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Documentários',[1524] 1080 - National Geographic (Turkiye)",[1524] 1080 - National Geographic (2688)
+#EXTINF:-1 tvg-id="NationalGeographic.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Documentários', 1080 - National Geographic (Turkiye)\", 1080 - National Geographic", like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Documentários',[1524] 1080 - National Geographic (Turkiye)",[1524] 1080 - National Geographic (2688)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 https://nord.ayakkabiparti.lol/natgeo/index.m3u8
 
 
-#EXTINF:-1 tvg-id="NationalGeographicWild.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Documentários',[1529] 1084 - National Geographic Wild (Turkiye)",[1529] 1084 - National Geographic Wild (2689)
+#EXTINF:-1 tvg-id="NationalGeographicWild.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Documentários', 1084 - National Geographic Wild (Turkiye)\", 1084 - National Geographic Wild", like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="like Gecko) Chrome/130.0.0.0 Safari/537.36' group-title='Documentários',[1529] 1084 - National Geographic Wild (Turkiye)",[1529] 1084 - National Geographic Wild (2689)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 https://nord.ayakkabiparti.lol/natgeowild/index.m3u8
 
 
-#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="like Gecko) Chrome/149.0.0.0 Safari/537.3' group-title='Canais Internacionais',[1760] 1255 - RTG int",[1760] 1255 - RTG int. (2690)
+#EXTINF:-1 tvg-id="RTGint.ru@SD" tvg-logo="https://i.imgur.com/ZpUNou4.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML tvg-name="like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"like Gecko) Chrome/149.0.0.0 Safari/537.3' group-title='Canais Internacionais', 1255 - RTG int\", 1255 - RTG int.", like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="like Gecko) Chrome/149.0.0.0 Safari/537.3' group-title='Canais Internacionais',[1760] 1255 - RTG int",[1760] 1255 - RTG int. (2690)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 #EXTVLCOPT:network-caching=1000
 http://213.91.179.28:8000/play/a0bw
@@ -12871,7 +12871,7 @@ https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
 https://mn-nl.mncdn.com/blutv_powerturk/smil:powerturk_sd.smil/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="CNBCEurope.uk" tvg-country="EUR" tvg-language="English" tvg-logo="https://i.imgur.com/B6sfpDa.png" group-title="like Gecko) Mobile/15E148',[558] 0411 - CNBC Europe" user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",[558] 0411 - CNBC Europe (2693)
+#EXTINF:-1 tvg-id="CNBCEurope.uk" tvg-country="EUR" tvg-language="English" tvg-logo="https://i.imgur.com/B6sfpDa.png" group-title="like Gecko) Mobile/15E148' tvg-name="0411 - CNBC Europe\" user-agent=\"Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148\", 0411 - CNBC Europe",[558] 0411 - CNBC Europe" user-agent="Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148",[558] 0411 - CNBC Europe (2693)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148
 #EXTVLCOPT:network-caching=1000
 http://ott-cdn.ucom.am/s65/index.m3u8
@@ -13069,7 +13069,7 @@ https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/chunks.m3u8
 
 
-#EXTINF:-1 tvg-id="MaviKaradeniz.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Mavi Karadeniz",MaviKaradeniz (720p) [Geo-blocked] (2734)
+#EXTINF:-1 tvg-id="MaviKaradeniz.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="MaviKaradeniz" group-title="Mavi Karadeniz",MaviKaradeniz (720p) [Geo-blocked] (2734)
 #EXTVLCOPT:network-caching=1000
 http://yerelmedya.tv:1935/mavikaradeniz/bant1/playlist.m3u8
 
@@ -13108,7 +13108,7 @@ https://kool.ws/vavoo-iptv/play/35988771778ded729aa251
 https://waw2.artiyerelmedya.net/mavikaradeniz/bant1/chunks.m3u8
 
 
-#EXTINF:-1 tvg-id="MavTVSelect.us" tvg-country="EUR" tvg-language="English" tvg-logo="https://i.imgur.com/KMGUuAX.png" group-title="MavTV Select",MavTV Select (720p) (2742)
+#EXTINF:-1 tvg-id="MavTVSelect.us" tvg-country="EUR" tvg-language="English" tvg-logo="https://i.imgur.com/KMGUuAX.png" tvg-name="MavTV Select" group-title="MavTV Select",MavTV Select (720p) (2742)
 #EXTVLCOPT:network-caching=1000
 https://mavtv-mavtvglobal-1-eu.rakuten.wurl.com/manifest/playlist.m3u8
 
@@ -13288,7 +13288,7 @@ https://kool.ws/vavoo-iptv/play/27192936294eb850f65c6c
 https://kool.ws/vavoo-iptv/play/3849971860320774e59c07
 
 
-#EXTINF:-1 group-title="MC EU TV",MC EU TV (2778)
+#EXTINF:-1 tvg-name="MC EU TV" group-title="MC EU TV",MC EU TV (2778)
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8
 
 
@@ -13349,7 +13349,7 @@ http://54.36.110.140/live3/live3.m3u8
 http://54.36.110.140/live3/live3.m3u8
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="Med Müzik TV",Med Müzik TV (1080p) [Not 24/7] (2791)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="Med Müzik TV" group-title="Med Müzik TV",Med Müzik TV (1080p) [Not 24/7] (2791)
 #EXTVLCOPT:network-caching=1000
 http://137.74.205.201/medmuzik/MedStream/playlist.m3u8
 
@@ -13363,7 +13363,7 @@ https://kool.ws/vavoo-iptv/play/22309682628a9ba731b044
 https://stream.tvcdn.net/diger-muzik/mega-tv-iskenderun.m3u8
 
 
-#EXTINF:-1 tvg-id="SAUDI.QURAN.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJCVPXXnt4LxrLpCI6sRKfYu0bZkjHUg1WkQ&s" group-title="Mekke TV Canli",Mekke TV Canli (2794)
+#EXTINF:-1 tvg-id="SAUDI.QURAN.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJCVPXXnt4LxrLpCI6sRKfYu0bZkjHUg1WkQ&s" tvg-name="Mekke TV Canli" group-title="Mekke TV Canli",Mekke TV Canli (2794)
 #EXTVLCOPT:network-caching=1000
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 
@@ -13398,12 +13398,12 @@ https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8#al
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="MercanTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mercan_tv_tr.png" group-title="Mercan TV",Mercan TV (720p) [Not 24/7] (2801)
+#EXTINF:-1 tvg-id="MercanTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mercan_tv_tr.png" tvg-name="Mercan TV" group-title="Mercan TV",Mercan TV (720p) [Not 24/7] (2801)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/mercantv/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="Mercan TV",Mercan TV (720p) [Not 24/7] (2802)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="Mercan TV" group-title="Mercan TV",Mercan TV (720p) [Not 24/7] (2802)
 #EXTVLCOPT:network-caching=1000
 http://yerelmedya.tv:1935/mercantv/bant1/playlist.m3u8
 
@@ -13453,7 +13453,7 @@ https://kool.ws/vavoo-iptv/play/1751593588ad9f10b37811
 https://b01c02nl.mediatriple.net/videoonlylive/mtfgdbkwkjllolive/broadcast_5b1673b7c36b7.smil/chunklist_b200000.m3u8
 
 
-#EXTINF:-1 tvg-id="Metropol.tr" tvg-logo="https://yt3.googleusercontent.com/a9TYla47MLvia2rJRklUjSq_bjsa3O-Pck4j63QqdvIpsYSwYGlZGv2YZjTDkcyB-NI8j_h-=s900-c-k-c0x00ffffff-no-rj" group-title="Metropol TV",Metropol TV (2813)
+#EXTINF:-1 tvg-id="Metropol.tr" tvg-logo="https://yt3.googleusercontent.com/a9TYla47MLvia2rJRklUjSq_bjsa3O-Pck4j63QqdvIpsYSwYGlZGv2YZjTDkcyB-NI8j_h-=s900-c-k-c0x00ffffff-no-rj" tvg-name="Metropol TV" group-title="Metropol TV",Metropol TV (2813)
 #EXTVLCOPT:network-caching=1000
 https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum
 
@@ -13553,7 +13553,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 
 
-#EXTINF:-1 tvg-id="MiskFM.tr" tvg-country="TR" tvg-language="Arabic" tvg-logo="https://www.miskfm.net/wp-content/uploads/2020/07/%D9%84%D9%88%D8%AC%D9%88.png" group-title="Misk FM",Misk FM (1080p) [Not 24/7] (2833)
+#EXTINF:-1 tvg-id="MiskFM.tr" tvg-country="TR" tvg-language="Arabic" tvg-logo="https://www.miskfm.net/wp-content/uploads/2020/07/%D9%84%D9%88%D8%AC%D9%88.png" tvg-name="Misk FM" group-title="Misk FM",Misk FM (1080p) [Not 24/7] (2833)
 #EXTVLCOPT:network-caching=1000
 http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/channel/UCrvsAwtrxZ0q31yU9JEBdWA/live
 
@@ -13695,7 +13695,7 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d14fd1a252d35decb
 https://kool.ws/vavoo-iptv/play/41780715606f8ffc7fa3f
 
 
-#EXTINF:0 group-title="MUGLA TÜRK TV",MUGLA TÜRK TV (2862)
+#EXTINF:0 tvg-name="MUGLA TÜRK TV" group-title="MUGLA TÜRK TV",MUGLA TÜRK TV (2862)
 #EXTVLCOPT:network-caching=1000
 https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8
 
@@ -13704,7 +13704,7 @@ https://edge1.socialsmart.tv/muglaturk/bant1/chunks.m3u8
 https://stream.tvcdn.net/yerel/mugla-turk-tv.m3u8
 
 
-#EXTINF:-1 tvg-id="Mukabele.tr" tvg-logo="" group-title="Mukabele TV",Mukabele TV (2864)
+#EXTINF:-1 tvg-id="Mukabele.tr" tvg-logo="" tvg-name="Mukabele TV" group-title="Mukabele TV",Mukabele TV (2864)
 #EXTVLCOPT:network-caching=1000
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8
 
@@ -13899,7 +13899,7 @@ https://kool.ws/vavoo-iptv/play/5455481338d50b246e682
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/e75fffdb-1e33-4422-957d-5d6398b3da5a.m3u
 
 
-#EXTINF:-1 tvg-id="NDR.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/NDR_Dachmarke.png" group-title="NDR TV",NDR TV (2904)
+#EXTINF:-1 tvg-id="NDR.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/NDR_Dachmarke.png" tvg-name="NDR TV" group-title="NDR TV",NDR TV (2904)
 #EXTVLCOPT:network-caching=1000
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
 
@@ -13909,7 +13909,7 @@ https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 
 
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" group-title="NHK World-Japan",NHK World-Japan HD (1080p) [Geo-blocked] (2906)
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan HD" group-title="NHK World-Japan",NHK World-Japan HD (1080p) [Geo-blocked] (2906)
 #EXTVLCOPT:network-caching=1000
 https://nhk.lls.pbs.org/index.m3u8
 
@@ -14067,7 +14067,7 @@ https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/PJsfy7Hn/NOW-TV-(Turkey)-wordmark-red-svg.webp" group-title="NOW",NOW (2939)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PJsfy7Hn/NOW-TV-(Turkey)-wordmark-red-svg.webp" tvg-name="NOW" group-title="NOW",NOW (2939)
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 
 
@@ -14158,7 +14158,7 @@ https://kool.ws/vavoo-iptv/play/2432556224e96906513616
 http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
 
 
-#EXTINF:30 group-title="NR 1 TURK",NR 1 TURK HD (2958)
+#EXTINF:30 tvg-name="NR 1 TURK HD" group-title="NR 1 TURK",NR 1 TURK HD (2958)
 #EXTVLCOPT:network-caching=1000
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8
 
@@ -14178,7 +14178,7 @@ https://kool.ws/vavoo-iptv/play/3548270931d42334c67c35
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/56764e52-57d8-4781-8e9f-3ad68493104b.m3u
 
 
-#EXTINF:30 group-title="NR 1 TV",NR 1 TV HD (2962)
+#EXTINF:30 tvg-name="NR 1 TV HD" group-title="NR 1 TV",NR 1 TV HD (2962)
 #EXTVLCOPT:network-caching=1000
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
 
@@ -14208,7 +14208,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/100b0317-1c11-4a8b-b74c-1cf1f03
 https://kool.ws/vavoo-iptv/play/2073292907cc209d200015
 
 
-#EXTINF:-1 tvg-id="NTVEurope.bd" tvg-country="EUR" tvg-language="Bengali" tvg-logo="https://europentv.ntvbd.com/sites/all/themes/sloth/logo.png" group-title="NTV Europe",NTV Europe (720p) [Not 24/7] (2968)
+#EXTINF:-1 tvg-id="NTVEurope.bd" tvg-country="EUR" tvg-language="Bengali" tvg-logo="https://europentv.ntvbd.com/sites/all/themes/sloth/logo.png" tvg-name="NTV Europe" group-title="NTV Europe",NTV Europe (720p) [Not 24/7] (2968)
 #EXTVLCOPT:network-caching=1000
 https://cdn.appv.jagobd.com:444/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/ntvuk00332211.stream/playlist.m3u8
 
@@ -14233,7 +14233,7 @@ https://kool.ws/vavoo-iptv/play/12204176595f082e0b0497
 https://kool.ws/vavoo-iptv/play/17128499338be117e18642
 
 
-#EXTINF:-1 tvg-id="NTVSpor.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="NTV Spor",NTV Spor (2973)
+#EXTINF:-1 tvg-id="NTVSpor.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="NTV Spor" group-title="NTV Spor",NTV Spor (2973)
 #EXTVLCOPT:network-caching=1000
 http://46.4.193.238:8484/hls/ntvspor/playlist.m3u8
 
@@ -14354,12 +14354,12 @@ https://kool.ws/vavoo-iptv/play/382635550866de8297148
 https://stream.tvcdn.net/yerel/olay-turk.m3u8
 
 
-#EXTINF:-1 tvg-id="OlayTurkKayseri.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="OlayTürk Kayseri",OlayTürk Kayseri (720p) [Geo-blocked] (3000)
+#EXTINF:-1 tvg-id="OlayTurkKayseri.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="OlayTürk Kayseri" group-title="OlayTürk Kayseri",OlayTürk Kayseri (720p) [Geo-blocked] (3000)
 #EXTVLCOPT:network-caching=1000
 http://waw1.artiyerelmedya.net:1935/olayturk/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="OlayTurkTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Olay Türk TV",Olay Türk TV (720p) [Geo-blocked] (3001)
+#EXTINF:-1 tvg-id="OlayTurkTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="Olay Türk TV" group-title="Olay Türk TV",Olay Türk TV (720p) [Geo-blocked] (3001)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/olayturk/bant1/playlist.m3u8
 
@@ -14384,7 +14384,7 @@ https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 
 
-#EXTINF:0 group-title="OLAY TV",OLAY TV HD (3006)
+#EXTINF:0 tvg-name="OLAY TV HD" group-title="OLAY TV",OLAY TV HD (3006)
 #EXTVLCOPT:network-caching=1000
 http://nrttn172.kesintisizyayin.com:29010/olay/olay/playlist.m3u8
 
@@ -14437,7 +14437,7 @@ https://edge1.socialsmart.tv/oncurtv/bant1/playlist.m3u8
 https://edge1.socialsmart.tv/oncurtv/bant1/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="OncuTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/TGPNYrD.jpg" group-title="Öncü TV",Öncü TV (1024p) [Not 24/7] (3017)
+#EXTINF:-1 tvg-id="OncuTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/TGPNYrD.jpg" tvg-name="Öncü TV" group-title="Öncü TV",Öncü TV (1024p) [Not 24/7] (3017)
 #EXTVLCOPT:network-caching=1000
 https://broadcasttr.com:446/oncurtv/bant1/playlist.m3u8
 
@@ -14464,12 +14464,12 @@ https://stream.tvcdn.net/kurumlar/ordu-bb-tv.m3u8
 https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8
 
 
-#EXTINF:30 group-title="ORDU BEL TV",ORDU BEL TV (3023)
+#EXTINF:30 tvg-name="ORDU BEL TV" group-title="ORDU BEL TV",ORDU BEL TV (3023)
 #EXTVLCOPT:network-caching=1000
 https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8
 
 
-#EXTINF:0 group-title="ORT TV",ORT TV (3024)
+#EXTINF:0 tvg-name="ORT TV" group-title="ORT TV",ORT TV (3024)
 #EXTVLCOPT:network-caching=1000
 https://edge1.socialsmart.tv/orttv/bant1/playlist.m3u8
 
@@ -14505,7 +14505,7 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz
 https://vdo2.pro-fhi.net:3207/stream/play.m3u8
 
 
-#EXTINF:0 group-title="PALA TV",PALA TV HD (3032)
+#EXTINF:0 tvg-name="PALA TV HD" group-title="PALA TV",PALA TV HD (3032)
 #EXTVLCOPT:network-caching=1000
 http://palatv34.ozelip.com:22372/palatv/palatv/playlist.m3u8
 
@@ -14640,7 +14640,7 @@ http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
 https://zaplacanlitv.com/plus-music-tv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Pluto TV Euronews",Pluto TV Euronews (720p) [Not 24/7] (3060)
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-name="Pluto TV Euronews" group-title="Pluto TV Euronews",Pluto TV Euronews (720p) [Not 24/7] (3060)
 #EXTVLCOPT:network-caching=1000
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60d3583ef310610007fb02b1/master.m3u8?advertisingId=channel&appName=rokuchannel&appVersion=1.0&bmodel=bm1&channel_id=channel&content=channel&content_rating=ROKU_ADS_CONTENT_RATING&content_type=livefeed&coppa=false&deviceDNT=1&deviceId=channel&deviceMake=rokuChannel&deviceModel=web&deviceType=rokuChannel&deviceVersion=1.0&embedPartner=rokuChannel&genre=ROKU_ADS_CONTENT_GENRE&is_lat=1&platform=web&rdid=channel&serverSideAds=false&studio_id=viacom&tags=ROKU_CONTENT_TAGS
 
@@ -14679,7 +14679,7 @@ https://kool.ws/vavoo-iptv/play/198132618c765e006ed00
 https://kool.ws/vavoo-iptv/play/23667904081b95cae45de4
 
 
-#EXTINF:0 group-title="Power Dance",POWER DANCE HD (3068)
+#EXTINF:0 tvg-name="POWER DANCE HD" group-title="Power Dance",POWER DANCE HD (3068)
 #EXTVLCOPT:network-caching=1000
 https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 
@@ -14689,7 +14689,7 @@ https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 https://kool.ws/vavoo-iptv/play/1299417291527618a1ccab
 
 
-#EXTINF:26 group-title="Power Love",POWER LOVE HD (3070)
+#EXTINF:26 tvg-name="POWER LOVE HD" group-title="Power Love",POWER LOVE HD (3070)
 #EXTVLCOPT:network-caching=1000
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
 
@@ -14768,7 +14768,7 @@ https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
 
 
-#EXTINF:29 group-title="POWER TURK SLOW",POWER TURK SLOW (3087)
+#EXTINF:29 tvg-name="POWER TURK SLOW" group-title="POWER TURK SLOW",POWER TURK SLOW (3087)
 #EXTVLCOPT:network-caching=1000
 https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 
@@ -14860,7 +14860,7 @@ https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8#top50
 
 
-#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/power_turk_tr_tv.png" group-title="POWER TURK TV",PowerTürk TV (720p) [Geo-blocked] (3107)
+#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://cdn-0.tvprofil.com/cdn/100x40/10/img/kanali-logo/power_turk_tr_tv.png" tvg-name="PowerTürk TV" group-title="POWER TURK TV",PowerTürk TV (720p) [Geo-blocked] (3107)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/powerturktv/bant1/playlist.m3u8
 
@@ -14917,7 +14917,7 @@ https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8#top50
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 
 
-#EXTINF:29 group-title="Power TV",POWER TV HD (3119)
+#EXTINF:29 tvg-name="POWER TV HD" group-title="Power TV",POWER TV HD (3119)
 #EXTVLCOPT:network-caching=1000
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b1428000_sltur.m3u8
 
@@ -14961,7 +14961,7 @@ https://tvskor99.xyz:80/live/sahinselat2/k6rd0vxMYg/7094.ts
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 
 
-#EXTINF:20 group-title="POWER TV AKUSTiK",POWER TV AKUSTiK (3129)
+#EXTINF:20 tvg-name="POWER TV AKUSTiK" group-title="POWER TV AKUSTiK",POWER TV AKUSTiK (3129)
 #EXTVLCOPT:network-caching=1000
 https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 
@@ -15104,7 +15104,7 @@ https://kool.ws/vavoo-iptv/play/1149613711d37f7382b6da
 https://kool.ws/vavoo-iptv/play/2387657693a0888f6e12b2
 
 
-#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="INT" tvg-language="English;German" tvg-logo="https://i.imgur.com/7NeBmWX.jpg" group-title="Red Bull TV",Red Bull TV (1080p) (3159)
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-country="INT" tvg-language="English;German" tvg-logo="https://i.imgur.com/7NeBmWX.jpg" tvg-name="Red Bull TV" group-title="Red Bull TV",Red Bull TV (1080p) (3159)
 #EXTVLCOPT:network-caching=1000
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
@@ -15151,7 +15151,7 @@ https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 https://kool.ws/vavoo-iptv/play/34152992586965d75e9ba0
 
 
-#EXTINF:-1 tvg-id="RizeTurk.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSslo-WVC36wAus945f-OJIAb0_xnH1H70lhSTMtEGvVGpqeUMzjpfadUmv&s=10" group-title="Rize Turk",Rize Turk (3169)
+#EXTINF:-1 tvg-id="RizeTurk.tr" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSslo-WVC36wAus945f-OJIAb0_xnH1H70lhSTMtEGvVGpqeUMzjpfadUmv&s=10" tvg-name="Rize Turk" group-title="Rize Turk",Rize Turk (3169)
 #EXTVLCOPT:network-caching=1000
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8
 
@@ -15160,7 +15160,7 @@ https://yayin.rizeturk.com:3777/hybrid/play.m3u8
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8
 
 
-#EXTINF:-1 tvg-id="RTDocumentary.ru" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/XJGki3v.png" group-title="RT Documentary",RT Documentary (1080p) [Geo-blocked] (3171)
+#EXTINF:-1 tvg-id="RTDocumentary.ru" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/XJGki3v.png" tvg-name="RT Documentary" group-title="RT Documentary",RT Documentary (1080p) [Geo-blocked] (3171)
 #EXTVLCOPT:network-caching=1000
 https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 
@@ -15195,7 +15195,7 @@ http://31.148.48.15/RTG_HD/index.m3u8
 http://31.148.48.15/RTG/index.m3u8
 
 
-#EXTINF:-1 tvg-id="RTNews.ru" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/tyXIHlj.png" group-title="RT News",RT News (1080p) [Geo-blocked] (3178)
+#EXTINF:-1 tvg-id="RTNews.ru" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/tyXIHlj.png" tvg-name="RT News" group-title="RT News",RT News (1080p) [Geo-blocked] (3178)
 #EXTVLCOPT:network-caching=1000
 https://live-hr6yv36f.rmbl.ws/slot-30/ngrp:srak-wx8r_all/playlist.m3u8
 
@@ -15389,7 +15389,7 @@ https://kool.ws/vavoo-iptv/play/3962972352ea44b8b75128
 http://s01.vpis.io/sariyer/sariyer.m3u8
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="Sat7 Pars",Sat7 Pars (720p) (3218)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="Sat7 Pars" group-title="Sat7 Pars",Sat7 Pars (720p) (3218)
 #EXTVLCOPT:network-caching=1000
 https://svs.itworkscdn.net/sat7parslive/sat7pars.smil/playlist.m3u8
 
@@ -15477,7 +15477,7 @@ http://139.162.182.79/live/test/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="SDMSinema.tr" tvg-logo="https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png" group-title="SDM Sinema",SDM Sinema (3236)
+#EXTINF:-1 tvg-id="SDMSinema.tr" tvg-logo="https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png" tvg-name="SDM Sinema" group-title="SDM Sinema",SDM Sinema (3236)
 #EXTVLCOPT:network-caching=1000
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 
@@ -15525,7 +15525,7 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d91
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
 
 
-#EXTINF:109 group-title="Semerkand TV",SEMERKAND TV FHD (3246)
+#EXTINF:109 tvg-name="SEMERKAND TV FHD" group-title="Semerkand TV",SEMERKAND TV FHD (3246)
 #EXTVLCOPT:network-caching=1000
 http://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
 
@@ -15713,7 +15713,7 @@ https://kool.ws/vavoo-iptv/play/2395422638d4ff0c834c1d
 https://mn-nl.mncdn.com/blutv_showtv2/live.m3u8
 
 
-#EXTINF:-1 tvg-id="ShowTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/q0jrHyZ/show.png" group-title="SHOW TV",Show TV (720p) [Not 24/7] (3285)
+#EXTINF:-1 tvg-id="ShowTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.ibb.co/q0jrHyZ/show.png" tvg-name="Show TV" group-title="SHOW TV",Show TV (720p) [Not 24/7] (3285)
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/tv/tr/showtv/index.m3u8
 
@@ -15755,7 +15755,7 @@ https://ciner-live.daioncdn.net/showtv/showtv_720p.m3u8
 https://stream.tvcdn.net/ulusal/show-tv.m3u8
 
 
-#EXTINF:-1 tvg-id="SHOW.TV.HD.tr" tvg-logo="https://cdn.technettv.com/channel/29716/logo_256_1734935547.jpg" group-title="SHOW TV",Show TV (3294)
+#EXTINF:-1 tvg-id="SHOW.TV.HD.tr" tvg-logo="https://cdn.technettv.com/channel/29716/logo_256_1734935547.jpg" tvg-name="Show TV" group-title="SHOW TV",Show TV (3294)
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
 
 
@@ -16032,7 +16032,7 @@ https://kool.ws/vavoo-iptv/play/21709212216ea5f185ca61
 https://kool.ws/vavoo-iptv/play/10457659887777aa426858
 
 
-#EXTINF:0 group-title="Sinop Yildiz TV",Sinop Yildiz TV (3350)
+#EXTINF:0 tvg-name="Sinop Yildiz TV" group-title="Sinop Yildiz TV",Sinop Yildiz TV (3350)
 #EXTVLCOPT:network-caching=1000
 http://s01.vpis.io/sinopyildiz/sinopyildiz.m3u8
 
@@ -16089,7 +16089,7 @@ https://kool.ws/vavoo-iptv/play/1388101311c930084973ec
 https://yayin.slowkaradeniztv.com:3390/hybrid/play.m3u8
 
 
-#EXTINF:0 group-title="SLOW KARADENIZ TV",SLOW KARADENIZ TV HD (3362)
+#EXTINF:0 tvg-name="SLOW KARADENIZ TV HD" group-title="SLOW KARADENIZ TV",SLOW KARADENIZ TV HD (3362)
 #EXTVLCOPT:network-caching=1000
 https://yayin.slowkaradeniztv.com:3390/multi_web/play.m3u8
 
@@ -16485,7 +16485,7 @@ https://kool.ws/vavoo-iptv/play/3531762195c7260405eaad
 https://kool.ws/vavoo-iptv/play/3531762195c7260405eaad
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/tr/thumb/8/82/S_Sport_logo.jpg/960px-S_Sport_logo.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20180827151722" group-title="S-SPORT 1",S Sport 1 (3442)
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/tr/thumb/8/82/S_Sport_logo.jpg/960px-S_Sport_logo.jpg?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=thumbnail&_=20180827151722" tvg-name="S Sport 1" group-title="S-SPORT 1",S Sport 1 (3442)
 https://dga1op10s1u3lea.82250d06d39d38.click/live/selcukssport/playlist.m3u8
 
 
@@ -16723,7 +16723,7 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-2
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 
 
-#EXTINF:-1 tvg-id="StarTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.startv.com.tr/assets/images/content/logo.png" group-title="Star TV",Star TV (720p) [Not 24/7] (3489)
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.startv.com.tr/assets/images/content/logo.png" tvg-name="Star TV" group-title="Star TV",Star TV (720p) [Not 24/7] (3489)
 #EXTVLCOPT:network-caching=1000
 http://free.fullspeed.tv/iptv-query?streaming-ip=http://www.dailymotion.com/video/x729whv
 
@@ -16775,7 +16775,7 @@ https://dogus-live.daioncdn.net/startv/startv.m3u8
 https://stream.tvcdn.net/ulusal/star-tv.m3u8
 
 
-#EXTINF:-1 tvg-id="STAR.TV.HD.tr" tvg-logo="https://cdn.technettv.com/channel/20567/logo_256_1699960596.png" group-title="Star TV",Star TV (3500)
+#EXTINF:-1 tvg-id="STAR.TV.HD.tr" tvg-logo="https://cdn.technettv.com/channel/20567/logo_256_1699960596.png" tvg-name="Star TV" group-title="Star TV",Star TV (3500)
 https://x.canlitvapp.com/star/index.m3u8?token=5079b0db0c9519fa23133b477486448a7280db7b-2c34fda2da38bbd4a20bd6301875924f-1779374273-1779363473
 
 
@@ -17005,7 +17005,7 @@ https://kool.ws/vavoo-iptv/play/3430890461cfc692e06899
 http://45.159.95.10:8880/STORE/DIZI.SON.BOLUMLER/Sustali.Ceylan.SON.mkv
 
 
-#EXTINF:-1 tvg-id="SyriaTV.tr" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="Syria TV",Syria TV (3553)
+#EXTINF:-1 tvg-id="SyriaTV.tr" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" tvg-name="Syria TV" group-title="Syria TV",Syria TV (3553)
 #EXTVLCOPT:network-caching=1000
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 
@@ -17283,7 +17283,7 @@ https://rxnE77JupTdEYKE3TytvGQWYh.medya.trt.com.tr/master.m3u8
 https://vL9nQ2sH5tW1mR7xP4zK8gJ3k.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:-1 tvg-id="tabii TV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/1024px-Tabii_logo.svg.png" group-title="Tabii TV",Tabii TV (3612)
+#EXTINF:-1 tvg-id="tabii TV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Tabii_logo.svg/1024px-Tabii_logo.svg.png" tvg-name="Tabii TV" group-title="Tabii TV",Tabii TV (3612)
 #EXTVLCOPT:network-caching=1000
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8?sid=IUlyczhCBES7nvvwJSIycw&bvr_flags=10&bvr_ch=tabiitv&bvr_bw=2800000
 
@@ -17307,7 +17307,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/70cae976-5e95-4a7c-8469-fef3856
 https://stream.tvcdn.net/eglence/tarih-tv.m3u8
 
 
-#EXTINF:0 group-title="Tarim TV",Tarim TV (3617)
+#EXTINF:0 tvg-name="Tarim TV" group-title="Tarim TV",Tarim TV (3617)
 #EXTVLCOPT:network-caching=1000
 https://content.tvkur.com/l/c7e1da7mm25p552d9u9g/index-1080p.m3u8
 
@@ -17424,7 +17424,7 @@ https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 https://stream.tvcdn.net/haber/tbmm-tv.m3u8
 
 
-#EXTINF:0 group-title="TEK RUMELi TV",TEK RUMELi TV (3642)
+#EXTINF:0 tvg-name="TEK RUMELi TV" group-title="TEK RUMELi TV",TEK RUMELi TV (3642)
 #EXTVLCOPT:network-caching=1000
 https://edge1.socialsmart.tv/tekrumelitv/bant1/playlist.m3u8
 
@@ -17512,7 +17512,7 @@ https://kool.ws/vavoo-iptv/play/1110088936411930c810bd
 https://cdn-telenews.yayin.com.tr/telenews/tracks-v1a1/playlist.m3u8
 
 
-#EXTINF:40 group-title="TELEON TV",TELEON TV (3660)
+#EXTINF:40 tvg-name="TELEON TV" group-title="TELEON TV",TELEON TV (3660)
 #EXTVLCOPT:network-caching=1000
 https://streaming.netdirekt.com.tr/35757/teleontv/fogmediagroups_lisansli_ultrahd__/playlist.m3u8
 
@@ -17603,7 +17603,7 @@ https://demiroren-live.daioncdn.net/teve2/teve2.m3u8
 https://teve2.daioncdn.net/teve2/teve2.m3u8?app=web
 
 
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/22968/logo_256_1707397507.png" group-title="Teve2",Teve 2 (3679)
+#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/22968/logo_256_1707397507.png" tvg-name="Teve 2" group-title="Teve2",Teve 2 (3679)
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
 #EXTM3U
 
@@ -17680,7 +17680,7 @@ https://tv.ensonhaber.com/tv/tr/tgrtbelgesel/index.m3u8
 https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
 
 
-#EXTINF:1800 group-title="TGRT EU",TGRT EU (3695)
+#EXTINF:1800 tvg-name="TGRT EU" group-title="TGRT EU",TGRT EU (3695)
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/tgrteu/tgrteu.m3u8
 
@@ -17744,7 +17744,7 @@ http://62.60.207.173:8080/hls/thaqalayn/index.m3u8#all
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
 
 
-#EXTINF:-1 tvg-id="ThaqalaynTV.tr" tvg-country="TR" tvg-language="Arabic" tvg-logo="https://i.imgur.com/qlfjzN1.png" group-title="Thaqalayn TV",Thaqalayn TV (720p) [Not 24/7] (3708)
+#EXTINF:-1 tvg-id="ThaqalaynTV.tr" tvg-country="TR" tvg-language="Arabic" tvg-logo="https://i.imgur.com/qlfjzN1.png" tvg-name="Thaqalayn TV" group-title="Thaqalayn TV",Thaqalayn TV (720p) [Not 24/7] (3708)
 #EXTVLCOPT:network-caching=1000
 https://live.thaqalayn.tv/hls/live.m3u8
 
@@ -17947,7 +17947,7 @@ https://mn-nl.mncdn.com/blutv_tlc_dvr/live_720p2000000/index.m3u8
 https://kool.ws/vavoo-iptv/play/951448076791f1a254e7c
 
 
-#EXTINF:2650 group-title="TLC",TLC HD (3749)
+#EXTINF:2650 tvg-name="TLC HD" group-title="TLC",TLC HD (3749)
 #EXTVLCOPT:network-caching=1000
 https://dogus-live.daioncdn.net/tlc/tlc_720p.m3u8
 
@@ -18004,7 +18004,7 @@ https://stream.tvcdn.net/muzik/tmb.m3u8
 https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/tmb-azerbaycan.m3u8
 
 
-#EXTINF:0 group-title="TOKAT TV",TOKAT TV (3761)
+#EXTINF:0 tvg-name="TOKAT TV" group-title="TOKAT TV",TOKAT TV (3761)
 #EXTVLCOPT:network-caching=1000
 https://cdn-tokattvwebtv.yayin.com.tr/tokattvwebtv/tokattvwebtv/playlist.m3u8
 
@@ -18033,7 +18033,7 @@ https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8#all
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="TonTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/tt/ton_tv_tr.png" group-title="Ton TV",Ton TV (720p) [Not 24/7] (3767)
+#EXTINF:-1 tvg-id="TonTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.lyngsat.com/logo/tv/tt/ton_tv_tr.png" tvg-name="Ton TV" group-title="Ton TV",Ton TV (720p) [Not 24/7] (3767)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/tontv/bant1/chunks.m3u8
 
@@ -18106,7 +18106,7 @@ https://tv.ensonhaber.com/tv24/tv24.m3u8
 https://tv.ensonhaber.com/tv24/tv24.m3u8
 
 
-#EXTINF:-1 tvg-id="TR24TV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="TR24 TV",TR24 TV (720p) [Not 24/7] (3783)
+#EXTINF:-1 tvg-id="TR24TV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="TR24 TV" group-title="TR24 TV",TR24 TV (720p) [Not 24/7] (3783)
 #EXTVLCOPT:network-caching=1000
 https://tv.ensonhaber.com/tv/tr/24tv/index.m3u8
 
@@ -18274,7 +18274,7 @@ https://trt.daioncdn.net/trt-1/master_720p.m3u8?app=web
 https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
 
 
-#EXTINF:-1 group-title="TRT 1",TRT 1 720p (3818)
+#EXTINF:-1 tvg-name="TRT 1 720p" group-title="TRT 1",TRT 1 720p (3818)
 https://tv-trt1.medya.trt.com.tr/master_720.m3u8
 
 
@@ -18292,7 +18292,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/05ef32a4-827d-4e20-87f8-3789249
 https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:60 group-title="TRT 1 Yedek",TRT 1 FHD YEDEK (3822)
+#EXTINF:60 tvg-name="TRT 1 FHD YEDEK" group-title="TRT 1 Yedek",TRT 1 FHD YEDEK (3822)
 #EXTVLCOPT:network-caching=1000
 https://tv-trt1-dai.medya.trt.com.tr/master_4.m3u8
 
@@ -18454,7 +18454,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/656ebd7c-b56e-4439-90ba-3311d1f
 https://kool.ws/vavoo-iptv/play/786973656b665fa8beb18
 
 
-#EXTINF:60 group-title="TRT BELGESEL",TRT BELGESEL HD (3855)
+#EXTINF:60 tvg-name="TRT BELGESEL HD" group-title="TRT BELGESEL",TRT BELGESEL HD (3855)
 #EXTVLCOPT:network-caching=1000
 https://d2xwn494f2lep.cloudfront.net/v1/master/80dbfc318ab6b980679b32095ba497236de6d2f9/TRT-Belgesel/master.m3u8
 
@@ -18567,7 +18567,7 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8#all
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2009963534021459968/JwBVdge0_400x400.jpg" group-title="TRT Genc",TRT GENÇ (3878)
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2009963534021459968/JwBVdge0_400x400.jpg" tvg-name="TRT GENÇ" group-title="TRT Genc",TRT GENÇ (3878)
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 
 
@@ -18712,7 +18712,7 @@ https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8
 https://stream.tvcdn.net/muzik/trt-muzik.m3u8
 
 
-#EXTINF:-1 group-title="TRT MUZIK",TRT MUZIK HD (3908)
+#EXTINF:-1 tvg-name="TRT MUZIK HD" group-title="TRT MUZIK",TRT MUZIK HD (3908)
 https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
 
 
@@ -18833,7 +18833,7 @@ https://tv-trtspor1.medya.trt.com.tr/master_720.m3u8
 https://kool.ws/vavoo-iptv/play/3650641237f3a2bcd94921
 
 
-#EXTINF:0 group-title="TRT SPOR YEDEK",TRT SPOR YEDEK (3933)
+#EXTINF:0 tvg-name="TRT SPOR YEDEK" group-title="TRT SPOR YEDEK",TRT SPOR YEDEK (3933)
 #EXTVLCOPT:network-caching=1000
 https://trtspordvr.blutv.com/blutv_trtspor_dvr/live.m3u8
 
@@ -18843,7 +18843,7 @@ https://trtspordvr.blutv.com/blutv_trtspor_dvr/live.m3u8
 https://kool.ws/vavoo-iptv/play/2750507083b8337c6b6616
 
 
-#EXTINF:0 group-title="TRT SPOR YILDIZ",TRT SPOR YILDIZ FHD (3935)
+#EXTINF:0 tvg-name="TRT SPOR YILDIZ FHD" group-title="TRT SPOR YILDIZ",TRT SPOR YILDIZ FHD (3935)
 #EXTVLCOPT:network-caching=1000
 https://trtsporyildiz.blutv.com/blutv_trtsporyildiz_2/smil:trtsporyildiz.smil/chunklist_b2064000_DVR.m3u8
 
@@ -18918,7 +18918,7 @@ https://tv-trtspor2.medya.trt.com.tr/master_720.m3u8
 https://trt.daioncdn.net/trtspor-yildiz/master_1080p.m3u8?app=web&platform=trtspor
 
 
-#EXTINF:-1 tvg-logo="https://www.trtspor.com.tr/images/logo.png" group-title="TRT SPOR YILDIZ",TRT Spor Yıldız (3951)
+#EXTINF:-1 tvg-logo="https://www.trtspor.com.tr/images/logo.png" tvg-name="TRT Spor Yıldız" group-title="TRT SPOR YILDIZ",TRT Spor Yıldız (3951)
 https://tv-trtspor2.medya.trt.com.tr/master_720.m3u8
 
 
@@ -19047,7 +19047,7 @@ https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 https://stream.tvcdn.net/yerel/turk-haber.m3u8
 
 
-#EXTINF:12 group-title="TURK HABER TV",TURK HABER TV HD (3978)
+#EXTINF:12 tvg-name="TURK HABER TV HD" group-title="TURK HABER TV",TURK HABER TV HD (3978)
 #EXTVLCOPT:network-caching=1000
 https://edge1.socialsmart.tv/turkhaber/bant1/chunks.m3u8
 
@@ -19120,7 +19120,7 @@ https://tv.ensonhaber.com/tv100/tv100.m3u8#top50
 https://tv.ensonhaber.com/tv100/tv100.m3u8
 
 
-#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" group-title="TV100",tv100 (1080p) [Not 24/7] (3993)
+#EXTINF:-1 tvg-id="" tvg-country="TR" tvg-language="" tvg-logo="" tvg-name="tv100" group-title="TV100",tv100 (1080p) [Not 24/7] (3993)
 #EXTVLCOPT:network-caching=1000
 http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/watch?v=8jEXHzMTR7s
 
@@ -19193,7 +19193,7 @@ https://tv100.blutv.com/blutv_tv100_live/live.m3u8
 https://stream.tvcdn.net/ulusal/tv-100.m3u8
 
 
-#EXTINF:0 group-title="TV 1 KAYSERi",TV 1 KAYSERi (4008)
+#EXTINF:0 tvg-name="TV 1 KAYSERi" group-title="TV 1 KAYSERi",TV 1 KAYSERi (4008)
 #EXTVLCOPT:network-caching=1000
 http://stream.taksimbilisim.com:1935/tv1/bant1/playlist.m3u8
 
@@ -19258,7 +19258,7 @@ https://stream.tvcdn.net/yerel/tv-264.m3u8
 http://mc1.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
 
 
-#EXTINF:0 group-title="TV 264 SAKARYA TV",TV 264 SAKARYA TV (4022)
+#EXTINF:0 tvg-name="TV 264 SAKARYA TV" group-title="TV 264 SAKARYA TV",TV 264 SAKARYA TV (4022)
 #EXTVLCOPT:network-caching=1000
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8?md5=qb_9l3erQIDqZMjbKfALzA&expires=1651666386
 
@@ -19301,7 +19301,7 @@ https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
 https://turkmedya-live.ercdn.net/tv4/tv4_1080p.m3u8
 
 
-#EXTINF:-1 group-title="TV4",TV4 (4031)
+#EXTINF:-1 tvg-name="TV4" group-title="TV4",TV4 (4031)
 https://turkmedya-live.ercdn.net/tv4/tv4_720p.m3u8
 
 
@@ -19434,7 +19434,7 @@ https://kool.ws/vavoo-iptv/play/9760498644cca0d67323e
 https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8
 
 
-#EXTINF:0 group-title="TV 48",TV 48 (4059)
+#EXTINF:0 tvg-name="TV 48" group-title="TV 48",TV 48 (4059)
 #EXTVLCOPT:network-caching=1000
 https://ajansplay.com:5443/LiveApp/streams/tv48.m3u8
 
@@ -19754,7 +19754,7 @@ https://mn-nl.mncdn.com/blutv_tv8_int2/live.m3u8
 https://kool.ws/vavoo-iptv/play/3546432682c60db460810f
 
 
-#EXTINF:0 group-title="TV 90",TV 90 (4126)
+#EXTINF:0 tvg-name="TV 90" group-title="TV 90",TV 90 (4126)
 #EXTVLCOPT:network-caching=1000
 https://tv90-live.cdnnew.com/tv90/tv90.m3u8
 
@@ -19768,7 +19768,7 @@ https://waw2.artiyerelmedya.net/tva/bant1/chunks.m3u8?hash=2ed1974639ec674a33ed4
 https://stream.tvcdn.net/yerel/tv-a.m3u8
 
 
-#EXTINF:24 group-title="TV ADANA",TV ADANA HD (4129)
+#EXTINF:24 tvg-name="TV ADANA HD" group-title="TV ADANA",TV ADANA HD (4129)
 #EXTVLCOPT:network-caching=1000
 https://live.artidijitalmedya.com/artidijital_tva/tva/playlist.m3u8
 
@@ -19802,7 +19802,7 @@ http://canli.tvden.com.tr/hls/live.m3u8
 http://canli.tvden.com.tr/hls/live.m3u8
 
 
-#EXTINF:-1 group-title="TV Den",TV DEN (4136)
+#EXTINF:-1 tvg-name="TV DEN" group-title="TV Den",TV DEN (4136)
 http://canli.tvden.com.tr/hls/live.m3u8
 
 
@@ -19816,7 +19816,7 @@ https://kool.ws/vavoo-iptv/play/3524690612e75743431c37
 https://kool.ws/vavoo-iptv/play/427247780841181bd4210f
 
 
-#EXTINF:-1 tvg-id="TVEm.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="TV EM",TV Em (486p) (4139)
+#EXTINF:-1 tvg-id="TVEm.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="TV Em" group-title="TV EM",TV Em (486p) (4139)
 #EXTVLCOPT:network-caching=1000
 http://cdn-tvem.yayin.com.tr/TVEM/TVEM/playlist.m3u8
 
@@ -19830,7 +19830,7 @@ https://kool.ws/vavoo-iptv/play/2378683302a90688067b08
 https://stream.tvcdn.net/yerel/tv-kayseri.m3u8
 
 
-#EXTINF:0 group-title="TV MOR",TV MOR (4142)
+#EXTINF:0 tvg-name="TV MOR" group-title="TV MOR",TV MOR (4142)
 #EXTVLCOPT:network-caching=1000
 https://vdo.digitalbox.xyz:3175/live/tvmorlive.m3u8
 
@@ -19902,7 +19902,7 @@ https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
 https://stream.tvcdn.net/haber/tvnet.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/WJm8IMexX9Atd0eOkmHFXagUieCC43mZO1B-TQAhBYm8iR4H5do0Go_kYWz_g-bSYxx6yXZPycI" group-title="TVNET",TV NET (4156)
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/WJm8IMexX9Atd0eOkmHFXagUieCC43mZO1B-TQAhBYm8iR4H5do0Go_kYWz_g-bSYxx6yXZPycI" tvg-name="TV NET" group-title="TVNET",TV NET (4156)
 https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
 
 
@@ -20034,7 +20034,7 @@ https://ulketv.blutv.com/blutv_ulketv2/live_720p2000000kbps/index.m3u8
 https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/26/2/ulke-tv-logo-png_seeklogo-260903.png" group-title="ULKE TV",Ülke TV (4183)
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/26/2/ulke-tv-logo-png_seeklogo-260903.png" tvg-name="Ülke TV" group-title="ULKE TV",Ülke TV (4183)
 https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8
 
 
@@ -20116,12 +20116,12 @@ https://vdo.digitalbox.xyz:3986/live/unitvlive.m3u8
 https://vdo.digitalbox.xyz:3986/live/unitvlive.m3u8
 
 
-#EXTINF:-1 tvg-id="UniversiteTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Üniversite TV",Üniversite TV (720p) [Not 24/7] (4200)
+#EXTINF:-1 tvg-id="UniversiteTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="Üniversite TV" group-title="Üniversite TV",Üniversite TV (720p) [Not 24/7] (4200)
 #EXTVLCOPT:network-caching=1000
 https://5be5d840359c6.streamlock.net/unitv/unitv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="UNWebTV.us" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/lPyJhBN.png" group-title="UN Web TV",UN Web TV (540p) (4201)
+#EXTINF:-1 tvg-id="UNWebTV.us" tvg-country="INT" tvg-language="English" tvg-logo="https://i.imgur.com/lPyJhBN.png" tvg-name="UN Web TV" group-title="UN Web TV",UN Web TV (540p) (4201)
 #EXTVLCOPT:network-caching=1000
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
 
@@ -20186,7 +20186,7 @@ https://uskudarunv.mediatriple.net/uskudarunv/uskudar2/playlist.m3u8
 https://uskudarunv.mediatriple.net/uskudarunv/uskudar2/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="UUTVUskudarUniversitesiTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="ÜÜ TV Üsküdar Üniversitesi TV",ÜÜ TV Üsküdar Üniversitesi TV (1080p) [Not 24/7] (4215)
+#EXTINF:-1 tvg-id="UUTVUskudarUniversitesiTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="ÜÜ TV Üsküdar Üniversitesi TV" group-title="ÜÜ TV Üsküdar Üniversitesi TV",ÜÜ TV Üsküdar Üniversitesi TV (1080p) [Not 24/7] (4215)
 #EXTVLCOPT:network-caching=1000
 http://uskudarunv.mediatriple.net/uskudarunv/uskudar2/playlist.m3u8
 
@@ -20218,7 +20218,7 @@ https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 
 
-#EXTINF:0 group-title="VAN GOLU TV",VAN GOLU TV (4222)
+#EXTINF:0 tvg-name="VAN GOLU TV" group-title="VAN GOLU TV",VAN GOLU TV (4222)
 #EXTVLCOPT:network-caching=1000
 https://cdn1-vangolutv.yayin.com.tr/vangolutv/amlst:vangolutv/playlist.m3u8
 
@@ -20358,7 +20358,7 @@ https://thema-vivekanald-rakuten.amagi.tv/playlist.m3u8
 https://thema-vivekanald-rakuten.amagi.tv/playlist.m3u8
 
 
-#EXTINF:-1 group-title="Viyana TV",Viyana TV (4252)
+#EXTINF:-1 tvg-name="Viyana TV" group-title="Viyana TV",Viyana TV (4252)
 http://nrttn172.kesintisizyayin.com:29010/nrttn/nrttn/playlist.m3u8
 
 
@@ -20367,7 +20367,7 @@ http://nrttn172.kesintisizyayin.com:29010/nrttn/nrttn/playlist.m3u8
 https://kool.ws/vavoo-iptv/play/344251480556f9e5db0f41
 
 
-#EXTINF:0 group-title="Viyana TV",ViYANA TV HD (4254)
+#EXTINF:0 tvg-name="ViYANA TV HD" group-title="Viyana TV",ViYANA TV HD (4254)
 #EXTVLCOPT:network-caching=1000
 http://nrttn172.kesintisizyayin.com:29010/nrttn/nrttn/playlist.m3u8
 
@@ -20396,7 +20396,7 @@ https://live.artidijitalmedya.com/artidijital_vizyon58/vizyon58/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_vizyon58/vizyon58/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="Vizyon58TV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" group-title="Vizyon 58 TV",Vizyon 58 TV (720p) [Geo-blocked] (4260)
+#EXTINF:-1 tvg-id="Vizyon58TV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="" tvg-name="Vizyon 58 TV" group-title="Vizyon 58 TV",Vizyon 58 TV (720p) [Geo-blocked] (4260)
 #EXTVLCOPT:network-caching=1000
 https://waw2.artiyerelmedya.net/vizyon58/bant1/playlist.m3u8
 
@@ -20415,7 +20415,7 @@ https://cdn-vizyontv.yayin.com.tr/vizyontv/vizyontv/chunklist_w446475982.m3u8
 https://cloudvideo.servers10.com:8081/8198/index.m3u8
 
 
-#EXTINF:0 group-title="VRT",VRT HD (4264)
+#EXTINF:0 tvg-name="VRT HD" group-title="VRT",VRT HD (4264)
 #EXTVLCOPT:network-caching=1000
 https://vrttv.ozelip.com:3644/multi_web/play_720.m3u8
 
@@ -20458,12 +20458,12 @@ https://kool.ws/vavoo-iptv/play/94903312294e3da09f3b7
 https://kool.ws/vavoo-iptv/play/106175275801eef0c50dd7
 
 
-#EXTINF:-1 tvg-id="VuslatTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.logovector.org/wp-content/uploads/logos/png/v/vuslat_tv_logo.png" group-title="Vuslat TV",Vuslat TV (720p) [Not 24/7] (4273)
+#EXTINF:-1 tvg-id="VuslatTV.tr" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://www.logovector.org/wp-content/uploads/logos/png/v/vuslat_tv_logo.png" tvg-name="Vuslat TV" group-title="Vuslat TV",Vuslat TV (720p) [Not 24/7] (4273)
 #EXTVLCOPT:network-caching=1000
 http://yayin3.canlitv.com:1935/live/vuslattv/HasBahCa.m3u8
 
 
-#EXTINF:0 group-title="Vuslat TV",VUSLAT TV HD (4274)
+#EXTINF:0 tvg-name="VUSLAT TV HD" group-title="Vuslat TV",VUSLAT TV HD (4274)
 #EXTVLCOPT:network-caching=1000
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
 
@@ -20496,7 +20496,7 @@ https://kool.ws/vavoo-iptv/play/3259520726e713e4000bfa
 https://stream.tvcdn.net/diger/world-plus-tv.m3u8
 
 
-#EXTINF:0 group-title="WORLD TURK",WORLD TURK (4281)
+#EXTINF:0 tvg-name="WORLD TURK" group-title="WORLD TURK",WORLD TURK (4281)
 #EXTVLCOPT:network-caching=1000
 https://live.artidijitalmedya.com/artidijital_worldturk/worldturk/playlist.m3u8
 
@@ -20521,7 +20521,7 @@ https://kool.ws/vavoo-iptv/play/1767757052f44dee90b42b
 https://kool.ws/vavoo-iptv/play/3338159581a989d003ec5a
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/38/Yabantv_logo.png" group-title="Yaban TV",Yaban TV (4286)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/3/38/Yabantv_logo.png" tvg-name="Yaban TV" group-title="Yaban TV",Yaban TV (4286)
 http://116.202.238.88/YABANTV_TR/index.m3u8
 
 
@@ -20704,142 +20704,142 @@ https://stream.tvcdn.net/spor/ziraat-turkiye-kupasi-tv.m3u8
 #EXTVLCOPT:network-caching=1000
 https://kool.ws/vavoo-iptv/play/1467834090ec77c1def93a
 
-#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4324)
+#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" tvg-name="beIN SPORTS HD1" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4324)
 https://79.76.50.223/live/iOS/SiNETECH/34772.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4325)
+#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" tvg-name="beIN SPORTS HD1" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4325)
 https://79.76.50.223/live/iOS/SiNETECH/34773.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4326)
+#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" tvg-name="beIN SPORTS HD1" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4326)
 https://79.76.50.223/live/iOS/SiNETECH/34774.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4327)
+#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" tvg-name="beIN SPORTS HD1" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4327)
 https://79.76.50.223/live/iOS/SiNETECH/34775.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4328)
+#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" tvg-name="beIN SPORTS HD1" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4328)
 https://79.76.50.223/live/iOS/SiNETECH/34776.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4329)
+#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" tvg-name="beIN SPORTS HD1" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4329)
 https://79.76.50.223/live/iOS/SiNETECH/34777.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4330)
+#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" tvg-name="beIN SPORTS HD1" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4330)
 https://79.76.50.223/live/iOS/SiNETECH/34778.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4331)
+#EXTINF:-1 tvg-id="beIN SPORTS 1.tr" tvg-logo="https://79.76.50.223/HD1.png" tvg-name="beIN SPORTS HD1" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD1 (4331)
 https://79.76.50.223/live/iOS/SiNETECH/34779.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 2.tr" tvg-logo="https://79.76.50.223/HD2.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD2 (4332)
+#EXTINF:-1 tvg-id="beIN SPORTS 2.tr" tvg-logo="https://79.76.50.223/HD2.png" tvg-name="beIN SPORTS HD2" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD2 (4332)
 https://79.76.50.223/live/iOS/SiNETECH/34780.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 2.tr" tvg-logo="https://79.76.50.223/HD2.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD2 (4333)
+#EXTINF:-1 tvg-id="beIN SPORTS 2.tr" tvg-logo="https://79.76.50.223/HD2.png" tvg-name="beIN SPORTS HD2" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD2 (4333)
 https://79.76.50.223/live/iOS/SiNETECH/34781.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 2.tr" tvg-logo="https://79.76.50.223/HD2.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD2 (4334)
+#EXTINF:-1 tvg-id="beIN SPORTS 2.tr" tvg-logo="https://79.76.50.223/HD2.png" tvg-name="beIN SPORTS HD2" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD2 (4334)
 https://79.76.50.223/live/iOS/SiNETECH/34782.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 2.tr" tvg-logo="https://79.76.50.223/HD2.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD2 (4335)
+#EXTINF:-1 tvg-id="beIN SPORTS 2.tr" tvg-logo="https://79.76.50.223/HD2.png" tvg-name="beIN SPORTS HD2" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD2 (4335)
 https://79.76.50.223/live/iOS/SiNETECH/34783.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 3.tr" tvg-logo="https://79.76.50.223/HD3.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD3 (4336)
+#EXTINF:-1 tvg-id="beIN SPORTS 3.tr" tvg-logo="https://79.76.50.223/HD3.png" tvg-name="beIN SPORTS HD3" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD3 (4336)
 https://79.76.50.223/live/iOS/SiNETECH/34784.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 3.tr" tvg-logo="https://79.76.50.223/HD3.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD3 (4337)
+#EXTINF:-1 tvg-id="beIN SPORTS 3.tr" tvg-logo="https://79.76.50.223/HD3.png" tvg-name="beIN SPORTS HD3" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD3 (4337)
 https://79.76.50.223/live/iOS/SiNETECH/34785.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 3.tr" tvg-logo="https://79.76.50.223/HD3.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD3 (4338)
+#EXTINF:-1 tvg-id="beIN SPORTS 3.tr" tvg-logo="https://79.76.50.223/HD3.png" tvg-name="beIN SPORTS HD3" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD3 (4338)
 https://79.76.50.223/live/iOS/SiNETECH/34786.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 4.tr" tvg-logo="https://79.76.50.223/HD4.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD4 (4339)
+#EXTINF:-1 tvg-id="beIN SPORTS 4.tr" tvg-logo="https://79.76.50.223/HD4.png" tvg-name="beIN SPORTS HD4" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD4 (4339)
 https://79.76.50.223/live/iOS/SiNETECH/34787.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 5.tr" tvg-logo="https://79.76.50.223/HD5.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD5 (4340)
+#EXTINF:-1 tvg-id="beIN SPORTS 5.tr" tvg-logo="https://79.76.50.223/HD5.png" tvg-name="beIN SPORTS HD5" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD5 (4340)
 https://79.76.50.223/live/iOS/SiNETECH/34788.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 5.tr" tvg-logo="https://79.76.50.223/HD5.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD5 (4341)
+#EXTINF:-1 tvg-id="beIN SPORTS 5.tr" tvg-logo="https://79.76.50.223/HD5.png" tvg-name="beIN SPORTS HD5" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD5 (4341)
 https://79.76.50.223/live/iOS/SiNETECH/34789.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS 5.tr" tvg-logo="https://79.76.50.223/HD5.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD5 (4342)
+#EXTINF:-1 tvg-id="beIN SPORTS 5.tr" tvg-logo="https://79.76.50.223/HD5.png" tvg-name="beIN SPORTS HD5" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS HD5 (4342)
 https://79.76.50.223/live/iOS/SiNETECH/34790.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS MAX 1.tr" tvg-logo="https://79.76.50.223/HD1MAX.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS MAX 1 (4343)
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 1.tr" tvg-logo="https://79.76.50.223/HD1MAX.png" tvg-name="beIN SPORTS MAX 1" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS MAX 1 (4343)
 https://79.76.50.223/live/iOS/SiNETECH/34791.ts
 
-#EXTINF:-1 tvg-id="beIN SPORTS MAX 2.tr" tvg-logo="https://79.76.50.223/HD2MAX.png" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS MAX 2 (4344)
+#EXTINF:-1 tvg-id="beIN SPORTS MAX 2.tr" tvg-logo="https://79.76.50.223/HD2MAX.png" tvg-name="beIN SPORTS MAX 2" group-title="Yerel / 🔴 SPOR" group-logo="https://79.76.50.223/Yerel.png",beIN SPORTS MAX 2 (4344)
 https://79.76.50.223/live/iOS/SiNETECH/34792.ts
 
-#EXTINF:-1 tvg-id="tabii TV.tr" tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/45155.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii TV (4345)
+#EXTINF:-1 tvg-id="tabii TV.tr" tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/45155.jpeg" tvg-name="tabii TV" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii TV (4345)
 https://79.76.50.223/live/iOS/SiNETECH/35326.ts
 
-#EXTINF:-1 tvg-id="tabii spor.tr" tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43023.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii spor (4346)
+#EXTINF:-1 tvg-id="tabii spor.tr" tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43023.jpeg" tvg-name="tabii spor" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii spor (4346)
 https://79.76.50.223/live/iOS/SiNETECH/35327.ts
 
-#EXTINF:-1 tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43005.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 1 (4347)
+#EXTINF:-1 tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43005.jpeg" tvg-name="tabii Spor 1" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 1 (4347)
 https://79.76.50.223/live/iOS/SiNETECH/35328.ts
 
-#EXTINF:-1 tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w273/h154/q90/43008.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 2 (4348)
+#EXTINF:-1 tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w273/h154/q90/43008.jpeg" tvg-name="tabii Spor 2" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 2 (4348)
 https://79.76.50.223/live/iOS/SiNETECH/35329.ts
 
-#EXTINF:-1 tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w273/h154/q90/43011.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 3 (4349)
+#EXTINF:-1 tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w273/h154/q90/43011.jpeg" tvg-name="tabii Spor 3" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 3 (4349)
 https://79.76.50.223/live/iOS/SiNETECH/35330.ts
 
-#EXTINF:-1 tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43014.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 4 (4350)
+#EXTINF:-1 tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43014.jpeg" tvg-name="tabii Spor 4" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 4 (4350)
 https://79.76.50.223/live/iOS/SiNETECH/35331.ts
 
-#EXTINF:-1 tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43017.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 5 (4351)
+#EXTINF:-1 tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43017.jpeg" tvg-name="tabii Spor 5" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 5 (4351)
 https://79.76.50.223/live/iOS/SiNETECH/35332.ts
 
-#EXTINF:-1 tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43020.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 6 (4352)
+#EXTINF:-1 tvg-logo="https://cms-rotf-api.tabii.com/r/int/webp/w273/h154/q90/43020.jpeg" tvg-name="tabii Spor 6" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 6 (4352)
 https://79.76.50.223/live/iOS/SiNETECH/35333.ts
 
-#EXTINF:-1 tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w273/h154/q90/51612_0-0-1919-1080.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 7 (4353)
+#EXTINF:-1 tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w273/h154/q90/51612_0-0-1919-1080.jpeg" tvg-name="tabii Spor 7" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 7 (4353)
 https://79.76.50.223/live/iOS/SiNETECH/35334.ts
 
-#EXTINF:-1 tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w273/h154/q90/60594_0-0-1919-1080.jpeg" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 8 (4354)
+#EXTINF:-1 tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w273/h154/q90/60594_0-0-1919-1080.jpeg" tvg-name="tabii Spor 8" group-title="Yerel / 🟢 TABii" group-logo="https://79.76.50.223/Yerel.png",tabii Spor 8 (4354)
 https://79.76.50.223/live/iOS/SiNETECH/35335.ts
 
-#EXTINF:-1 tvg-id="A SPOR HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/390.jpg" group-title="SPOR",aSPOR (4355)
+#EXTINF:-1 tvg-id="A SPOR HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/390.jpg" tvg-name="aSPOR" group-title="SPOR",aSPOR (4355)
 https://79.76.50.223/live/iOS/SiNETECH/35136.ts
 
-#EXTINF:-1 tvg-id="A SPOR HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/1139.png" group-title="SPOR",aSPOR (4356)
+#EXTINF:-1 tvg-id="A SPOR HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/1139.png" tvg-name="aSPOR" group-title="SPOR",aSPOR (4356)
 https://79.76.50.223/live/iOS/SiNETECH/35137.ts
 
-#EXTINF:-1 tvg-id="ATV HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/98.jpg" group-title="SPOR",ATV (4357)
+#EXTINF:-1 tvg-id="ATV HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/98.jpg" tvg-name="ATV" group-title="SPOR",ATV (4357)
 https://79.76.50.223/live/iOS/SiNETECH/35138.ts
 
-#EXTINF:-1 tvg-id="ATV HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/1125.jpg" group-title="SPOR",ATV (4358)
+#EXTINF:-1 tvg-id="ATV HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/1125.jpg" tvg-name="ATV" group-title="SPOR",ATV (4358)
 https://79.76.50.223/live/iOS/SiNETECH/35139.ts
 
-#EXTINF:-1 tvg-id="TRT 1.tr" tvg-logo="https://www.giniko.com/logos/190x110/442.png" group-title="SPOR",TRT 1 (4359)
+#EXTINF:-1 tvg-id="TRT 1.tr" tvg-logo="https://www.giniko.com/logos/190x110/442.png" tvg-name="TRT 1" group-title="SPOR",TRT 1 (4359)
 https://79.76.50.223/live/iOS/SiNETECH/35191.ts
 
-#EXTINF:-1 tvg-id="TRT 1.tr" tvg-logo="https://www.giniko.com/logos/190x110/1129.png" group-title="SPOR",TRT 1 (4360)
+#EXTINF:-1 tvg-id="TRT 1.tr" tvg-logo="https://www.giniko.com/logos/190x110/1129.png" tvg-name="TRT 1" group-title="SPOR",TRT 1 (4360)
 https://79.76.50.223/live/iOS/SiNETECH/35192.ts
 
-#EXTINF:-1 tvg-id="TRT SPOR HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/194.jpg" group-title="SPOR",TRT Spor (4361)
+#EXTINF:-1 tvg-id="TRT SPOR HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/194.jpg" tvg-name="TRT Spor" group-title="SPOR",TRT Spor (4361)
 https://79.76.50.223/live/iOS/SiNETECH/35198.ts
 
-#EXTINF:-1 tvg-id="TRT SPOR HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/1131.jpg" group-title="SPOR",TRT Spor (4362)
+#EXTINF:-1 tvg-id="TRT SPOR HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/1131.jpg" tvg-name="TRT Spor" group-title="SPOR",TRT Spor (4362)
 https://79.76.50.223/live/iOS/SiNETECH/35199.ts
 
-#EXTINF:-1 tvg-id="TRT SPOR.tr" tvg-logo="http://hd200.gliptv.com/menu/epg/imagesNew/cim_304495.png" group-title="SPOR",TRT Spor (4363)
+#EXTINF:-1 tvg-id="TRT SPOR.tr" tvg-logo="http://hd200.gliptv.com/menu/epg/imagesNew/cim_304495.png" tvg-name="TRT Spor" group-title="SPOR",TRT Spor (4363)
 https://79.76.50.223/live/iOS/SiNETECH/35231.ts
 
-#EXTINF:-1 tvg-id="TRT 3 / TRT SPOR.tr" tvg-logo="https://www.giniko.com/logos/190x110/1161.jpg" group-title="SPOR" ,TRT Spor 3 (4364)
+#EXTINF:-1 tvg-id="TRT 3 / TRT SPOR.tr" tvg-logo="https://www.giniko.com/logos/190x110/1161.jpg" tvg-name="TRT Spor 3" group-title="SPOR" ,TRT Spor 3 (4364)
 https://79.76.50.223/live/iOS/SiNETECH/35200.ts
 
-#EXTINF:-1 tvg-id="TRT SPOR YILDIZ.tr" tvg-logo="https://www.giniko.com/logos/190x110/1036.png" group-title="SPOR",TRT Spor Yildiz (4365)
+#EXTINF:-1 tvg-id="TRT SPOR YILDIZ.tr" tvg-logo="https://www.giniko.com/logos/190x110/1036.png" tvg-name="TRT Spor Yildiz" group-title="SPOR",TRT Spor Yildiz (4365)
 https://79.76.50.223/live/iOS/SiNETECH/35201.ts
 
-#EXTINF:-1 tvg-id="TV8 HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/213.png" group-title="SPOR",TV8 (4366)
+#EXTINF:-1 tvg-id="TV8 HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/213.png" tvg-name="TV8" group-title="SPOR",TV8 (4366)
 https://79.76.50.223/live/iOS/SiNETECH/35204.ts
 
-#EXTINF:-1 tvg-id="TV8 HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/246.jpg" group-title="SPOR",TV8 (4367)
+#EXTINF:-1 tvg-id="TV8 HD.tr" tvg-logo="https://www.giniko.com/logos/190x110/246.jpg" tvg-name="TV8" group-title="SPOR",TV8 (4367)
 https://79.76.50.223/live/iOS/SiNETECH/35205.ts
 
-#EXTINF:-1 tvg-id="TV 8.tr" tvg-logo="https://www.giniko.com/logos/190x110/1126.png" group-title="SPOR",TV8 (4368)
+#EXTINF:-1 tvg-id="TV 8.tr" tvg-logo="https://www.giniko.com/logos/190x110/1126.png" tvg-name="TV8" group-title="SPOR",TV8 (4368)
 https://79.76.50.223/live/iOS/SiNETECH/35206.ts
 
-#EXTINF:-1 tvg-id="tv100.tr" tvg-logo="https://www.giniko.com/logos/190x110/1005.png" group-title="SPOR",tv100 (4369)
+#EXTINF:-1 tvg-id="tv100.tr" tvg-logo="https://www.giniko.com/logos/190x110/1005.png" tvg-name="tv100" group-title="SPOR",tv100 (4369)
 https://79.76.50.223/live/iOS/SiNETECH/35210.ts
 
 #EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TR:TRT 1 HD" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/trt1.png" group-title="TÜRK ULUSAL",TR:TRT 1 HD (4370)
