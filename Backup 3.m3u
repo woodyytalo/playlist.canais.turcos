@@ -13,7 +13,7 @@ https://kool.ws/vavoo-iptv/play/287303002844eef20b99c6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="https://i.ibb.co/DVRzygX/bloomberg.jpg" group-title="M3U8 Player.net",Bloomberg HT (4)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.ibb.co/DVRzygX/bloomberg.jpg" tvg-name="Bloomberg HT" group-title="M3U8 Player.net",Bloomberg HT (4)
 http://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="BRTV" tvg-logo="https://logo.huhu.to/logo?c=134086061.png" group-title="M3U8 Player.net",BRTV (5)
 https://kool.ws/vavoo-iptv/play/134086061839e644f1eaa
@@ -58,7 +58,7 @@ https://kool.ws/vavoo-iptv/play/1218353983e56ceae753c3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="M3U8 Player.net",Flash Haber TV (14)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Flash Haber TV" group-title="M3U8 Player.net",Flash Haber TV (14)
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="FORTUNA TV" group-title="M3U8 Player.net",FORTUNA TV (15)
 https://kool.ws/vavoo-iptv/play/41929319076cd0eddc6be1
@@ -303,7 +303,7 @@ https://kool.ws/vavoo-iptv/play/34167439548d49014dff91
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="1TV GEO",1TV GEO (82)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="1TV GEO" group-title="1TV GEO",1TV GEO (82)
 https://tv.cdn.xsg.ge/gpb-1tv/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="24 RAW" group-title="24",24 RAW (83)
 https://kool.ws/vavoo-iptv/play/536029186d3e964e7e9db
@@ -325,7 +325,7 @@ https://kool.ws/vavoo-iptv/play/42853502477bb17264f322
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="24 TV",24 TV HD (87)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="24 TV HD" group-title="24 TV",24 TV HD (87)
 https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="24 HABER HD+ SD" group-title="24 TV",24 HABER HD+ SD (88)
 https://kool.ws/vavoo-iptv/play/3828793616b62b9cc5834c
@@ -368,7 +368,7 @@ https://kool.ws/vavoo-iptv/play/117433397851a342d9690e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="A Haber",A Haber (1080p) (97)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="A Haber" group-title="A Haber",A Haber (1080p) (97)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="4K TR: A HABER HD" group-title="A Haber",4K TR: A HABER HD (98)
 https://kool.ws/vavoo-iptv/play/1064954896a21f89fb6b5c
@@ -432,7 +432,7 @@ https://kool.ws/vavoo-iptv/play/4202445834678957f05238
 #EXTINF:-1 tvg-name="TR:A PARA HD" tvg-logo="https://i0.wp.com/resim.yayins.com/ek1/apara.png" group-title="A PARA",TR:A PARA HD (111)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/c8b63ad9-f292-42d7-ac86-6c14cc286b1f.m3u
 
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="A Spor",A Spor (1080p) (112)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="A Spor" group-title="A Spor",A Spor (1080p) (112)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="4K TR: A SPOR HD" group-title="A Spor",4K TR: A SPOR HD (113)
 https://kool.ws/vavoo-iptv/play/1771137539fa2adff8ebd5
@@ -473,7 +473,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/e0f41bab-2547-486b-8277-73b0de2
 #EXTINF:-1 tvg-name="TR:A SPOR HQ" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/aspor.png" group-title="A Spor",TR:A SPOR HQ (121)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/6ff6a2e9-372a-40fe-a4c8-20a0e91c8f91.m3u
 
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="A2",A2TV (1080p) (122)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="A2TV" group-title="A2",A2TV (1080p) (122)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="4K TR: A2 HD" group-title="A2",4K TR: A2 HD (123)
 https://kool.ws/vavoo-iptv/play/201905527745e40d41f657
@@ -529,7 +529,7 @@ https://kool.ws/vavoo-iptv/play/3055235391a02f432de784
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="AFN MUSIC IRAN",AFN MUSIC IRAN (135)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="AFN MUSIC IRAN" group-title="AFN MUSIC IRAN",AFN MUSIC IRAN (135)
 https://bozztv.com/1gbw5/tintv2/tintv2/chunklist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="AFROTURK TV" tvg-logo="https://logo.huhu.to/logo?c=208059042.png" group-title="AFROTURK TV",AFROTURK TV (136)
 https://kool.ws/vavoo-iptv/play/2080590427f1600b6211f
@@ -579,7 +579,7 @@ https://kool.ws/vavoo-iptv/play/9558066722545d9635261
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Aksu TV",Aksu TV (720p) (146)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Aksu TV" group-title="Aksu TV",Aksu TV (720p) (146)
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="AKSU TV K MARAS" group-title="AKSU TV K MARAS",AKSU TV K MARAS (147)
 https://kool.ws/vavoo-iptv/play/2914289476ab2b9b77fc43
@@ -596,7 +596,7 @@ https://kool.ws/vavoo-iptv/play/208882947efd1028551d8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Alanya Posta TV",Alanya Posta TV (1080p) (150)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Alanya Posta TV" group-title="Alanya Posta TV",Alanya Posta TV (1080p) (150)
 https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="ALEM FM RADYOLAND" group-title="ALEM FM RADYOLAND",ALEM FM RADYOLAND (151)
 https://kool.ws/vavoo-iptv/play/19087142537ee96a6ffbf3
@@ -608,9 +608,9 @@ https://kool.ws/vavoo-iptv/play/809445873afba8a319cea
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/GgEeTNr.png" group-title="Almahriah TV",Almahriah TV (576p) (153)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/GgEeTNr.png" tvg-name="Almahriah TV" group-title="Almahriah TV",Almahriah TV (576p) (153)
 https://starmenajo.com/hls/almahriah/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Altas TV",Altas TV (1080p) (154)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Altas TV" group-title="Altas TV",Altas TV (1080p) (154)
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="ALTAS TV" tvg-logo="https://logo.huhu.to/logo?c=769414837.png" group-title="Altas TV",ALTAS TV (155)
 https://kool.ws/vavoo-iptv/play/76941483786c9c7e5bf21
@@ -632,7 +632,7 @@ https://kool.ws/vavoo-iptv/play/4274827801d7c79d4e1a26
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Anadolu Net TV",Anadolu Net TV (1080p) (159)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Anadolu Net TV" group-title="Anadolu Net TV",Anadolu Net TV (1080p) (159)
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="ANADOLU TV" group-title="ANADOLU TV",ANADOLU TV (160)
 https://kool.ws/vavoo-iptv/play/1917558455120761543969
@@ -649,7 +649,7 @@ https://kool.ws/vavoo-iptv/play/4250561695aeafaa1af43b
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="ÃncÃ¼ TV",ÃncÃ¼ TV (1024p) [Not 24/7] (163)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="ÃncÃ¼ TV" group-title="ÃncÃ¼ TV",ÃncÃ¼ TV (1024p) [Not 24/7] (163)
 https://edge1.socialsmart.tv/oncurtv/bant1/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="ANIMAL PLANET" group-title="ANIMAL PLANET",ANIMAL PLANET (164)
 https://kool.ws/vavoo-iptv/play/211016135533c46812e566
@@ -714,18 +714,18 @@ https://kool.ws/vavoo-iptv/play/2593700321f6cc24be874
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/MCUjck8.png" group-title="AS TV",Bursa AS TV (900p) (177)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/MCUjck8.png" tvg-name="Bursa AS TV" group-title="AS TV",Bursa AS TV (900p) (177)
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="AS TV BURSA" tvg-logo="https://logo.huhu.to/logo?c=1889158339.png" group-title="AS TV",AS TV BURSA (178)
 https://kool.ws/vavoo-iptv/play/1889158339289b18ba407c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="ATV",ATV (1080p) (179)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="ATV" group-title="ATV",ATV (1080p) (179)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/HyVUwFC.png" group-title="ATV",ATV (360p) (180)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/HyVUwFC.png" tvg-name="ATV" group-title="ATV",ATV (360p) (180)
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="ATV",ATV (720p) (181)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="ATV" group-title="ATV",ATV (720p) (181)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="4K TR: ATV HD" group-title="ATV",4K TR: ATV HD (182)
 https://kool.ws/vavoo-iptv/play/2325261286cc81b01cf95d
@@ -835,7 +835,7 @@ https://kool.ws/vavoo-iptv/play/22284968562a623d1b95b4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-id="BBCEARTH.tr" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="BBC EARTH", BBC Earth (206)
+#EXTINF:-1 tvg-id="BBCEARTH.tr" tvg-logo="https://i.imgur.com/nGSsUd4.png" tvg-name="BBC Earth" group-title="BBC EARTH", BBC Earth (206)
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TR:BBC EARTH UHD" tvg-logo="https://i0.wp.com/resim.yayins.com/belgesel/bbcearth.png" group-title="BBC EARTH",TR:BBC EARTH UHD (207)
@@ -1383,16 +1383,16 @@ https://kool.ws/vavoo-iptv/play/25407700892aa536e1a9ff
 #EXTINF:-1 tvg-name="BIR TV" tvg-id="BIR TV" tvg-logo="https://i.ibb.co/dDdPMWq/birtv.png" group-title="BIR TV", BIR TV (335)
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
 
-#EXTINF:0 tvg-country="TR" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="Bi Kanal",Bi Kanal (1080p) (336)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" tvg-name="Bi Kanal" group-title="Bi Kanal",Bi Kanal (1080p) (336)
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Bir TV",Bir TV (720p) (337)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Bir TV" group-title="Bir TV",Bir TV (720p) (337)
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="BLOOMBERG" group-title="BLOOMBERG",BLOOMBERG (338)
 https://kool.ws/vavoo-iptv/play/260322414100d6583c3f2b
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Bloomberg HT",Bloomberg HT (720p) (339)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Bloomberg HT" group-title="Bloomberg HT",Bloomberg HT (720p) (339)
 https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="4K TR: BLOOMBERG HT HD" group-title="Bloomberg HT",4K TR: BLOOMBERG HT HD (340)
 https://kool.ws/vavoo-iptv/play/315207916849418564f7e9
@@ -1467,7 +1467,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/5bd32f34-b4ca-4b4e-9764-8cbab34
 #EXTINF:-1 tvg-name="TR:BRT 3 (KIBRIS)" tvg-logo="https://i0.wp.com/resim.yayins.com/ulkeler/kibris.png" group-title="BRT 3 (KIBRIS)",TR:BRT 3 (KIBRIS) (356)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/152128d4-c714-446d-a1bd-75c26afbf34a.m3u
 
-#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/U3qlEAp.png" group-title="BRTV",BRTV (720p) [Geo-blocked] (357)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/U3qlEAp.png" tvg-name="BRTV" group-title="BRTV",BRTV (720p) [Geo-blocked] (357)
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="CAN TV" group-title="CAN TV",CAN TV (358)
 https://kool.ws/vavoo-iptv/play/182252574160a3b3c54187
@@ -1520,7 +1520,7 @@ https://kool.ws/vavoo-iptv/play/18715210871230ecf990b4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-id="CGTNDocumentary" tvg-logo="https://i.ibb.co/VWnymrbY/Ekran-g-r-nt-s-2026-07-25-103937.jpg" group-title="CGTN Documentry", CGTN Documentry (369)
+#EXTINF:-1 tvg-id="CGTNDocumentary" tvg-logo="https://i.ibb.co/VWnymrbY/Ekran-g-r-nt-s-2026-07-25-103937.jpg" tvg-name="CGTN Documentry" group-title="CGTN Documentry", CGTN Documentry (369)
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 
 #EXTINF:-1 tvg-name="TR:CHASSE & PECHE HD" tvg-logo="https://i0.wp.com/resim.yayins.com/belgesel/chasse.png" group-title="CHASSE & PECHE",TR:CHASSE & PECHE HD (370)
@@ -1849,7 +1849,7 @@ https://kool.ws/vavoo-iptv/play/1971533218d98819b6b508
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/cnbc-e-buyuk.png?rkt=DfS6Tgv6Hjr93k3" group-title="CNBC-e",CNBC-e (438)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/cnbc-e-buyuk.png?rkt=DfS6Tgv6Hjr93k3" tvg-name="CNBC-e" group-title="CNBC-e",CNBC-e (438)
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-id="cnbc-e.tr" tvg-name="CNBC-E" tvg-logo="https://i.ibb.co/kcpSwmK/cnbce.png"group-title="CNBC-e", CNBC-E (439)
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
@@ -2080,7 +2080,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/9e5c54cb-c3b6-45cd-bb3a-4fd0577
 #EXTINF:-1 tvg-name="TR:DIZISMART PREMIUM UHD" tvg-logo="https://i0.wp.com/resim.yayins.com/sinema/dizismartpremium.png" group-title="DIZISMART PREMIUM",TR:DIZISMART PREMIUM UHD (491)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/4e61e9f1-b401-4a2e-9833-89bb42d08e5b.m3u
 
-#EXTINF:-1 tvg-id="Discovering China.tr" tvg-logo="https://i.ibb.co/xt5Kx7SN/Ekran-g-r-nt-s-2026-07-25-103937.jpg" group-title="Discovering China", Discovering China  (492)
+#EXTINF:-1 tvg-id="Discovering China.tr" tvg-logo="https://i.ibb.co/xt5Kx7SN/Ekran-g-r-nt-s-2026-07-25-103937.jpg" tvg-name="Discovering China" group-title="Discovering China", Discovering China  (492)
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 
 #EXTINF:-1 tvg-name="4K TR: DMAX HD" group-title="DMAX",4K TR: DMAX HD (493)
@@ -2131,7 +2131,7 @@ https://kool.ws/vavoo-iptv/play/36503860629402933193b7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-id="Documentary+" tvg-logo="https://i.imgur.com/x57klfS.png" group-title="Documentary+", Documentary+  (505)
+#EXTINF:-1 tvg-id="Documentary+" tvg-logo="https://i.imgur.com/x57klfS.png" tvg-name="Documentary+" group-title="Documentary+", Documentary+  (505)
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-name="DREAM BOX ACTION" group-title="DREAM BOX ACTION",DREAM BOX ACTION (506)
@@ -2930,7 +2930,7 @@ https://kool.ws/vavoo-iptv/play/2826493312357d40edbc08
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="HT Spor",HTSpor TV (1080p) (682)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="HTSpor TV" group-title="HT Spor",HTSpor TV (1080p) (682)
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&dfp_paln=AQzzBGQEBm1BO0E2iVe9tLfcsqJ3gAOMJ63P8Ch&ppid=675956db19f9bb686edda21d15d911e8&checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="HT SPOR" group-title="HT Spor",HT SPOR (683)
 https://kool.ws/vavoo-iptv/play/12401934035a817f0d3f1d
@@ -2951,7 +2951,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/10adf545-dfec-405c-ba54-c8cb5e6
 #EXTINF:-1 tvg-name="TR:HT SPOR HQ" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/htspor.png" group-title="HT Spor",TR:HT SPOR HQ (687)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/e3378959-1ba9-4734-9480-b75f33e63641.m3u
 
-#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/NrxHGnb.png" group-title="Hunat TV",Hunat TV (480p) [Geo-blocked] (688)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/NrxHGnb.png" tvg-name="Hunat TV" group-title="Hunat TV",Hunat TV (480p) [Geo-blocked] (688)
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="HZ YUSUF" group-title="HZ YUSUF",HZ YUSUF (689)
 https://kool.ws/vavoo-iptv/play/33626689306c6d20dc4db
@@ -3624,7 +3624,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/48485734-0654-4b80-b067-311b435
 #EXTINF:-1 tvg-name="TR:MINIKA GO HD" tvg-logo="https://i0.wp.com/resim.yayins.com/cocuk/gominika.png" group-title="Minika",TR:MINIKA GO HD (837)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/6a0d3998-c4d4-4e44-b65b-bf9ac0ad7adb.m3u
 
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Minika Cocuk",Minika Cocuk (576p) (838)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Minika Cocuk" group-title="Minika Cocuk",Minika Cocuk (576p) (838)
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="TR:MOOBUG KIDS HD" tvg-logo="https://i0.wp.com/resim.yayins.com/cocuk/moonbug-kids.png" group-title="MOOBUG KIDS",TR:MOOBUG KIDS HD (839)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/b78f0b86-d399-4b65-8458-1f632d0637b7.m3u
@@ -3971,7 +3971,7 @@ https://kool.ws/vavoo-iptv/play/382635550866de8297148
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/e9ca6gc.png" group-title="OlayTÃ¼rk Kayseri",OlayTÃ¼rk Kayseri (720p) [Geo-blocked] (917)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/e9ca6gc.png" tvg-name="OlayTÃ¼rk Kayseri" group-title="OlayTÃ¼rk Kayseri",OlayTÃ¼rk Kayseri (720p) [Geo-blocked] (917)
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="ON 4" group-title="ON 4",ON 4 (918)
 https://kool.ws/vavoo-iptv/play/2257593699129a3958d39e
@@ -3993,7 +3993,7 @@ https://kool.ws/vavoo-iptv/play/17362928703b87a6c8217
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country=" tvg-logo="" group-title="Outros",iptvcat.net (922)
+#EXTINF:0 tvg-country=" tvg-logo="" tvg-name="iptvcat.net" group-title="Outros",iptvcat.net (922)
 https://list.iptvcat.net/assets/videos/lazycat-iptvcat.net.mp4
 #EXTINF:-1 tvg-name="PAL STATION YABANCI M ZIK" group-title="PAL STATION YABANCI M ZIK",PAL STATION YABANCI M ZIK (923)
 https://kool.ws/vavoo-iptv/play/42015485361f438f2db763
@@ -4100,7 +4100,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/19521a2f-bc9c-40ae-b59d-10ac049
 #EXTINF:-1 tvg-name="TR:POWER TURK AKUSTIK HD" tvg-logo="https://i0.wp.com/resim.yayins.com/muzik/powet-turk-akustik.png" group-title="Power Türk",TR:POWER TURK AKUSTIK HD (945)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/12ba3779-e1e7-4890-9a11-c426ec90e1dd.m3u
 
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Power TV",Power TV (720p) (946)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Power TV" group-title="Power TV",Power TV (720p) (946)
 https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="POWER TV" tvg-logo="https://logo.huhu.to/logo?c=1509063606.png" group-title="Power TV",POWER TV (947)
 https://kool.ws/vavoo-iptv/play/1509063606ba7e6dcb8541
@@ -4950,7 +4950,7 @@ http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/eee14005-6d67-4c76-a51d-cfc8b6f
 #EXTINF:-1 tvg-id="StarTV.tr" tvg-name="TR:STAR TV HQ" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/startv.png" group-title="Star TV",TR:STAR TV HQ (1140)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/d4cddc47-b636-4c78-959c-d187ac7d58aa.m3u
 
-#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="Sun RTV",Sun RTV (720p) [Not 24/7] (1141)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Sun RTV" group-title="Sun RTV",Sun RTV (720p) [Not 24/7] (1141)
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-name="SUN TV" group-title="SUN TV",SUN TV (1142)
 https://kool.ws/vavoo-iptv/play/3122863032b740767c3962
@@ -5383,7 +5383,7 @@ https://kool.ws/vavoo-iptv/play/410018565922373c7100a2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/f0Soeob.png" group-title="Ton TV",Ton TV (720p) [Not 24/7] (1241)
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/f0Soeob.png" tvg-name="Ton TV" group-title="Ton TV",Ton TV (720p) [Not 24/7] (1241)
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8?checkedby:iptvcat.net
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
@@ -5391,7 +5391,7 @@ https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8?checkedb
 #EXTINF:-1 tvg-name="TR:TRACE SPORT STARS HD" tvg-logo="https://i0.wp.com/resim.yayins.com/2/tracesportstars.png" group-title="TRACE SPORT STARS",TR:TRACE SPORT STARS HD (1242)
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/6b56ef65-45a1-4be3-9297-867b3c1d0a72.m3u
 
-#EXTINF:-1 tvg-id="TRACE URBAN" tvg-logo="https://i.ibb.co/2hgmDs6/traceurb.png" group-title="TRACE URBAN",TRACE URBAN (1243)
+#EXTINF:-1 tvg-id="TRACE URBAN" tvg-logo="https://i.ibb.co/2hgmDs6/traceurb.png" tvg-name="TRACE URBAN" group-title="TRACE URBAN",TRACE URBAN (1243)
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="4K TR: TRT 2 HD" group-title="TRT",4K TR: TRT 2 HD (1244)
@@ -6027,13 +6027,13 @@ https://kool.ws/vavoo-iptv/play/32821815116af88acacbb6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
-#EXTINF:-1 tvg-logo="https://i.ibb.co/WFQ0NCF/vevohprb.png" group-title="VEVO HP RB",VEVO HP RB (1387)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/WFQ0NCF/vevohprb.png" tvg-name="VEVO HP RB" group-title="VEVO HP RB",VEVO HP RB (1387)
 https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8?ads_amagi_channel=916
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/brFBnw8/vevopop.png" group-title="VEVO POP",VEVO POP (1388)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/brFBnw8/vevopop.png" tvg-name="VEVO POP" group-title="VEVO POP",VEVO POP (1388)
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/brFBnw8/vevopop.png" group-title="VEVO POP FAST",VEVO POP FAST (1389)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/brFBnw8/vevopop.png" tvg-name="VEVO POP FAST" group-title="VEVO POP FAST",VEVO POP FAST (1389)
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8?ads_amagi_channel=920
 
 #EXTINF:-1 tvg-name="4K TR: VIASAT EXPLORE" group-title="VIASAT EXPLORE",4K TR: VIASAT EXPLORE (1390)
