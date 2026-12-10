@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-10 13:13 UTC
+- Executado em: 2026-12-10 13:15 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **117**
 - URLs únicas: **117**
@@ -9,11 +9,12 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| ACESSÍVEL NO AMBIENTE DO TESTE | 100 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 99 |
 | FALHA DE CONEXÃO (URLError) | 9 |
-| LINK NÃO ENCONTRADO (404) | 5 |
-| ACESSO NEGADO — possível restrição regional ou autorização | 2 |
+| LINK NÃO ENCONTRADO (404) | 6 |
+| ACESSO NEGADO — possível restrição regional ou autorização | 1 |
 | FALHA DE CONEXÃO (ConnectionResetError) | 1 |
+| FALHA DE CONEXÃO (TimeoutError) | 1 |
 
 ## Detalhamento
 
@@ -130,10 +131,10 @@
 | Canal sem nome | \`bozztv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | Canal sem nome | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
-| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
 | Canal sem nome | \`bikanal-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | Canal sem nome | \`edge.taksimbilisim.com\` | LINK NÃO ENCONTRADO (404) | 404 |
-| Canal sem nome | \`ciner-live.daioncdn.net\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| Canal sem nome | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | Canal sem nome | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | Canal sem nome | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 
