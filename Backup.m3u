@@ -68,3 +68,13 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3&checkedby:
 https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8?checkedby:iptvcat.net
 #EXTINF:0 tvg-country="TR" tvg-logo="" group-title="",TRT Spor (720p) [Geo-blocked]
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="",CNN Turk (1080p)
+http://85.117.61.84/cnnturk/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="",Kanal 7 Avrupa (720p) [Not 24/7]
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="",Number 1 TV (720p)
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="TR" tvg-logo="" group-title="",TGRT Haber (720p)
+https://canli.tgrthaber.com/tgrt.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="",Zarok TV (720p)
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8?checkedby:iptvcat.net
