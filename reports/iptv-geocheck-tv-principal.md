@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-10 14:34 UTC
+- Executado em: 2026-12-14 21:15 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **117**
 - URLs únicas: **117**
@@ -9,18 +9,19 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| ACESSÍVEL NO AMBIENTE DO TESTE | 99 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 100 |
 | FALHA DE CONEXÃO (URLError) | 9 |
-| LINK NÃO ENCONTRADO (404) | 6 |
-| ACESSO NEGADO — possível restrição regional ou autorização | 2 |
+| LINK NÃO ENCONTRADO (404) | 5 |
+| ACESSO NEGADO — possível restrição regional ou autorização | 1 |
 | FALHA DE CONEXÃO (ConnectionResetError) | 1 |
+| FALHA DE CONEXÃO (TimeoutError) | 1 |
 
 ## Detalhamento
 
 | Canal | Host | Resultado | HTTP |
 |---|---|---|---:|
 | 1 - Zarok TV | \`zindikurmanci.zaroktv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 2 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
+| 2 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 3 - 24 TV | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 4 - Benguturk TV | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 5 - Bloomberg HT | \`mumbai-edge.smartplaytv.in\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -130,9 +131,9 @@
 | 109 - AFN MUSIC IRAN (135) | \`bozztv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 110 - Altas TV (1080p) (154) | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 111 - ÃncÃ¼ TV (1024p) [Not 24/7] (163) | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
-| 112 - ATV (1080p) (179) | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 112 - ATV (1080p) (179) | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
 | 113 - Bi Kanal (1080p) (336) | \`bikanal-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 114 - Bir TV (720p) (337) | \`edge.taksimbilisim.com\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 114 - Bir TV (720p) (337) | \`edge.taksimbilisim.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 115 - 24 TV HD (720p) | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 116 - Minika Cocuk (576p) (838) | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 117 - OlayTÃ¼rk Kayseri (720p) [Geo-blocked] (917) | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
