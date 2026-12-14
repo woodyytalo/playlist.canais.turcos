@@ -1,7 +1,7 @@
 {
   "total": 117,
-  "validos": 102,
-  "falhas": 15,
+  "validos": 101,
+  "falhas": 16,
   "lentos": 1,
   "canais": [
     {
@@ -11,7 +11,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 472,
+        "ms": 801,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -23,7 +23,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 2325,
+        "ms": 528,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -35,7 +35,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 789,
+        "ms": 965,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -47,7 +47,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 339,
+        "ms": 537,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -59,7 +59,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1006,
+        "ms": 1059,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -69,11 +69,11 @@
       "categoria": "Notícias",
       "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8",
       "teste": {
-        "status": "FALHA",
-        "http": null,
-        "ms": 5194,
-        "tipo": "rede",
-        "detalhe": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+        "status": "OK",
+        "http": 206,
+        "ms": 889,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
       }
     },
     {
@@ -83,7 +83,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 585,
+        "ms": 644,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -95,7 +95,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 721,
+        "ms": 842,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -107,7 +107,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 265,
+        "ms": 194,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -119,7 +119,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 455,
+        "ms": 488,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -131,7 +131,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 335,
+        "ms": 196,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -143,7 +143,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 486,
+        "ms": 725,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -153,11 +153,11 @@
       "categoria": "Notícias",
       "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
       "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 637,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
+        "status": "FALHA",
+        "http": 404,
+        "ms": 636,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
       }
     },
     {
@@ -167,7 +167,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 452,
+        "ms": 610,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -179,7 +179,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1072,
+        "ms": 1044,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -191,7 +191,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 604,
+        "ms": 579,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -203,7 +203,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 472,
+        "ms": 579,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -215,7 +215,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 262,
+        "ms": 284,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -227,7 +227,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1074,
+        "ms": 1500,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -239,7 +239,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 427,
+        "ms": 506,
         "tipo": "rede",
         "detalhe": "Remote end closed connection without response"
       }
@@ -251,7 +251,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 326,
+        "ms": 316,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -263,7 +263,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 577,
+        "ms": 643,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -273,11 +273,11 @@
       "categoria": "Cultura e Educação",
       "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
       "teste": {
-        "status": "FALHA",
-        "http": 403,
-        "ms": 309,
-        "tipo": "HTTP",
-        "detalhe": "Forbidden"
+        "status": "OK",
+        "http": 200,
+        "ms": 1080,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
       }
     },
     {
@@ -287,7 +287,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 643,
+        "ms": 1206,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -299,7 +299,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1692,
+        "ms": 1316,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -311,7 +311,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 458,
+        "ms": 511,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -323,7 +323,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1007,
+        "ms": 939,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -335,7 +335,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 637,
+        "ms": 605,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -347,7 +347,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 609,
+        "ms": 800,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -359,7 +359,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 743,
+        "ms": 535,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -371,7 +371,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 686,
+        "ms": 541,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -383,7 +383,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1418,
+        "ms": 1351,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -395,7 +395,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1450,
+        "ms": 963,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -407,7 +407,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1023,
+        "ms": 897,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -419,7 +419,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1459,
+        "ms": 950,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -431,7 +431,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1951,
+        "ms": 1007,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -443,7 +443,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1442,
+        "ms": 981,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -455,7 +455,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1396,
+        "ms": 938,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -467,7 +467,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 747,
+        "ms": 3670,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -479,7 +479,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 758,
+        "ms": 602,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -491,7 +491,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1270,
+        "ms": 1070,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -503,7 +503,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 793,
+        "ms": 910,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -515,7 +515,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 941,
+        "ms": 986,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -527,7 +527,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 922,
+        "ms": 604,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -539,7 +539,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1224,
+        "ms": 918,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -551,7 +551,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 161,
+        "ms": 13,
         "tipo": "rede",
         "detalhe": "<urlopen error [Errno -5] No address associated with hostname>"
       }
@@ -563,7 +563,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1391,
+        "ms": 948,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -575,7 +575,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 596,
+        "ms": 506,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -587,7 +587,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1419,
+        "ms": 1009,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -599,7 +599,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1242,
+        "ms": 919,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -611,7 +611,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1418,
+        "ms": 890,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -623,7 +623,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 823,
+        "ms": 928,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -635,7 +635,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 490,
+        "ms": 509,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -647,7 +647,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1435,
+        "ms": 922,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -659,7 +659,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 439,
+        "ms": 476,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -671,7 +671,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1201,
+        "ms": 910,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -683,7 +683,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1417,
+        "ms": 925,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -695,7 +695,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 632,
+        "ms": 773,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -707,7 +707,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1422,
+        "ms": 909,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -719,7 +719,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 821,
+        "ms": 912,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -731,7 +731,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 840,
+        "ms": 1004,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -743,7 +743,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 643,
+        "ms": 541,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -755,7 +755,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 841,
+        "ms": 921,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -767,7 +767,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 1430,
+        "ms": 899,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -779,7 +779,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 824,
+        "ms": 914,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -791,7 +791,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 822,
+        "ms": 926,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -803,7 +803,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 851,
+        "ms": 889,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -815,7 +815,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1428,
+        "ms": 893,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -827,7 +827,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 825,
+        "ms": 902,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -839,7 +839,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 634,
+        "ms": 716,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -851,7 +851,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 841,
+        "ms": 911,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -863,7 +863,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 841,
+        "ms": 895,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -875,7 +875,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 849,
+        "ms": 860,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -887,7 +887,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 841,
+        "ms": 911,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -899,7 +899,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 825,
+        "ms": 884,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -911,7 +911,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 476,
+        "ms": 518,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -923,7 +923,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1602,
+        "ms": 918,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -935,7 +935,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 822,
+        "ms": 938,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -947,7 +947,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 822,
+        "ms": 915,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -957,11 +957,11 @@
       "categoria": "Regionais",
       "url": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8",
       "teste": {
-        "status": "OK",
-        "http": 206,
-        "ms": 892,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
+        "status": "FALHA",
+        "http": 404,
+        "ms": 917,
+        "tipo": "HTTP",
+        "detalhe": "Not Found"
       }
     },
     {
@@ -971,7 +971,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 841,
+        "ms": 927,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -983,7 +983,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 321,
+        "ms": 460,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -995,7 +995,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 317,
+        "ms": 465,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -1007,7 +1007,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 308,
+        "ms": 445,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -1019,7 +1019,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 487,
+        "ms": 626,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1031,7 +1031,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 531,
+        "ms": 645,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1043,7 +1043,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 728,
+        "ms": 672,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1055,7 +1055,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 620,
+        "ms": 567,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1067,7 +1067,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 520,
+        "ms": 501,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1079,7 +1079,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 744,
+        "ms": 1205,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1091,7 +1091,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 734,
+        "ms": 569,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1103,7 +1103,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1832,
+        "ms": 1707,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1115,7 +1115,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1555,
+        "ms": 934,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1127,7 +1127,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 1406,
+        "ms": 927,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1139,7 +1139,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 891,
+        "ms": 931,
         "tipo": "HTTP",
         "detalhe": "Resposta recebida"
       }
@@ -1151,7 +1151,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 317,
+        "ms": 444,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -1163,7 +1163,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1054,
+        "ms": 1212,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1175,7 +1175,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1100,
+        "ms": 1144,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1187,7 +1187,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1073,
+        "ms": 1157,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1199,7 +1199,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 317,
+        "ms": 431,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -1211,7 +1211,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1090,
+        "ms": 973,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1223,7 +1223,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 711,
+        "ms": 639,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1235,7 +1235,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1093,
+        "ms": 1204,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1247,7 +1247,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1108,
+        "ms": 1159,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1259,7 +1259,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 854,
+        "ms": 731,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1271,7 +1271,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 985,
+        "ms": 1190,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1283,7 +1283,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 941,
+        "ms": 1023,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1295,7 +1295,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1104,
+        "ms": 1034,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1307,7 +1307,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 174,
+        "ms": 221,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1319,7 +1319,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 330,
+        "ms": 437,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -1331,7 +1331,7 @@
       "teste": {
         "status": "FALHA",
         "http": null,
-        "ms": 298,
+        "ms": 436,
         "tipo": "rede",
         "detalhe": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1018)>"
       }
@@ -1341,11 +1341,11 @@
       "categoria": "IPTV Cat",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8?checkedby:iptvcat.net",
       "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 2016,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
+        "status": "FALHA",
+        "http": null,
+        "ms": 5569,
+        "tipo": "rede",
+        "detalhe": "The read operation timed out"
       }
     },
     {
@@ -1355,7 +1355,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 646,
+        "ms": 738,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1367,7 +1367,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 620,
+        "ms": 739,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1379,7 +1379,7 @@
       "teste": {
         "status": "FALHA",
         "http": 404,
-        "ms": 566,
+        "ms": 574,
         "tipo": "HTTP",
         "detalhe": "Not Found"
       }
@@ -1391,7 +1391,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 783,
+        "ms": 555,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -1403,7 +1403,7 @@
       "teste": {
         "status": "OK",
         "http": 206,
-        "ms": 844,
+        "ms": 949,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
