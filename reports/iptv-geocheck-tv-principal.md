@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-16 17:03 UTC
+- Executado em: 2026-12-16 17:32 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **118**
 - URLs únicas: **118**
@@ -9,9 +9,9 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| ACESSÍVEL NO AMBIENTE DO TESTE | 102 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 103 |
 | FALHA DE CONEXÃO (URLError) | 9 |
-| LINK NÃO ENCONTRADO (404) | 5 |
+| LINK NÃO ENCONTRADO (404) | 4 |
 | FALHA DE CONEXÃO (ConnectionResetError) | 1 |
 | FALHA DE CONEXÃO (TimeoutError) | 1 |
 
@@ -31,7 +31,7 @@
 | 10 - Haber61 TV | \`cdn-haber61tv.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 11 - Haberturk TV | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 12 - Ilke TV | \`stream.ilketv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 13 - Tele 1 | \`tele1-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
+| 13 - Tele 1 | \`tele1-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 14 - TGRT Haber | \`canli.tgrthaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 15 - CNBC-e | \`hnpsechtsc.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 16 - 360 TV | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
