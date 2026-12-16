@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-16 17:56 UTC
+- Executado em: 2026-12-16 18:10 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **118**
 - URLs únicas: **118**
@@ -10,10 +10,10 @@
 | Resultado | Quantidade |
 |---|---:|
 | ACESSÍVEL NO AMBIENTE DO TESTE | 102 |
-| FALHA DE CONEXÃO (URLError) | 10 |
-| LINK NÃO ENCONTRADO (404) | 4 |
+| FALHA DE CONEXÃO (URLError) | 9 |
+| LINK NÃO ENCONTRADO (404) | 5 |
+| ERRO HTTP 502 | 1 |
 | FALHA DE CONEXÃO (ConnectionResetError) | 1 |
-| FALHA DE CONEXÃO (TimeoutError) | 1 |
 
 ## Detalhamento
 
@@ -24,10 +24,10 @@
 | 3 - 360 TV | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 4 - 4U TV | \`hls.4utv.live\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 5 - Finans Turk TV | \`yayin30.haber100.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 6 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 6 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 7 - Kanal D | \`mn-nl.mncdn.com\` | FALHA DE CONEXÃO (ConnectionResetError) | - |
 | 8 - Kanal D Drama | \`190.93.224.42\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 9 - NOW TV | \`uycyyuuzyh.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 9 - NOW TV | \`uycyyuuzyh.turknet.ercdn.net\` | ERRO HTTP 502 | 502 |
 | 10 - TV8 | \`rkhubpaomb.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 11 - TV 8.5 HD | \`rkhubpaomb.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 12 - Star TV | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
@@ -51,7 +51,7 @@
 | 30 - TJK TV | \`tjktv-live.tjk.org\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 31 - 24 TV | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 32 - Benguturk TV | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 33 - Bloomberg HT | \`mumbai-edge.smartplaytv.in\` | FALHA DE CONEXÃO (URLError) | - |
+| 33 - Bloomberg HT | \`mumbai-edge.smartplaytv.in\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 34 - DHA | \`603c568fccdf5.streamlock.net\` | FALHA DE CONEXÃO (URLError) | - |
 | 35 - Ekoturk | \`cdn.ekoturk.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 36 - Flash Haber TV | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -59,13 +59,13 @@
 | 38 - Haber61 TV | \`cdn-haber61tv.yayin.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 39 - Haberturk TV | \`tv.ensonhaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 40 - Ilke TV | \`stream.ilketv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 41 - Tele 1 | \`tele1-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 41 - Tele 1 | \`tele1-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 42 - TGRT Haber | \`canli.tgrthaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 43 - CNBC-e | \`hnpsechtsc.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 44 - NTV | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 45 - TurkHaber TV | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 46 - TBMM TV | \`meclistv-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 47 - TRT 2 | \`tv-trt2.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 47 - TRT 2 | \`tv-trt2.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 48 - TRT EBA | \`tv-e-okul01.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 49 - Ciftci TV | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 50 - Diyanet TV | \`eustr73.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -131,7 +131,7 @@
 | 110 - AFN MUSIC IRAN (135) | \`bozztv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 111 - Altas TV (1080p) (154) | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 112 - ÃncÃ¼ TV (1024p) [Not 24/7] (163) | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
-| 113 - ATV (1080p) (179) | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (TimeoutError) | - |
+| 113 - ATV (1080p) (179) | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 114 - Bi Kanal (1080p) (336) | \`bikanal-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 115 - Bir TV (720p) (337) | \`edge.taksimbilisim.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 116 - 24 TV HD (720p) | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
