@@ -1386,3 +1386,14 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u
 
 #EXTINF:-1 tvg-chno="117" tvg-country="TR" tvg-logo="https://i.imgur.com/e9ca6gc.png" tvg-name="OlayTÃ¼rk Kayseri" group-title="IPTV Cat",117 - OlayTÃ¼rk Kayseri (720p) [Geo-blocked] (917)
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8?checkedby:iptvcat.net
+
+
+
+#EXTINF:-1 tvg-chno="118" tvg-id="EuroStar.tr" tvg-name="Euro Star TV" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",118 - Euro Star TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/index.m3u8?st=---U5dHRQG5xarvx86ErWQ&e=1797493988
