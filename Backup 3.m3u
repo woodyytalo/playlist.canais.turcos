@@ -6184,5 +6184,8 @@ https://kool.ws/vavoo-iptv/play/1467834090ec77c1def93a
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
 
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV (1424)
+https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/index.m3u8?st=---U5dHRQG5xarvx86ErWQ&e=1797493988
+
 #EXTINF:-1 tvg-name="IPTV Hub" group-title="IPTV Rubi",IPTV Hub (categoria provisória)
 #
