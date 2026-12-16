@@ -23,7 +23,7 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="3" tvg-name="360 TV" group-title="Entretenimento",3 - 360 TV
+#EXTINF:-1 tvg-id="360.tr@SD" tvg-chno="3" tvg-name="360 TV" group-title="Entretenimento",3 - 360 TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -367,7 +367,7 @@ https://tv.ensonhaber.com/tv24/tv24.m3u8
 
 
 
-#EXTINF:-1 tvg-id="1614" tvg-chno="32" tvg-name="Benguturk TV" group-title="Notícias",32 - Benguturk TV
+#EXTINF:-1 tvg-id="BenguturkTV.tr@SD" tvg-chno="32" tvg-name="Benguturk TV" group-title="Notícias",32 - Benguturk TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1257,7 +1257,7 @@ https://tv.cdn.xsg.ge/gpb-1tv/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-chno="108" tvg-country="TR" tvg-logo="" tvg-name="A Spor" group-title="IPTV Cat",108 - A Spor (1080p) (112)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-chno="109" tvg-country="TR" tvg-logo="" tvg-name="A2TV" group-title="IPTV Cat",109 - A2TV (1080p) (122)
+#EXTINF:-1 tvg-id="A2TV.tr@SD" tvg-chno="109" tvg-country="TR" tvg-logo="" tvg-name="A2TV" group-title="IPTV Cat",109 - A2TV (1080p) (122)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-chno="110" tvg-country="TR" tvg-logo="" tvg-name="AFN MUSIC IRAN" group-title="IPTV Cat",110 - AFN MUSIC IRAN (135)
 https://bozztv.com/1gbw5/tintv2/tintv2/chunklist.m3u8?checkedby:iptvcat.net
@@ -1271,7 +1271,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8?checkedby:ipt
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-chno="115" tvg-country="TR" tvg-logo="" tvg-name="Bir TV" group-title="IPTV Cat",115 - Bir TV (720p) (337)
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-country="TR" tvg-logo="" tvg-name="24 TV HD" tvg-chno="116" group-title="IPTV Cat",116 - 24 TV HD (720p)
+#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-country="TR" tvg-logo="" tvg-name="24 TV HD" tvg-chno="116" group-title="IPTV Cat",116 - 24 TV HD (720p)
 https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-id="MinikaCocuk.tr@SD" tvg-chno="117" tvg-country="TR" tvg-logo="" tvg-name="Minika Cocuk" group-title="IPTV Cat",117 - Minika Cocuk (576p) (838)
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8?checkedby:iptvcat.net
