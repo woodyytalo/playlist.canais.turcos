@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://www.open-epg.com/files/turkey1.xml.gz" x-tvg-url="https://www.open-epg.com/files/turkey1.xml.gz" tvg-country="TR"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/epg/guide.xml" x-tvg-url="https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/github/workflows/atualizar-logos.yml/epg/guide.xml" tvg-country="TR"
 
 #EXTINF:-1 tvg-chno="1" tvg-name="Zarok TV" group-title="Infantis",1 - Zarok TV
 #EXTVLCOPT:network-caching=2000
@@ -13,7 +13,7 @@ https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="2" tvg-name="TRT Çocuk" group-title="Infantis",2 - TRT Çocuk
+#EXTINF:-1 tvg-id="TRTCocuk.tr@SD" tvg-chno="2" tvg-name="TRT Çocuk" group-title="Infantis",2 - TRT Çocuk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -26,7 +26,7 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="3" tvg-name="24 TV" group-title="Notícias",3 - 24 TV
+#EXTINF:-1 tvg-id="24TV.tr@SD" tvg-chno="3" tvg-name="24 TV" group-title="Notícias",3 - 24 TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -39,7 +39,7 @@ https://tv.ensonhaber.com/tv24/tv24.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="4" tvg-name="Benguturk TV" group-title="Notícias",4 - Benguturk TV
+#EXTINF:-1 tvg-id="1614" tvg-chno="4" tvg-name="Benguturk TV" group-title="Notícias",4 - Benguturk TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -52,7 +52,7 @@ https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="5" tvg-name="Bloomberg HT" group-title="Notícias",5 - Bloomberg HT
+#EXTINF:-1 tvg-id="BloombergHT.tr@SD" tvg-chno="5" tvg-name="Bloomberg HT" group-title="Notícias",5 - Bloomberg HT
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -78,7 +78,7 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="7" tvg-name="Ekoturk" group-title="Notícias",7 - Ekoturk
+#EXTINF:-1 tvg-id="Ekoturk.tr@SD" tvg-chno="7" tvg-name="Ekoturk" group-title="Notícias",7 - Ekoturk
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -104,7 +104,7 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c05
 
 
 
-#EXTINF:-1 tvg-chno="9" tvg-name="Haber Global" group-title="Notícias",9 - Haber Global
+#EXTINF:-1 tvg-id="HaberGlobal.tr@SD" tvg-chno="9" tvg-name="Haber Global" group-title="Notícias",9 - Haber Global
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -156,7 +156,7 @@ https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="13" tvg-name="Tele 1" group-title="Notícias",13 - Tele 1
+#EXTINF:-1 tvg-id="Tele1.tr@SD" tvg-chno="13" tvg-name="Tele 1" group-title="Notícias",13 - Tele 1
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -169,7 +169,7 @@ https://tele1-live.ercdn.net/tele1/tele1.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="14" tvg-name="TGRT Haber" group-title="Notícias",14 - TGRT Haber
+#EXTINF:-1 tvg-id="TGRTHaber.tr@SD" tvg-chno="14" tvg-name="TGRT Haber" group-title="Notícias",14 - TGRT Haber
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -182,7 +182,7 @@ https://canli.tgrthaber.com/tgrt.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="15" tvg-name="CNBC-e" group-title="Notícias",15 - CNBC-e
+#EXTINF:-1 tvg-id="CNBCe.tr@SD" tvg-chno="15" tvg-name="CNBC-e" group-title="Notícias",15 - CNBC-e
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -234,7 +234,7 @@ https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="19" tvg-name="TRT 1" group-title="Entretenimento",19 - TRT 1
+#EXTINF:-1 tvg-id="TRT1.tr@SD" tvg-chno="19" tvg-name="TRT 1" group-title="Entretenimento",19 - TRT 1
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -247,7 +247,7 @@ https://tv-trt1.medya.trt.com.tr/master.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="20" tvg-name="Kanal D" group-title="Entretenimento",20 - Kanal D
+#EXTINF:-1 tvg-id="KanalD.tr@SD" tvg-chno="20" tvg-name="Kanal D" group-title="Entretenimento",20 - Kanal D
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -286,7 +286,7 @@ https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="23" tvg-name="TRT 2" group-title="Cultura e Educação",23 - TRT 2
+#EXTINF:-1 tvg-id="TRT2.tr@SD" tvg-chno="23" tvg-name="TRT 2" group-title="Cultura e Educação",23 - TRT 2
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -312,7 +312,7 @@ https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="25" tvg-name="Ciftci TV" group-title="Estilo de Vida",25 - Ciftci TV
+#EXTINF:-1 tvg-id="CiftciTV.tr@SD" tvg-chno="25" tvg-name="Ciftci TV" group-title="Estilo de Vida",25 - Ciftci TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -338,7 +338,7 @@ https://gcinemahls.wns.live/hls/stream.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="27" tvg-name="Meltem TV" group-title="Música",27 - Meltem TV
+#EXTINF:-1 tvg-id="MeltemTV.tr@SD" tvg-chno="27" tvg-name="Meltem TV" group-title="Música",27 - Meltem TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -390,7 +390,7 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa
 
 
 
-#EXTINF:-1 tvg-chno="31" tvg-name="Number 1 TV" group-title="Música",31 - Number 1 TV
+#EXTINF:-1 tvg-id="Number1TV.tr@SD" tvg-chno="31" tvg-name="Number 1 TV" group-title="Música",31 - Number 1 TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -429,7 +429,7 @@ https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="34" tvg-name="Power TV" group-title="Música",34 - Power TV
+#EXTINF:-1 tvg-id="PowerTV.tr@SD" tvg-chno="34" tvg-name="Power TV" group-title="Música",34 - Power TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -494,7 +494,7 @@ https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="39" tvg-name="TRT Müzik" group-title="Música",39 - TRT Müzik
+#EXTINF:-1 tvg-id="TRTMuzik.tr@SD" tvg-chno="39" tvg-name="TRT Müzik" group-title="Música",39 - TRT Müzik
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -507,7 +507,7 @@ https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="40" tvg-name="DREAM TURK" group-title="Música",40 - DREAM TURK
+#EXTINF:-1 tvg-id="1603" tvg-chno="40" tvg-name="DREAM TURK" group-title="Música",40 - DREAM TURK
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -533,7 +533,7 @@ https://tjktv-live.tjk.org/tjktv.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="42" tvg-name="Diyanet TV" group-title="Religiosos",42 - Diyanet TV
+#EXTINF:-1 tvg-id="DiyanetTV.tr@SD" tvg-chno="42" tvg-name="Diyanet TV" group-title="Religiosos",42 - Diyanet TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -793,7 +793,7 @@ https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="62" tvg-name="Kanal 23" group-title="Regionais",62 - Kanal 23
+#EXTINF:-1 tvg-id="Kanal23.tr@SD" tvg-chno="62" tvg-name="Kanal 23" group-title="Regionais",62 - Kanal 23
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -806,7 +806,7 @@ https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="63" tvg-name="Kanal 26" group-title="Regionais",63 - Kanal 26
+#EXTINF:-1 tvg-id="Kanal26.tr@SD" tvg-chno="63" tvg-name="Kanal 26" group-title="Regionais",63 - Kanal 26
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -858,7 +858,7 @@ https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u
 
 
 
-#EXTINF:-1 tvg-chno="67" tvg-name="Kanal V" group-title="Regionais",67 - Kanal V
+#EXTINF:-1 tvg-id="KanalV.tr@SD" tvg-chno="67" tvg-name="Kanal V" group-title="Regionais",67 - Kanal V
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1014,7 +1014,7 @@ https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="79" tvg-name="Tivi 6" group-title="Regionais",79 - Tivi 6
+#EXTINF:-1 tvg-id="Tivi6.tr@SD" tvg-chno="79" tvg-name="Tivi 6" group-title="Regionais",79 - Tivi 6
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1157,7 +1157,7 @@ https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="90" tvg-name="TRT Arabi" group-title="Canais Internacionais",90 - TRT Arabi
+#EXTINF:-1 tvg-id="TRTArabi.tr@SD" tvg-chno="90" tvg-name="TRT Arabi" group-title="Canais Internacionais",90 - TRT Arabi
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1170,7 +1170,7 @@ https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="91" tvg-name="TRT Avaz" group-title="Canais Internacionais",91 - TRT Avaz
+#EXTINF:-1 tvg-id="TRTAvaz.tr@SD" tvg-chno="91" tvg-name="TRT Avaz" group-title="Canais Internacionais",91 - TRT Avaz
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1183,7 +1183,7 @@ https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="92" tvg-name="TRT Kurdî" group-title="Canais Internacionais",92 - TRT Kurdî
+#EXTINF:-1 tvg-id="TRTKurdi.tr@SD" tvg-chno="92" tvg-name="TRT Kurdî" group-title="Canais Internacionais",92 - TRT Kurdî
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1196,7 +1196,7 @@ https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="93" tvg-name="TRT TÜRK" group-title="Canais Internacionais",93 - TRT TÜRK
+#EXTINF:-1 tvg-id="TRTTurk.tr@SD" tvg-chno="93" tvg-name="TRT TÜRK" group-title="Canais Internacionais",93 - TRT TÜRK
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1261,7 +1261,7 @@ https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="98" tvg-name="NTV" group-title="Notícias",98 - NTV
+#EXTINF:-1 tvg-id="NTV.tr@SD" tvg-chno="98" tvg-name="NTV" group-title="Notícias",98 - NTV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1274,7 +1274,7 @@ https://dogus.daioncdn.net/ntv/ntv_720p.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="99" tvg-name="TV8" group-title="Entretenimento",99 - TV8
+#EXTINF:-1 tvg-id="TV8.tr@SD" tvg-chno="99" tvg-name="TV8" group-title="Entretenimento",99 - TV8
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1313,7 +1313,7 @@ https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
 
 
 
-#EXTINF:-1 tvg-chno="102" tvg-name="Star TV" group-title="Entretenimento",102 - Star TV
+#EXTINF:-1 tvg-id="StarTV.tr@SD" tvg-chno="102" tvg-name="Star TV" group-title="Entretenimento",102 - Star TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1326,7 +1326,7 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-2
 
 
 
-#EXTINF:-1 tvg-chno="103" tvg-name="Show TV" group-title="Entretenimento",103 - Show TV
+#EXTINF:-1 tvg-id="ShowTV.tr@SD" tvg-chno="103" tvg-name="Show TV" group-title="Entretenimento",103 - Show TV
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
 #EXTVLCOPT:adaptive-maxheight=1080
@@ -1351,10 +1351,10 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:-1 tvg-chno="105" tvg-country="TR" tvg-logo="" tvg-name="1TV GEO" group-title="IPTV Cat",105 - 1TV GEO (82)
 https://tv.cdn.xsg.ge/gpb-1tv/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
 
-#EXTINF:-1 tvg-chno="106" tvg-country="TR" tvg-logo="" tvg-name="A Haber" group-title="IPTV Cat",106 - A Haber (1080p) (97)
+#EXTINF:-1 tvg-id="AHaber.tr@SD" tvg-chno="106" tvg-country="TR" tvg-logo="" tvg-name="A Haber" group-title="IPTV Cat",106 - A Haber (1080p) (97)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8?checkedby:iptvcat.net
 
-#EXTINF:-1 tvg-chno="107" tvg-country="TR" tvg-logo="" tvg-name="A Spor" group-title="IPTV Cat",107 - A Spor (1080p) (112)
+#EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-chno="107" tvg-country="TR" tvg-logo="" tvg-name="A Spor" group-title="IPTV Cat",107 - A Spor (1080p) (112)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8?checkedby:iptvcat.net
 
 #EXTINF:-1 tvg-chno="108" tvg-country="TR" tvg-logo="" tvg-name="A2TV" group-title="IPTV Cat",108 - A2TV (1080p) (122)
@@ -1369,7 +1369,7 @@ https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-chno="111" tvg-country="TR" tvg-logo="" tvg-name="ÃncÃ¼ TV" group-title="IPTV Cat",111 - ÃncÃ¼ TV (1024p) [Not 24/7] (163)
 https://edge1.socialsmart.tv/oncurtv/bant1/playlist.m3u8?checkedby:iptvcat.net
 
-#EXTINF:-1 tvg-chno="112" tvg-country="TR" tvg-logo="" tvg-name="ATV" group-title="IPTV Cat",112 - ATV (1080p) (179)
+#EXTINF:-1 tvg-id="ATV.tr@SD" tvg-chno="112" tvg-country="TR" tvg-logo="" tvg-name="ATV" group-title="IPTV Cat",112 - ATV (1080p) (179)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8?checkedby:iptvcat.net
 
 #EXTINF:-1 tvg-chno="113" tvg-country="TR" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" tvg-name="Bi Kanal" group-title="IPTV Cat",113 - Bi Kanal (1080p) (336)
@@ -1381,7 +1381,7 @@ https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-country="TR" tvg-logo="" tvg-name="24 TV HD" tvg-chno="115" group-title="IPTV Cat",115 - 24 TV HD (720p)
 https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8?checkedby:iptvcat.net
 
-#EXTINF:-1 tvg-chno="116" tvg-country="TR" tvg-logo="" tvg-name="Minika Cocuk" group-title="IPTV Cat",116 - Minika Cocuk (576p) (838)
+#EXTINF:-1 tvg-id="MinikaCocuk.tr@SD" tvg-chno="116" tvg-country="TR" tvg-logo="" tvg-name="Minika Cocuk" group-title="IPTV Cat",116 - Minika Cocuk (576p) (838)
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8?checkedby:iptvcat.net
 
 #EXTINF:-1 tvg-chno="117" tvg-country="TR" tvg-logo="https://i.imgur.com/e9ca6gc.png" tvg-name="OlayTÃ¼rk Kayseri" group-title="IPTV Cat",117 - OlayTÃ¼rk Kayseri (720p) [Geo-blocked] (917)
