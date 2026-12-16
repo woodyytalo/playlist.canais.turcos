@@ -1165,21 +1165,6 @@ https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 #EXTINF:-1 tvg-country="TR" group-title="ETV Kayseri",ETV Kayseri (316)
 https://stream.tvcdn.net/yerel/etv-kayseri.m3u8
 
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=2147614081.png" group-title="Star TV",EuroStar (317)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/21476140819198063bb491
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.ibb.co/r4SLvnN/eurostar.png" group-title="Star TV",EuroStar (318)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 Macintosh; Intel Mac OS X 10_14_5 AppleWebKit/537.36 KHTML, like Gecko Chrome/76.0.3809.25 Safari/537.36
-#EXTVLCOPT:network-caching=1000
-https://mn-nl.mncdn.com/blutv_eurostar2/live.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="Star TV",EuroStar (319)
-https://canlitvulusal.xyz/live/eurostar/index.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="Star TV",EUROSTAR (320)
-https://raw.githubusercontent.com/rideordie16/YouTube/main/ch/eurostar.m3u8
-
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://i.ibb.co/wBwmB1T/iY0osc7.png" group-title="Finans Turk TV",Finans Turk TV (321)
 #EXTVLCOPT:network-caching=1000
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8#all
@@ -7963,25 +7948,6 @@ https://kool.ws/vavoo-iptv/play/1821942247abefa6aae14b
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Eurosport 2 Turkiye",Eurosport 2 Turkiye (2110)
 #EXTVLCOPT:network-caching=1000
 https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="Star TV",EURO STAR (2111)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/1827094680ef16ad2f8b38
-
-#EXTINF:-1 tvg-country="TR" group-title="Star TV",EURO STAR (2112)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/38145219358d998f180862
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.ibb.co/CbdPSX6/euro-star.png" group-title="Star TV",Euro Star (2113)
-https://tgn.bozztv.com/trn03/gt-eurostar/index.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="Star TV",EuroStar TV (2114)
-#EXTVLCOPT:network-caching=1000
-https://canlitvulusal.xyz/live/eurostar/index.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/kb165Ot.png" group-title="Star TV",EuroStar TV (1080p) (2115)
-#EXTVLCOPT:network-caching=1000
-https://canlitvulusal.xyz/live/eurostar/index.m3u8
 
 #EXTINF:-1 tvg-country="TR" group-title="Exxen",EXXEN SPOR 1 (2116)
 #EXTVLCOPT:network-caching=1000
@@ -16590,9 +16556,6 @@ http://v2.iptvspor.de:8080/live/3yVozxPg/bMf6Qxwe/30a9c801-5672-4f9b-a615-c63f00
 
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/kanaldeuro.png" group-title="Kanal D",TR:EURO D HD (4397)
 http://v2.iptvspor.de:8080/live/3yVozxPg/bMf6Qxwe/65303807-6d5a-4400-ac78-78d643b6946f.ts
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/eurostar.png" group-title="Star TV",TR:EURO STAR HD (4398)
-http://v2.iptvspor.de:8080/live/3yVozxPg/bMf6Qxwe/6874722e-dec9-4e91-a6ce-b2755a2aa0f7.ts
 
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/tv8int.png" group-title="TV8",TR:TV 8 INT HD (4399)
 http://v2.iptvspor.de:8080/live/3yVozxPg/bMf6Qxwe/6b530b2d-cafe-471b-8077-a7965076dd0f.ts
