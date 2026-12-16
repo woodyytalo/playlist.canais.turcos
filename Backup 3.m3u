@@ -6187,6 +6187,24 @@ https://kool.ws/vavoo-iptv/play/1467834090ec77c1def93a
 #EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV (1424)
 https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_1080p3000000kbps/index.m3u8?st=---U5dHRQG5xarvx86ErWQ&e=1797493988
 
+# Alternativas adicionais do Euro Star — fontes encontradas em repositórios públicos
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV - Alternativa Parsa TV
+https://parsa-tv.ya267961.workers.dev/Euro-Star
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV - Alternativa GKN Now TV
+https://gknnowtv.onrender.com/eurostar.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV - Alternativa Kool.ws
+https://kool.ws/live/play/1827094680
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV - Alternativa TVCDN
+http://stream.tvcdn.net/ulusal-yurt-disi/euro-star.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV - Alternativa MNCDN
+https://mn-nl.mncdn.com/blutv_eurostar2/live.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV - Alternativa Rideordie16
+https://raw.githubusercontent.com/rideordie16/YouTube/main/ch/eurostar.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV - Alternativa Tulix
+https://trn10.tulix.tv/gt-eurostar/index.m3u8
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="Euro Star" tvg-country="TR" tvg-language="Turkish" group-title="Star TV",Euro Star TV - Alternativa IPStreet312
+https://raw.githubusercontent.com/ipstreet312/freeiptv/master/ressources/tur/estar.m3u8
+
 #EXTINF:-1 group-title="Kanal Euro D",Kanal Euro D (1425)
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 
