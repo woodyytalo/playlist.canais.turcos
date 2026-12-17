@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-16 18:10 UTC
+- Executado em: 2026-12-17 15:49 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **118**
 - URLs únicas: **118**
@@ -9,30 +9,30 @@
 
 | Resultado | Quantidade |
 |---|---:|
-| ACESSÍVEL NO AMBIENTE DO TESTE | 102 |
-| FALHA DE CONEXÃO (URLError) | 9 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 92 |
+| FALHA DE CONEXÃO (URLError) | 19 |
 | LINK NÃO ENCONTRADO (404) | 5 |
-| ERRO HTTP 502 | 1 |
-| FALHA DE CONEXÃO (ConnectionResetError) | 1 |
+| ACESSO NEGADO — possível restrição regional ou autorização | 1 |
+| ERRO HTTP 410 | 1 |
 
 ## Detalhamento
 
 | Canal | Host | Resultado | HTTP |
 |---|---|---|---:|
 | 1 - Zarok TV | \`zindikurmanci.zaroktv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 2 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 2 - TRT Çocuk | \`tv-trtcocuk.medya.trt.com.tr\` | ACESSO NEGADO — possível restrição regional ou autorização | 403 |
 | 3 - 360 TV | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 4 - 4U TV | \`hls.4utv.live\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 5 - Finans Turk TV | \`yayin30.haber100.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 6 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 7 - Kanal D | \`mn-nl.mncdn.com\` | FALHA DE CONEXÃO (ConnectionResetError) | - |
+| 6 - TRT 1 | \`tv-trt1.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 7 - Kanal D | \`demiroren.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 8 - Kanal D Drama | \`190.93.224.42\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 9 - NOW TV | \`uycyyuuzyh.turknet.ercdn.net\` | ERRO HTTP 502 | 502 |
-| 10 - TV8 | \`rkhubpaomb.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 11 - TV 8.5 HD | \`rkhubpaomb.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 9 - NOW TV | \`uycyyuuzyh.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
+| 10 - TV8 | \`rkhubpaomb.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
+| 11 - TV 8.5 HD | \`rkhubpaomb.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
 | 12 - Star TV | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 13 - Show TV | \`ciner.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 14 - Show Max | \`rmtftbjlne.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 14 - Show Max | \`rmtftbjlne.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
 | 15 - Grand Cinema | \`gcinemahls.wns.live\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 16 - Meltem TV | \`vhxyrsly.rocketcdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 17 - Number 1 Ask | \`b01c02nl.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -61,11 +61,11 @@
 | 40 - Ilke TV | \`stream.ilketv.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 41 - Tele 1 | \`tele1-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
 | 42 - TGRT Haber | \`canli.tgrthaber.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 43 - CNBC-e | \`hnpsechtsc.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 43 - CNBC-e | \`hnpsechtsc.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
 | 44 - NTV | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 45 - TurkHaber TV | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 46 - TBMM TV | \`meclistv-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 47 - TRT 2 | \`tv-trt2.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
+| 47 - TRT 2 | \`tv-trt2.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 48 - TRT EBA | \`tv-e-okul01.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 49 - Ciftci TV | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 50 - Diyanet TV | \`eustr73.mediatriple.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
@@ -123,19 +123,19 @@
 | 102 - TRT TÜRK | \`tv-trtturk.medya.trt.com.tr\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 103 - [939] 0904 - Kanal Plus (984) | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 104 - [1283] 1255 - RTG int (2832) | \`213.91.179.28\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 105 - Euro Star TV | \`dogusdyg-eurostar.lg.mncdn.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 105 - Euro Star TV | \`dogusdyg-eurostar.lg.mncdn.com\` | ERRO HTTP 410 | 410 |
 | 106 - 1TV GEO (82) | \`tv.cdn.xsg.ge\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
-| 107 - A Haber (1080p) (97) | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 108 - A Spor (1080p) (112) | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
-| 109 - A2TV (1080p) (122) | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 107 - A Haber (1080p) (97) | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
+| 108 - A Spor (1080p) (112) | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
+| 109 - A2TV (1080p) (122) | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
 | 110 - AFN MUSIC IRAN (135) | \`bozztv.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 111 - Altas TV (1080p) (154) | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
 | 112 - ÃncÃ¼ TV (1024p) [Not 24/7] (163) | \`edge1.socialsmart.tv\` | FALHA DE CONEXÃO (URLError) | - |
-| 113 - ATV (1080p) (179) | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 113 - ATV (1080p) (179) | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
 | 114 - Bi Kanal (1080p) (336) | \`bikanal-live.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 115 - Bir TV (720p) (337) | \`edge.taksimbilisim.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 | 116 - 24 TV HD (720p) | \`turkmedya-live.ercdn.net\` | LINK NÃO ENCONTRADO (404) | 404 |
-| 117 - Minika Cocuk (576p) (838) | \`rnttwmjcin.turknet.ercdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 117 - Minika Cocuk (576p) (838) | \`rnttwmjcin.turknet.ercdn.net\` | FALHA DE CONEXÃO (URLError) | - |
 | 118 - OlayTÃ¼rk Kayseri (720p) [Geo-blocked] (917) | \`live.artidijitalmedya.com\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 
 ## Observações
