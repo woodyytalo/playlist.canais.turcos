@@ -134,6 +134,25 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 
 
 #EXTINF:-1 tvg-id="trtturk.tr" tvg-name="TRT TURK HD" tvg-logo=" " group-title="Canal",TRT TÜRK (32)
+#EXTINF:-1 tvg-country="TR" group-title="Canal",TRT Haber (860)
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+
+
+
+
+#EXTINF:-1 tvg-name="TRT EBA" group-title="Canal",TRT EBA (805)
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+
+
+
+
+#EXTINF:-1 tvg-country="TR" group-title="Canal",TRT Arabi (805)
+#EXTVLCOPT:network-caching=1000
+https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+
+
+
+
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 
 
