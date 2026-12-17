@@ -95,6 +95,25 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8?checkedby:ipt
 
 
 #EXTINF:-1 tvg-country="TR" group-title="Canal",A Spor (84)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/CNBC-e-Logo.png" tvg-name="CNBC-E" group-title="Canal",CNBC-E (111)
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+
+
+
+
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="Edessa TV" group-title="Canal",Edessa TV (1080p) (116)
+https://canli.edessatv.com/hls/stream.m3u8?checkedby:iptvcat.net
+
+
+
+
+#EXTINF:-1 tvg-country="TR" group-title="Canal",CNN Turk (116)
+#EXTVLCOPT:network-caching=1000
+http://85.117.61.84/cnnturk/index.m3u8
+
+
+
+
 #EXTVLCOPT:network-caching=1000
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 
