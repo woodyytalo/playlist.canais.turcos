@@ -85,14 +85,10 @@ https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Haber61TV.tr" tvg-name="Haber61 TV" tvg-logo="https://i.imgur.com/2a2XUKl.png" group-title="Canal",Haber61 TV (390)
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
-
-
-
-
-#EXTINF:-1 tvg-name="E OKUL" group-title="Free IPTV",E OKUL (1)
-https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-
-
+#EXTINF:-1 tvg-id="AltasTV.tr@SD" tvg-name="Altas TV" tvg-logo="https://i.imgur.com/XaJ7fp6.png" group-title="Canal",Altas TV (67)
+https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="ATV Alanya" group-title="Canal",ATV Alanya (67)
+https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 
 
 #EXTINF:-1 tvg-name="TRT 1" group-title="Free IPTV",TRT 1 (2)
