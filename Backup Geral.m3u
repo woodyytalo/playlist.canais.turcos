@@ -108,6 +108,24 @@ https://canli.edessatv.com/hls/stream.m3u8?checkedby:iptvcat.net
 
 
 #EXTINF:-1 tvg-country="TR" group-title="Canal",CNN Turk (116)
+#EXTINF:-1 tvg-name="TRT 1" group-title="Canal",TRT 1 (2)
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+
+
+
+
+#EXTINF:-1 tvg-id="TRTAvaz.tr@SD" tvg-name="TRT Avaz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" group-title="Canal",TRT Avaz (15)
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+
+
+
+
+#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT Kurdî" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="Canal",TRT Kurdî (19)
+https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
+
+
+
+
 #EXTVLCOPT:network-caching=1000
 http://85.117.61.84/cnnturk/index.m3u8
 
