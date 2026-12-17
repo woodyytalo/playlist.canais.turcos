@@ -88,6 +88,19 @@ https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 #EXTINF:-1 tvg-id="AltasTV.tr@SD" tvg-name="Altas TV" tvg-logo="https://i.imgur.com/XaJ7fp6.png" group-title="Canal",Altas TV (67)
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="ATV Alanya" group-title="Canal",ATV Alanya (67)
+#EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="ATV" group-title="Canal",ATV (1080p) (84)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8?checkedby:iptvcat.net
+
+
+
+
+#EXTINF:-1 tvg-country="TR" group-title="Canal",A Spor (84)
+#EXTVLCOPT:network-caching=1000
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+
+
+
+
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 
 
