@@ -1,7 +1,7 @@
 # Monitor inteligente — TV principal
 
-- Canais testados: **2**
-- Respostas válidas: **2**
+- Canais testados: **3**
+- Respostas válidas: **3**
 - Falhas: **0**
 - Respostas lentas (≥5 s): **0**
 
@@ -13,8 +13,9 @@ IA externa aguardando o segredo OPENAI_API_KEY. Diagnóstico técnico local exec
 
 | Canal | Categoria | Estado | HTTP | Latência | Tipo | Detalhe |
 |---|---|---|---:|---:|---|---|
-| 1 - Star TV (720p) (3677) | Entretenimento | OK | 200 | 992 ms | HLS | Resposta recebida |
-| 2 - Euro Star TV (1) | Entretenimento | OK | 200 | 900 ms | HLS | Resposta recebida |
+| 1 - Star TV (720p) (3677) | Entretenimento | OK | 200 | 979 ms | HLS | Resposta recebida |
+| 2 - Euro Star TV (1) | Entretenimento | OK | 200 | 1092 ms | HLS | Resposta recebida |
+| 3 - 4U TV (187) | Entretenimento | OK | 206 | 556 ms | HLS | Resposta recebida |
 
 ## Limites e segurança
 
