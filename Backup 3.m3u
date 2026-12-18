@@ -53,6 +53,8 @@ https://kool.ws/vavoo-iptv/play/17026451919e48523c30db
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
 #EXTINF:-1 tvg-id="360.tr" tvg-name="360"  tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/360-tr.png" group-title="360", 360  (93)
+#EXTINF:-1 tvg-name="360" tvg-country="TR" tvg-language="Turkish" group-title="360",360 (94)
+https://list.iptvcat.net/my_list/s/be7a23ebd253f27569dba92b112355e7.m3u8
 https://tv.ensonhaber.com/tv360/tv360.m3u8
 
 #EXTINF:-1 tvg-name="360 TV" group-title="360 TV",360 TV (59)
