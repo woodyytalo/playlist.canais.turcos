@@ -13304,6 +13304,8 @@ https://kool.ws/vavoo-iptv/play/211202577752738f3dc7d9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
+#EXTINF:-1 tvg-name="Show TV Turk" tvg-country="TR" tvg-language="Turkish" group-title="Show TV",Show TV Turk (4939)
+https://list.iptvcat.net/my_list/s/4cd5ec14179a1185259379ae40aabb3e.m3u8
 
 #EXTINF:-1 tvg-country="TR" group-title="SHOWMAX",SHOWMAX (3269)
 #EXTVLCOPT:network-caching=1000
