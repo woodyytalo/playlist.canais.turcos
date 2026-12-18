@@ -1,6 +1,6 @@
 {
-  "total": 2,
-  "validos": 2,
+  "total": 3,
+  "validos": 3,
   "falhas": 0,
   "lentos": 0,
   "canais": [
@@ -11,7 +11,7 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 1091,
+        "ms": 981,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
@@ -23,7 +23,19 @@
       "teste": {
         "status": "OK",
         "http": 200,
-        "ms": 700,
+        "ms": 774,
+        "tipo": "HLS",
+        "detalhe": "Resposta recebida"
+      }
+    },
+    {
+      "canal": "3 - 360 (187)",
+      "categoria": "Entretenimento",
+      "url": "https://list.iptvcat.net/my_list/s/be7a23ebd253f27569dba92b112355e7.m3u8",
+      "teste": {
+        "status": "OK",
+        "http": 200,
+        "ms": 734,
         "tipo": "HLS",
         "detalhe": "Resposta recebida"
       }
