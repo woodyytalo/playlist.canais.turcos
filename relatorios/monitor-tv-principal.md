@@ -1,9 +1,9 @@
 # Monitor inteligente — TV principal
 
 - Canais testados: **1**
-- Respostas válidas: **1**
-- Falhas: **0**
-- Respostas lentas (≥5 s): **0**
+- Respostas válidas: **0**
+- Falhas: **1**
+- Respostas lentas (≥5 s): **1**
 
 ## Análise da IA
 
@@ -13,7 +13,7 @@ IA externa aguardando o segredo OPENAI_API_KEY. Diagnóstico técnico local exec
 
 | Canal | Categoria | Estado | HTTP | Latência | Tipo | Detalhe |
 |---|---|---|---:|---:|---|---|
-| Euro Star TV (1) | Star TV | OK | 200 | 985 ms | HLS | Resposta recebida |
+| 1 - Euro Star TV (1) | Star TV | FALHA | - | 5139 ms | rede | The read operation timed out |
 
 ## Limites e segurança
 

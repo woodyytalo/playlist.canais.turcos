@@ -1,19 +1,19 @@
 {
   "total": 1,
-  "validos": 1,
-  "falhas": 0,
-  "lentos": 0,
+  "validos": 0,
+  "falhas": 1,
+  "lentos": 1,
   "canais": [
     {
-      "canal": "Euro Star TV (1)",
+      "canal": "1 - Euro Star TV (1)",
       "categoria": "Star TV",
       "url": "https://parsa-tv.ya267961.workers.dev/Euro-Star",
       "teste": {
-        "status": "OK",
-        "http": 200,
-        "ms": 985,
-        "tipo": "HLS",
-        "detalhe": "Resposta recebida"
+        "status": "FALHA",
+        "http": null,
+        "ms": 5139,
+        "tipo": "rede",
+        "detalhe": "The read operation timed out"
       }
     }
   ]
