@@ -18,7 +18,6 @@
 #EXTGRP:Religiosos
 #EXTGRP:Regionais
 #EXTGRP:Canais Internacionais
-#EXTGRP:Star TV
 
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:network-caching=3000
@@ -26,7 +25,7 @@
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
-#EXTINF:-1 tvg-chno="1" tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" tvg-name="Star TV" group-title="Star TV",1 - Star TV (720p) (3677)
+#EXTINF:-1 tvg-chno="1" tvg-id="StarTV.tr@SD" tvg-logo="https://i.imgur.com/9O3DHRB.png" tvg-name="Star TV" group-title="Entretenimento",1 - Star TV (720p) (3677)
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 
 #EXTVLCOPT:network-caching=2000
@@ -35,5 +34,5 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41
 #EXTVLCOPT:adaptive-maxheight=720
 #EXTVLCOPT:adaptive-maxheight=480
 #EXTVLCOPT:adaptive-maxheight=360
-#EXTINF:-1 tvg-chno="2" tvg-name="Euro Star" group-title="Star TV",2 - Euro Star TV (1)
+#EXTINF:-1 tvg-chno="2" tvg-name="Euro Star" group-title="Entretenimento",2 - Euro Star TV (1)
 https://parsa-tv.ya267961.workers.dev/Euro-Star
