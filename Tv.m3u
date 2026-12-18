@@ -42,3 +42,14 @@ https://parsa-tv.ya267961.workers.dev/Euro-Star
 
 
 
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:adaptive-maxheight=1080
+#EXTVLCOPT:adaptive-maxheight=720
+#EXTVLCOPT:adaptive-maxheight=480
+#EXTVLCOPT:adaptive-maxheight=360
+#EXTINF:-1 tvg-chno="3" tvg-id="4UTV.tr@SD" tvg-logo="https://i.imgur.com/PexhKwp.png" tvg-name="4U TV" group-title="Entretenimento",3 - 4U TV (187)
+https://hls.4utv.live/hls/stream.m3u8
+
+
+
