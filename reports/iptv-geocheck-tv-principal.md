@@ -1,21 +1,22 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-18 22:39 UTC
+- Executado em: 2026-12-18 22:45 UTC
 - Playlist analisada: \`Tv.m3u\`
-- Entradas testadas: **1**
-- URLs únicas: **1**
+- Entradas testadas: **2**
+- URLs únicas: **2**
 
 ## Resumo
 
 | Resultado | Quantidade |
 |---|---:|
-| ACESSÍVEL NO AMBIENTE DO TESTE | 1 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 2 |
 
 ## Detalhamento
 
 | Canal | Host | Resultado | HTTP |
 |---|---|---|---:|
 | Canal sem nome | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 1 - Euro Star TV (1) | \`parsa-tv.ya267961.workers.dev\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 
 ## Observações
 
