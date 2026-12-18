@@ -1,26 +1,32 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="TRT Arabi" group-title="Free IPTV",TRT Arabi (775)
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 
 
 
+#EXTINF:-1 tvg-id="trtturk.tr" tvg-name="TRT TURK HD" tvg-logo=" " group-title="Free IPTV",TRT TÜRK (32)
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 
 
 
+#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT Kurdî" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="Free IPTV",TRT Kurdî (19)
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 
 
 
 #EXTVLCOPT:network-caching=1000
+#EXTINF:-1 tvg-name="CNN Turk" group-title="IPTV Cat",CNN Turk (113)
 http://85.117.61.84/cnnturk/index.m3u8
 
 
 
 #EXTVLCOPT:network-caching=1000
+#EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-name="A Spor" tvg-country="TR" tvg-language="Turkish" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="IPTV Cat" x-tier="community" x-status="verified" x-quality="1080p",A Spor (73)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 
 
 
+#EXTINF:-1 tvg-name="ATV Alanya" tvg-logo="https://i.imgur.com/bUwarR0.png" group-title="M3U8 Player",ATV Alanya (883)
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 
 
