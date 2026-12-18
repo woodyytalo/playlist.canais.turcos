@@ -1,15 +1,15 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-18 23:41 UTC
+- Executado em: 2026-12-18 23:46 UTC
 - Playlist analisada: \`Tv.m3u\`
-- Entradas testadas: **2**
-- URLs únicas: **2**
+- Entradas testadas: **3**
+- URLs únicas: **3**
 
 ## Resumo
 
 | Resultado | Quantidade |
 |---|---:|
-| ACESSÍVEL NO AMBIENTE DO TESTE | 2 |
+| ACESSÍVEL NO AMBIENTE DO TESTE | 3 |
 
 ## Detalhamento
 
@@ -17,6 +17,7 @@
 |---|---|---|---:|
 | 1 - Star TV (720p) (3677) | \`dogus.daioncdn.net\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
 | 2 - Euro Star TV (1) | \`parsa-tv.ya267961.workers.dev\` | ACESSÍVEL NO AMBIENTE DO TESTE | 200 |
+| 3 - 4U TV (187) | \`hls.4utv.live\` | ACESSÍVEL NO AMBIENTE DO TESTE | 206 |
 
 ## Observações
 
