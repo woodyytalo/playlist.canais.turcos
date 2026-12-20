@@ -29,13 +29,6 @@ https://30a-tv.com/feeds/vidaa/cars.m3u8
 #EXTVLCOPT:network-caching=1000
 https://kool.ws/vavoo-iptv/play/1893598000587432322459
 
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/360_tv.png" group-title="360 TV (TR) (1)",360 HD TR (1006)
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="360 TV HD (1)",360 TV HD YEDEK (1016)
-#EXTVLCOPT:network-caching=1000
-https://360tvdvr.blutv.com/blutv_360tv_dvr/live.m3u8
-
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://www.lyngsat.com/logo/tv/num/4-fun-tv-pl.png" group-title="4 FUN TV (1)",4 FUN TV (1021)
 https://stream.4fun.tv:8888/hls/4f_high/index.m3u8
 
@@ -8293,22 +8286,6 @@ https://kool.ws/vavoo-iptv/play/106175275801eef0c50dd7
 #EXTVLCOPT:network-caching=1000
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
 
-#EXTINF:-1 tvg-country="TR" group-title="24 (4)",24 (991)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/19981681222fca08eb4e83
-
-#EXTINF:-1 tvg-country="TR" group-title="24 (4)",24 (992)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/17029379329ed4b84db05f
-
-#EXTINF:-1 tvg-country="TR" group-title="24 (4)",24 RAW (993)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/536029186d3e964e7e9db
-
-#EXTINF:-1 tvg-country="TR" group-title="24 (4)",4K TR: 24 HD (994)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/19981681222fca08eb4e83
-
 #EXTINF:-1 tvg-country="TR" group-title="ADA TV (4)",ADA TV (1050)
 https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
 
@@ -12137,77 +12114,6 @@ https://stream.tvcdn.net/yerel/tv-52.m3u8
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://i0.wp.com/resim.yayins.com/yerel/kanal52.png" group-title="TV 52 (9)",TR:TV 52 HD (4781)
 http://v2.iptvspor.de:8080/live/3yVozxPg/bMf6Qxwe/8ea17713-036e-4587-88d4-2221db0f8957.ts
 
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=865410951.png" group-title="360 (10)",360 (176)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/865410951ffe12c74b00b
-
-#EXTINF:-1 tvg-country="TR" group-title="360 (10)",360 (177)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="360 (10)",360 (178)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8#all
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="360 (10)",360 (179)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8#top50
-
-#EXTINF:-1 tvg-country="TR" group-title="360 (10)",360 (180)
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="360 (10)",360 (181)
-#EXTINF:-1 tvg-name="360" tvg-country="TR" tvg-language="Turkish" group-title="360 (10)",360 (182)
-https://list.iptvcat.net/my_list/s/be7a23ebd253f27569dba92b112355e7.m3u8
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="360 (10)",360 (901)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="360 (10)",360 RAW (1003)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/17026451919e48523c30db
-
-#EXTINF:-1 tvg-country="TR" group-title="360 (10)",4K TR: 360 HD (1004)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/473300573b9945e4c1fe4
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.ibb.co/RCYWMyN/360.png" group-title="360 TV (10)",360 TV (1007)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="360 TV (10)",360 TV (1008)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="360 TV (10)",360 TV (720p) [Not 24/7] (1009)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/360tv.png" group-title="360 TV (10)",TR:360 TV HD (1010)
-#EXTVLCOPT:network-caching=1000
-http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/d34204b7-8ccc-42b7-84c8-60446c440146.m3u
-
-#EXTINF:-1 tvg-country="TR" group-title="360 TV (10)",360 TV (1011)
-https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://gitlatte.github.io/m3ueditor/images/kanal-gorselleri/turkiye/360-tr.png" group-title="360 TV (10)",360 TV (1012)
-https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://gitlatte.github.io/m3ueditor/images/kanal-gorselleri/turkiye/360-tr.png" group-title="360 TV (10)",360 TV (1013)
-https://tv.ensonhaber.com/tv360/tv360.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="360 TV (10)",360 TV (1014)
-https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="360 TV (10)",360 TV (1015)
-https://stream.tvcdn.net/ulusal/360-tv.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i0.wp.com/resim.yayins.com/ulusal/360tv.png" group-title="360 TV (10)",TR:360 TV HD (4393)
-http://v2.iptvspor.de:8080/live/3yVozxPg/bMf6Qxwe/d34204b7-8ccc-42b7-84c8-60446c440146.ts
-
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://i.ibb.co/1LH22gK/dmax.png" group-title="DMAX (10)",DMAX (1861)
 #EXTVLCOPT:network-caching=1000
 http://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
@@ -13793,65 +13699,6 @@ http://stream.tvcdn.net/spor/fb-tv.m3u8
 
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://i0.wp.com/resim.yayins.com/spor/fbtv.png" group-title="FB TV (15)",TR:FB TV HD (4540)
 http://v2.iptvspor.de:8080/live/3yVozxPg/bMf6Qxwe/97ba701b-a891-42fd-82d4-301d5d29bad4.ts
-
-#EXTINF:-1 tvg-country="TR" group-title="24 TV (17)",24 TV HD (46)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://logo.huhu.to/logo?c=3822901239.png" group-title="24 TV (17)",24 TV (165)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/38229012391e140a7f75ba
-
-#EXTINF:-1 tvg-country="TR" group-title="24 TV (17)",24 TV (166)
-#EXTVLCOPT:network-caching=1000
-https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/chunklist_b896000.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.ibb.co/PhwYjQ7/24tv.png" group-title="24 TV (17)",24 TV (167)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="24 TV (17)",24 TV (168)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="24 TV (17)",24 TV (169)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8#all
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="24 TV (17)",24 TV (170)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8#top50
-
-#EXTINF:-1 tvg-country="TR" group-title="24 TV (17)",24 TV (171)
-https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="24 TV (17)",24 TV (172)
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="24 TV (17)",24 TV (173)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="24 TV (17)",24 TV (174)
-https://mn-nl.mncdn.com/kanal24/kanal24.smil/chunklist_b896000.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="24 TV (17)",24 TV (175)
-#EXTINF:-1 tvg-name="TV 24" tvg-country="TR" tvg-language="Turkish" group-title="24 TV (17)",TV 24 (176)
-https://list.iptvcat.net/my_list/s/fed777486c48e163c487e20a902725e5.m3u8
-https://stream.tvcdn.net/haber/24-tv.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="24 TV (17)",24 TV (1) (900)
-#EXTVLCOPT:network-caching=1000
-https://tv.ensonhaber.com/tv24/tv24.m3u8
-
-#EXTINF:-1 tvg-country="TR" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="24 TV (17)", 0011 - 24 TV", like Gecko Chrome/76.0.3809.25 Safari/537.36" tvg-name="24 TV (1080p)" group-title="24 TV (17)",[019] 0011 - 24 TV (2691)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 Macintosh; Intel Mac OS X 10_14_5 AppleWebKit/537.36 KHTML, like Gecko Chrome/76.0.3809.25 Safari/537.36
-#EXTVLCOPT:network-caching=1000
-https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="24 TV (17)",24 TV (2) (1000)
-#EXTVLCOPT:network-caching=1000
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 
 #EXTINF:-1 tvg-country="TR" group-title="CNN Türk (17)",CNN TURK (115)
 #EXTVLCOPT:network-caching=1000
