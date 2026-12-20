@@ -11,10 +11,6 @@ http://hz1.teleport.cc/HLS/HD.m3u8
 #EXTINF:-1 tvg-country="TR" group-title="1MUS.COM - RUSSIA (1)",1MUS.COM - RUSSIA (989)
 http://hz1.teleport.cc/HLS/SD.m3u8
 
-#EXTINF:-1 tvg-country="TR" group-title="24 HABER (1)",24 HABER HD+ (995)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/3828793616b62b9cc5834c
-
 #EXTINF:-1 tvg-country="TR" group-title="24 HABER HD+ (1)",24 HABER HD+ SD (996)
 #EXTVLCOPT:network-caching=1000
 https://kool.ws/vavoo-iptv/play/3828793616b62b9cc5834c
@@ -24,10 +20,6 @@ https://30a-tv.com/music.m3u8
 
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://www.lyngsat.com/logo/tv/cc/cars-tv-us.png" group-title="30A We Love Cars (1)",30A We Love Cars (1002)
 https://30a-tv.com/feeds/vidaa/cars.m3u8
-
-#EXTINF:-1 tvg-country="TR" group-title="360 PLUS (1)",360 PLUS (1005)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/1893598000587432322459
 
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://www.lyngsat.com/logo/tv/num/4-fun-tv-pl.png" group-title="4 FUN TV (1)",4 FUN TV (1021)
 https://stream.4fun.tv:8888/hls/4f_high/index.m3u8
@@ -7281,18 +7273,6 @@ https://kool.ws/vavoo-iptv/play/18243160161485b6b186e7
 
 #EXTINF:-1 tvg-country="TR" tvg-logo="https://i0.wp.com/resim.yayins.com/ek1/yildiztv.png" group-title="YILDIZ TV EN (2)",TR:YILDIZ TV EN (4855)
 http://v2.iptvspor.de:8080/live/3yVozxPg/bMf6Qxwe/94c89c23-d566-49a7-9195-305ac694839e.ts
-
-#EXTINF:-1 tvg-country="TR" group-title="24 KITCHEN (3)",24 KITCHEN (997)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/329569928726734a4497dc
-
-#EXTINF:-1 tvg-country="TR" group-title="24 KITCHEN (3)",24 KITCHEN (998)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/332950484357e3f01f03c1
-
-#EXTINF:-1 tvg-country="TR" group-title="24 KITCHEN (3)",24 KITCHEN HD (999)
-#EXTVLCOPT:network-caching=1000
-https://kool.ws/vavoo-iptv/play/42853502477bb17264f322
 
 #EXTINF:-1 tvg-country="TR" group-title="4U TV (3)",4U TV (720p) (182)
 #EXTVLCOPT:network-caching=1000
