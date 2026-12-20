@@ -2541,6 +2541,8 @@ https://kool.ws/vavoo-iptv/play/1467834090ec77c1def93a
 #EXTVLCOPT:http-referrer=https://kool.ws/
 #EXTVLCOPT:http-origin=https://kool.ws
 
+#EXTINF:-1 tvg-name="24 TV" group-title="24 TV (1)",24 TV (1432)
+https://list.iptvcat.net/my_list/s/fed777486c48e163c487e20a902725e5.m3u8
 #EXTINF:0 tvg-country="TR" tvg-logo="" tvg-name="A2TV" group-title="A2 (2)",A2TV (1080p) (122)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 group-title="A2 (2)",A2 (1427)
