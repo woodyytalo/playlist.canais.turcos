@@ -1,6 +1,6 @@
 # Relatório IPTV GeoCheck — canais turcos
 
-- Executado em: 2026-12-18 23:46 UTC
+- Executado em: 2026-12-21 12:02 UTC
 - Playlist analisada: \`Tv.m3u\`
 - Entradas testadas: **3**
 - URLs únicas: **3**
