@@ -13,9 +13,9 @@ IA externa aguardando o segredo OPENAI_API_KEY. Diagnóstico técnico local exec
 
 | Canal | Categoria | Estado | HTTP | Latência | Tipo | Detalhe |
 |---|---|---|---:|---:|---|---|
-| 1 - Star TV (720p) (3677) | Entretenimento | OK | 200 | 923 ms | HLS | Resposta recebida |
-| 2 - Euro Star TV (1) | Entretenimento | OK | 200 | 955 ms | HLS | Resposta recebida |
-| 3 - 4U TV (187) | Entretenimento | OK | 206 | 565 ms | HLS | Resposta recebida |
+| 1 - Star TV (720p) (3677) | Entretenimento | OK | 200 | 952 ms | HLS | Resposta recebida |
+| 2 - Euro Star TV (1) | Entretenimento | OK | 200 | 1092 ms | HLS | Resposta recebida |
+| 3 - 4U TV (187) | Entretenimento | OK | 206 | 492 ms | HLS | Resposta recebida |
 
 ## Limites e segurança
 
