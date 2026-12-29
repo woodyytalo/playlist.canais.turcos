@@ -1,14 +1,13 @@
 # Relatório — IPTV Cat Turquia
 
 - Páginas consultadas: 2
-- URLs de download encontradas: 188
-- Entradas M3U válidas baixadas: 27
+- URLs de download encontradas: 186
+- Entradas M3U válidas baixadas: 25
 - Entradas novas adicionadas ao Backup.m3u: 1
-- Streams já existentes ignorados: 26
+- Streams já existentes ignorados: 24
 - Downloads com falha: 160
 
 ## Falhas
-- https://list.iptvcat.net/my_list/s/3661bb910d9c24272e03492d01584073.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/3661bb910d9c24272e03492d01584073.m3u8
 - https://list.iptvcat.net/my_list/s/f46f0e6d74c2e8518622d3e649d2675a.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/f46f0e6d74c2e8518622d3e649d2675a.m3u8
 - https://list.iptvcat.net/my_list/s/bcfa039cae2668899862798b5ba55607.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/bcfa039cae2668899862798b5ba55607.m3u8
 - https://list.iptvcat.net/my_list/s/37cb27a0669d4d42630196d8d5a50b05.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/37cb27a0669d4d42630196d8d5a50b05.m3u8
@@ -21,6 +20,7 @@
 - https://list.iptvcat.net/my_list/s/0fefc646318448f1e0c32fc39e385afd.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/0fefc646318448f1e0c32fc39e385afd.m3u8
 - https://list.iptvcat.net/my_list/s/8480d13ed8c2fd32f1df7b28e5c6b000.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/8480d13ed8c2fd32f1df7b28e5c6b000.m3u8
 - https://list.iptvcat.net/my_list/s/74c81d8499a891f9425f8761ddc37ed9.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/74c81d8499a891f9425f8761ddc37ed9.m3u8
+- https://list.iptvcat.net/my_list/s/9c8f8c4ff8d11f61c4f9b053de26b697.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/9c8f8c4ff8d11f61c4f9b053de26b697.m3u8
 - https://list.iptvcat.net/my_list/s/7c5d23068607e877e45cbb898e670d9a.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/7c5d23068607e877e45cbb898e670d9a.m3u8
 - https://list.iptvcat.net/my_list/s/02a26b76c587b08d38ebc6d94e802c60.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/02a26b76c587b08d38ebc6d94e802c60.m3u8
 - https://list.iptvcat.net/my_list/s/c6a39d8bd6736788c6f6c992190d532d.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/c6a39d8bd6736788c6f6c992190d532d.m3u8
@@ -36,7 +36,6 @@
 - https://list.iptvcat.net/my_list/s/fb7c5ec984663b1e751e4aabbe18339d.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/fb7c5ec984663b1e751e4aabbe18339d.m3u8
 - https://list.iptvcat.net/my_list/s/c4bfa349b83d95b4e4e3406b8a2dafd6.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/c4bfa349b83d95b4e4e3406b8a2dafd6.m3u8
 - https://list.iptvcat.net/my_list/s/1e905cb8f1528437f683aa021eac40be.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/1e905cb8f1528437f683aa021eac40be.m3u8
-- https://list.iptvcat.net/my_list/s/cd71e4110c1237f2e418a61848749b54.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/cd71e4110c1237f2e418a61848749b54.m3u8
 - https://list.iptvcat.net/my_list/s/f2d6546c4ae7e345f461748da4bf5a8e.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/f2d6546c4ae7e345f461748da4bf5a8e.m3u8
 - https://list.iptvcat.net/my_list/s/3de2a817750d7e5b1f48942306f31b1b.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/3de2a817750d7e5b1f48942306f31b1b.m3u8
 - https://list.iptvcat.net/my_list/s/c16eb148a141eedbe87a4ee4da030990.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/c16eb148a141eedbe87a4ee4da030990.m3u8
@@ -47,13 +46,14 @@
 - https://list.iptvcat.net/my_list/s/24da73b0044d03c78994ffec44bf20ec.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/24da73b0044d03c78994ffec44bf20ec.m3u8
 - https://list.iptvcat.net/my_list/s/8495f6f093f81053ca674299f05eb4e5.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/8495f6f093f81053ca674299f05eb4e5.m3u8
 - https://list.iptvcat.net/my_list/s/31fcc4a716be8000f17a2eb4863cc765.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/31fcc4a716be8000f17a2eb4863cc765.m3u8
+- https://list.iptvcat.net/my_list/s/bda94450fd062910a7295112d84979c4.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/bda94450fd062910a7295112d84979c4.m3u8
 - https://list.iptvcat.net/my_list/s/7b3c2c8aef8ceb0ba07634fedcce1b37.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/7b3c2c8aef8ceb0ba07634fedcce1b37.m3u8
 - https://list.iptvcat.net/my_list/s/95b6202be3c7eca530aa065bea775e85.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/95b6202be3c7eca530aa065bea775e85.m3u8
-- https://list.iptvcat.net/my_list/s/bda94450fd062910a7295112d84979c4.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/bda94450fd062910a7295112d84979c4.m3u8
 - https://list.iptvcat.net/my_list/s/f45871f24096bae9f84064b5dcedef87.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/f45871f24096bae9f84064b5dcedef87.m3u8
 - https://list.iptvcat.net/my_list/s/6bcbd453b5e8b20ab4ffbc3f1e8d0b45.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/6bcbd453b5e8b20ab4ffbc3f1e8d0b45.m3u8
 - https://list.iptvcat.net/my_list/s/7dccbe4cfa3f0fdfa78dff7decb3c8b7.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/7dccbe4cfa3f0fdfa78dff7decb3c8b7.m3u8
 - https://list.iptvcat.net/my_list/s/7b9889c6712b207cfd5b4d250ea2ec34.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/7b9889c6712b207cfd5b4d250ea2ec34.m3u8
+- https://list.iptvcat.net/my_list/s/1971ee929a23b69238e7503d56a4b1b6.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/1971ee929a23b69238e7503d56a4b1b6.m3u8
 - https://list.iptvcat.net/my_list/s/bd4435fe22d3ed63c7379f157ea1499c.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/bd4435fe22d3ed63c7379f157ea1499c.m3u8
 - https://list.iptvcat.net/my_list/s/7c5aa957c6b2cc185f1b5444cf6a4459.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/7c5aa957c6b2cc185f1b5444cf6a4459.m3u8
 - https://list.iptvcat.net/my_list/s/1c07788d4f5f54aaa803196a4302708b.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/1c07788d4f5f54aaa803196a4302708b.m3u8
@@ -111,11 +111,12 @@
 - https://list.iptvcat.net/my_list/s/29c909cb98c153ad4af4ed1185ae359e.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/29c909cb98c153ad4af4ed1185ae359e.m3u8
 - https://list.iptvcat.net/my_list/s/623d51bba2a47a8194f2294bda01e383.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/623d51bba2a47a8194f2294bda01e383.m3u8
 - https://list.iptvcat.net/my_list/s/beb1c93bfc574b1b59ef3120bbacd7d2.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/beb1c93bfc574b1b59ef3120bbacd7d2.m3u8
-- https://list.iptvcat.net/my_list/s/7d034308cf02a43bb124641991985a2c.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/7d034308cf02a43bb124641991985a2c.m3u8
 - https://list.iptvcat.net/my_list/s/f53c064046535d4e779c1ddee0076f5f.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/f53c064046535d4e779c1ddee0076f5f.m3u8
+- https://list.iptvcat.net/my_list/s/7d034308cf02a43bb124641991985a2c.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/7d034308cf02a43bb124641991985a2c.m3u8
 - https://list.iptvcat.net/my_list/s/98c5674ad7448bbccede20d4e98ff113.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/98c5674ad7448bbccede20d4e98ff113.m3u8
-- https://list.iptvcat.net/my_list/s/4585838536fb653a0c0127d37c1c4696.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/4585838536fb653a0c0127d37c1c4696.m3u8
+- https://list.iptvcat.net/my_list/s/1f429a3a568126a4e8e987e4a37f816e.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/1f429a3a568126a4e8e987e4a37f816e.m3u8
 - https://list.iptvcat.net/my_list/s/8cb86fcb12c8789537c0842f2ffc9b53.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/8cb86fcb12c8789537c0842f2ffc9b53.m3u8
+- https://list.iptvcat.net/my_list/s/4585838536fb653a0c0127d37c1c4696.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/4585838536fb653a0c0127d37c1c4696.m3u8
 - https://list.iptvcat.net/my_list/s/7e1556a176fba5cd8c1913aa28794610.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/7e1556a176fba5cd8c1913aa28794610.m3u8
 - https://list.iptvcat.net/my_list/s/17f0eb1b4528df74c3f55a1e539ee51a.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/17f0eb1b4528df74c3f55a1e539ee51a.m3u8
 - https://list.iptvcat.net/my_list/s/abc56d83ec75d2b83ac9c3887487a17a.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/abc56d83ec75d2b83ac9c3887487a17a.m3u8
@@ -124,11 +125,9 @@
 - https://list.iptvcat.net/my_list/s/57f46c22e3ef85deb4939bb7a3873eaf.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/57f46c22e3ef85deb4939bb7a3873eaf.m3u8
 - https://list.iptvcat.net/my_list/s/de364a0f46a9e4cbdc188c012ff806b8.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/de364a0f46a9e4cbdc188c012ff806b8.m3u8
 - https://list.iptvcat.net/my_list/s/4cd5ec14179a1185259379ae40aabb3e.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/4cd5ec14179a1185259379ae40aabb3e.m3u8
-- https://list.iptvcat.net/my_list/s/54441348036a9a527e384c59bcc797fb.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/54441348036a9a527e384c59bcc797fb.m3u8
 - https://list.iptvcat.net/my_list/s/3ccfe572a40ef71139acdd4a783f889b.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/3ccfe572a40ef71139acdd4a783f889b.m3u8
 - https://list.iptvcat.net/my_list/s/ecf28ad1714053e543bc9cabab247ab7.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/ecf28ad1714053e543bc9cabab247ab7.m3u8
 - https://list.iptvcat.net/my_list/s/161fc79d41f119afc082af6dfc51abc8.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/161fc79d41f119afc082af6dfc51abc8.m3u8
-- https://list.iptvcat.net/my_list/s/a370481680d35015b4f6a1c075089170.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/a370481680d35015b4f6a1c075089170.m3u8
 - https://list.iptvcat.net/my_list/s/5991fdfafbb5a59bb23599d34f0ae94d.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/5991fdfafbb5a59bb23599d34f0ae94d.m3u8
 - https://list.iptvcat.net/my_list/s/319d7db2ca2ac621213a5c79414442c6.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/319d7db2ca2ac621213a5c79414442c6.m3u8
 - https://list.iptvcat.net/my_list/s/3cf6514246d9aed1c5237691213636f8.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/3cf6514246d9aed1c5237691213636f8.m3u8
@@ -147,6 +146,7 @@
 - https://list.iptvcat.net/my_list/s/01c7bd7288bd426358cfbdf398118d3b.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/01c7bd7288bd426358cfbdf398118d3b.m3u8
 - https://list.iptvcat.net/my_list/s/20dca98ab76612054750fc3a069b3d31.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/20dca98ab76612054750fc3a069b3d31.m3u8
 - https://list.iptvcat.net/my_list/s/a9ed0ca133ad8969e7b81c9b3b59a20d.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/a9ed0ca133ad8969e7b81c9b3b59a20d.m3u8
+- https://list.iptvcat.net/my_list/s/eba41ecba3a7d1b31f5d94a022e65bb7.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/eba41ecba3a7d1b31f5d94a022e65bb7.m3u8
 - https://list.iptvcat.net/my_list/s/a7b5fa223326c634399294e278804a85.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/a7b5fa223326c634399294e278804a85.m3u8
 - https://list.iptvcat.net/my_list/s/21bbd8160250d4a653d5d7cd736e6a9d.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/21bbd8160250d4a653d5d7cd736e6a9d.m3u8
 - https://list.iptvcat.net/my_list/s/669e77d69f28cfc39bacc4a18b3d7b3a.m3u8: 429 Client Error: Too Many Requests for url: https://list.iptvcat.net/my_list/s/669e77d69f28cfc39bacc4a18b3d7b3a.m3u8
